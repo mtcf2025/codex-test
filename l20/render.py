@@ -22,6 +22,8 @@ def work(k):
         inj = f"window.SEGS={json.dumps(SEGS)}"
         if os.environ.get("BEATS"):
             inj += f";window.BEATS={open(os.environ['BEATS']).read()};window.FALAS={open(os.environ['FALAS_TELA']).read()}"
+        if os.environ.get("FILL"):
+            inj += f";window.FILL={os.environ['FILL']}"
         pg.evaluate(inj)
         for i in range(k, N, W):
             pg.evaluate(f"frame({i / FPS})")

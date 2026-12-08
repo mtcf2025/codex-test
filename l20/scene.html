@@ -393,7 +393,9 @@ function filler(txt){const t=txt.toLowerCase();const k=keyword(txt);const o=[];
  if(/celular|vertical|reels|shorts|tiktok/.test(t)) o.push(['phones',()=>({els:[[960,540,phones(THUMBS.slice(6,9).join(';'),'referência;animatic;final'),'u',0]]})]);
  o.push(['wall',()=>({bg:'wall',els:[[960,540,`<div class="pill" style="font-size:64px;padding:22px 50px">${esc(k)}</div>`,'z',0]]})]);
  o.push(['char',()=>({els:[[640,560,cutout(CH[fillN%3],440),'l',0],[1320,520,`<div style="font-family:'Instrument Serif';font-style:italic;font-size:${fit(k,800,130)}px;color:var(--fg)"><span class="mark">${esc(k)}</span></div>`,'r',.15]]})]);
- return o;}
+ // enchimento de tema é opt-in (window.FILL); sem isso só entra o genérico, nunca conteúdo de outro vídeo
+ const AL=window.FILL||['wall','char','dashed','link'];
+ return o.filter(x=>AL.includes(x[0]));}
 /* ===== PLANO: fala → takes ≤ 2,9 s, sem repetir ===== */
 const BGS_SCREEN=['teal','grid','dots','charcoal','wall'],BGS_ALL=['cream','dots','teal','grid','cream','charcoal','wall'];
 const GLOWS=[LIME,ORANGE,BLUE,PURPLE,TEAL,RED];

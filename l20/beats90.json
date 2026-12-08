@@ -6,7 +6,8 @@
 "cut:clawd-pulando.png|sem código"
 ],
 [
-"nodes:Claude;QuickBooks;Seu trabalho"
+"nodes:Claude;QuickBooks;Seu trabalho",
+"icon:claude.png|central de apps|"
 ],
 [
 "num:5|min|pro seu primeiro app|"
@@ -42,7 +43,8 @@
 "perms:Acesso aos seus arquivos|Pede de novo a cada atualização"
 ],
 [
-"nodes:Artefato;Atualiza;App"
+"nodes:Artefato;Atualiza;App",
+"chat:Muda a cor do botão pra laranja|Atualizei o artefato ✓ O app instalado já mudou"
 ],
 [
 "stamp:3 DETALHES|lime"
@@ -54,7 +56,8 @@
 "choice:celular e Linux|Mac e Windows"
 ],
 [
-"sticker:moedas.png|conta no limite"
+"sticker:moedas.png|conta no limite",
+"model:Opus 5.5"
 ],
 [
 "slots:4 PASSOS|descreve;testa;ajusta;instala"
