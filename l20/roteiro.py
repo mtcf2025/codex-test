@@ -309,3 +309,14 @@ if __name__ == "__main__":
     json.dump(beats, open(f"{out}/beats.json", "w"), ensure_ascii=False, indent=0)
     w = sum(len(f.split()) for f in falas)
     print(len(falas), "falas", w, "palavras", f"~{w/2.95/60:.1f} min")
+    # trava anti-repetição (Manel, 08/12): avisa beat repetido, tipo igual em sequência e excesso de texto
+    from collections import Counter
+    flat = [b for bs in beats for b in bs]
+    rep = [b for b, n in Counter(flat).items() if n > 1 and not b.startswith(("sub:", "pin:", "like:"))]
+    seq = [i for i in range(1, len(beats)) if beats[i] and beats[i-1] and beats[i][0].split(":")[0] == beats[i-1][-1].split(":")[0]]
+    texto = sum(1 for b in flat if b.split(":")[0] in ("big", "stamp"))
+    telas = sum(1 for b in flat if b.split(":")[0] in ("chat", "prompt", "model", "download", "dialog", "term", "folder", "menu", "toggle", "pin", "catalog", "grid", "icon"))
+    print(f"TRAVA: {len(rep)} beats repetidos, {len(seq)} tipos iguais em sequência, texto puro {texto} ({texto/len(flat):.0%}), telas reais {telas} ({telas/len(flat):.0%})")
+    for b in rep[:15]: print("  repetido:", b)
+    for i in seq[:15]: print("  em sequência:", i, beats[i][0][:50])
+    if texto / len(flat) > 0.25: print("  ALERTA: mais de 25% dos beats são só texto (big/stamp). Troque por tela real ou ilustração.")
