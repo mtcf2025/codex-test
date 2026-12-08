@@ -3,7 +3,7 @@
   [
    "O Google está liberando duas placas de vídeo pra você rodar inteligência artificial de graça.",
    [
-    "gpus:GOOGLE · DE GRAÇA",
+    "prod2:real/nvidia-t4.png|NVIDIA T4|real/nvidia-t4-frente.png|NVIDIA T4",
     "icon:google/google-g.png|2 GPUs|de graça"
    ],
    "Google liberou|2 GPUs de graça"
@@ -11,7 +11,7 @@
   [
    "E dá pra economizar nas suas assinaturas de IA. Mas ninguém te mostra o passo a passo.",
    [
-    "cut:google/gemini-mascote-pensando.png|passo a passo"
+    "slots:VOCÊ PARA DE PAGAR|vídeo com IA;voz com IA;texto e código"
    ],
    "Ninguém mostra|o passo a passo"
   ],
@@ -25,6 +25,7 @@
   [
    "Passo dois: cria um notebook e escolhe a GPU nas configurações. São duas T4 ou uma P100, de graça.",
    [
+    "prod:real/nvidia-p100.jpg|2× T4 ou 1× P100|grátis no notebook do Kaggle",
     "slots:ACELERADOR GRÁTIS|GPU T4 x2;GPU P100;zero reais"
    ],
    "2. Liga a GPU|no notebook"
@@ -32,7 +33,7 @@
   [
    "Cada sessão roda até doze horas seguidas.",
    [
-    "num:12|horas|por sessão"
+    "num:12|horas|por sessão|real/google-datacenter-iowa.jpg"
    ],
    "Até 12 horas|por sessão"
   ],
@@ -46,14 +47,14 @@
   [
    "Passo três: instala a extensão do Claude no Chrome.",
    [
-    "icon:claude.png|Claude no Chrome|extensão"
+    "icon:real/chromestore.png|Claude no Chrome|extensão"
    ],
    "3. Claude|no Chrome"
   ],
   [
    "E deixa o Claude fazer toda a parte chata, que envolve código.",
    [
-    "cut:clawd-notebook.png|zero código"
+    "term:$ pip install -q diffusers transformers;$ python rodar_modelo.py;✓ GPU detectada: Tesla T4 x2;✓ modelo carregado"
    ],
    "Ele faz|o código"
   ],
@@ -67,14 +68,16 @@
   [
    "Passo quatro: pega o link do modelo no Hugging Face e manda o Claude instalar no notebook.",
    [
-    "chat:Instala esse modelo do Hugging Face no meu notebook do Kaggle|Pronto ✓ Modelo instalado e rodando na GPU T4"
+    "chat:Instala esse modelo do Hugging Face no meu notebook do Kaggle|Pronto ✓ Modelo instalado e rodando na GPU T4",
+    "icon:real/huggingface.png|Hugging Face|onde ficam os modelos"
    ],
    "4. Link do|Hugging Face"
   ],
   [
    "Dá pra rodar o Wan pra gerar vídeo e o Qwen pra texto e código.",
    [
-    "slots:DÁ PRA RODAR|Wan · vídeo;Qwen · texto;Qwen · código"
+    "slots:DÁ PRA RODAR|Wan · vídeo;Qwen · texto;Qwen · código",
+    "icon:real/qwen.png|Qwen e Wan|modelos abertos"
    ],
    "Vídeo, texto|e código"
   ],
@@ -88,6 +91,7 @@
   [
    "Pronto: qualquer IA aberta rodando de graça, na máquina do Google.",
    [
+    "pic:real/google-datacenter-placa.jpg|na máquina do Google",
     "stamp:DE GRAÇA|lime"
    ],
    "Rodando|de graça"
@@ -102,21 +106,21 @@
   [
    "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
    [
-    "cut:google/gemini-mascote-trofeu.png|comenta DORME",
+    "big:Comenta|DORME",
     "muse:dorme"
    ],
    "Comenta|DORME"
   ]
  ],
  "mascotes": [
-  "google/gemini-mascote-acenando.png",
-  "clawd-pulando.png",
-  "google/gemini-mascote-pulando.png"
+  "real/nvidia-t4.png",
+  "real/huggingface.png",
+  "real/chrome.png"
  ],
  "chars": [
-  "clawd-notebook.png",
-  "google/gemini-mascote-cafe.png",
-  "clawd-detetive.png"
+  "real/nvidia-t4.png",
+  "real/huggingface.png",
+  "real/chrome.png"
  ],
  "voz": {
   "Kaggle": "Kégou",
