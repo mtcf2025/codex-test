@@ -35,7 +35,7 @@ D = [
 ]
 B = [b for _, b in D]; F = [f for f, _ in D]
 S = [[i * 6.0, i * 6.0 + 5.6] for i in range(len(D))]
-out = sys.argv[1]; os.makedirs("/tmp/tm", exist_ok=True)
+out = sys.argv[1]; OFF = float(sys.argv[2]) if len(sys.argv) > 2 else 1.0; os.makedirs("/tmp/tm", exist_ok=True)
 with sync_playwright() as p:
     b = p.chromium.launch(args=["--no-sandbox"]); pg = b.new_page(viewport={"width": 1920, "height": 1080})
     errs = []; pg.on("pageerror", lambda e: errs.append(str(e)))
@@ -43,7 +43,7 @@ with sync_playwright() as p:
     pg.evaluate(f"window.BEATS={json.dumps(B, ensure_ascii=False)};window.FALAS={json.dumps(F, ensure_ascii=False)};window.SEGS={json.dumps(S)}")
     print("takes", pg.evaluate("NTAKES()")); print(pg.evaluate("TAKELIST()")[:12])
     for i in range(len(D)):
-        pg.evaluate(f"frame({i*6.0+2.2})"); pg.screenshot(path=f"/tmp/tm/{i:03d}.jpg", type="jpeg", quality=75)
+        pg.evaluate(f"frame({i*6.0+OFF})"); pg.screenshot(path=f"/tmp/tm/{i:03d}.jpg", type="jpeg", quality=75)
     print("errs", errs[:5]); b.close()
 subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-pattern_type", "glob", "-i", "/tmp/tm/*.jpg", "-vf", "scale=480:-1,tile=5x6", "-frames:v", "1", out])
 print("ok")
