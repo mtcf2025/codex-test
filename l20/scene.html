@@ -227,7 +227,7 @@ function macDialog(kind,text){const conf=kind=='confiar';return `<div style="wid
  <div style="display:flex;justify-content:flex-end;gap:14px;margin-top:26px"><div style="padding:12px 24px;border-radius:10px;background:#3a3a3d;font-size:21px;font-weight:700">Cancelar</div><div data-hot data-hott="1.5" style="padding:12px 24px;border-radius:10px;background:#4f7cff;font-size:21px;font-weight:800;color:#fff">${conf?'Confiar na pasta':'Criar'}</div></div>
  ${cursor('900,420,0;730,320,1.5',"1.5")}</div>`;}
 // 6. diagrama de conexão + onda de áudio
-function nodes(names){const N=names.split(';');const W=1500,gap=W/(N.length);
+function nodeDiag(names){const N=names.split(';');const W=1500,gap=W/(N.length);
  const logo=n=>/claude/i.test(n)?'claude.png':/youtube/i.test(n)?'youtube.png':/github/i.test(n)?'github.png':/instagram/i.test(n)?'instagram.png':/gemini|google/i.test(n)?'gemini.png':/anthropic/i.test(n)?'anthropic.png':'';
  return `<div style="position:relative;width:${W}px;height:560px"><svg width="${W}" height="560" style="position:absolute;left:0;top:0">${N.slice(1).map((_,i)=>`<path data-draw data-dd="${.3+i*.45}" d="M${gap*i+gap/2+90} 200 C ${gap*i+gap} 200, ${gap*(i+1)} 200, ${gap*(i+1)+gap/2-90} 200" stroke="${LIME}" stroke-width="5" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" style="filter:drop-shadow(0 0 10px ${LIME})"/>`).join('')}</svg>
  ${N.map((n,i)=>`<div data-seq="${i}" data-sdel="${i*.17}" style="position:absolute;left:${gap*i+gap/2-90}px;top:110px;width:180px;text-align:center"><div class="tile" style="width:180px;height:180px">${logo(n)?`<img src="${A+logo(n)}" style="${logo(n)=='github.png'?'filter:invert(1)':''}">`:`<div style="font-weight:900;font-size:60px;color:${LIME}">${esc(n[0])}</div>`}</div><div class="name" style="font-size:28px">${esc(n)}</div></div>`).join('')}
@@ -321,7 +321,7 @@ const R={
  model:([pick])=>({screen:1,dark:1,fx:1300,fy:500,els:[[960,520,modelMenu(pick||'Opus 5.5'),'u',0]]}),
  download:()=>({screen:1,dark:1,fx:960,fy:470,els:[[960,540,downloadPage(),'u',0]]}),
  dialog:([k,t])=>({screen:1,dark:1,fx:960,fy:560,els:[[960,520,macDialog(k,t),'z',0]]}),
- nodes:([n])=>({els:[[960,540,nodes(n),'u',0]]}),
+ nodes:([n])=>({els:[[960,540,nodeDiag(n),'u',0]]}),
  plans:([h])=>({els:[[960,540,plans(h||'Pro'),'u',0]]}),
  docassets:([t,it,im])=>({els:[[960,540,docAssets(t,it,im),'u',0]]}),
  fan:([im])=>({els:[[960,520,fan(im),'u',0]]}),
@@ -348,7 +348,7 @@ function filler(txt){const t=txt.toLowerCase();const k=keyword(txt);const o=[];
  const CH=['clawd-detetive.png','clawd-notebook.png','clawd-pulando.png'];
  if(/instal|baix|download/.test(t)) o.push(['download',()=>({screen:1,dark:1,fx:960,fy:470,els:[[960,540,downloadPage(),'u',0]]})]);
  if(/modelo|opus|sonnet|limite/.test(t)) o.push(['model',()=>({screen:1,dark:1,fx:1300,fy:500,els:[[960,520,modelMenu(),'u',0]]})]);
- if(/conect|junta|liga|mcp|voz|narra/.test(t)) o.push(['nodes',()=>({els:[[960,540,nodes('Claude;Skill;YouTube'),'u',0]]})]);
+ if(/conect|junta|liga|mcp|voz|narra/.test(t)) o.push(['nodes',()=>({els:[[960,540,nodeDiag('Claude;Skill;YouTube'),'u',0]]})]);
  if(/plano|pago|assin|grátis|gratuit/.test(t)) o.push(['plans',()=>({els:[[960,540,plans('Pro'),'u',0]]})]);
  if(/estilo|capa|cena|referência|referencias/.test(t)) o.push(['fan',()=>({els:[[960,520,fan(THUMBS.slice(fillN%20,fillN%20+5).join(';')),'u',0]]})]);
  if(/caminho|erro|tentativa|errad/.test(t)) o.push(['maze',()=>({els:[[960,540,maze('labs.jpg'),'u',0]]})]);
