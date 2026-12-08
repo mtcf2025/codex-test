@@ -11,7 +11,7 @@ gap = torch.zeros(1, int(sr * 0.22))
 pieces, segs, t = [], [], 0.0
 for i, f in enumerate(falas):
     a = m.generate(text=f, language="pt", voice_clone_prompt=prompt, speed=1.08)[0]
-    a = a.reshape(1, -1).float().cpu()
+    a = torch.as_tensor(a).reshape(1, -1).float().cpu()
     torchaudio.save(f"{out}/{i:02d}.wav", a, sr)
     d = a.shape[1] / sr
     segs.append([round(t, 3), round(t + d, 3)])
