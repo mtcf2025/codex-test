@@ -1,0 +1,145 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Instrument+Serif:ital@1&display=block" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#050505;font-family:Montserrat,sans-serif;color:#f3ead8}
+#bg{position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.09) 1.3px,transparent 1.6px) 0 0/34px 34px;}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 45%,rgba(0,0,0,.85) 100%);pointer-events:none;z-index:50}
+#glow{position:absolute;width:1400px;height:900px;left:260px;top:90px;border-radius:50%;filter:blur(140px);opacity:.22;z-index:0}
+#handle{position:absolute;left:46px;top:34px;font-weight:800;font-size:22px;letter-spacing:.5px;color:#f3ead8;opacity:.85;z-index:60}
+.take{position:absolute;inset:0;transform-origin:50% 50%;z-index:5}
+.el{position:absolute;transform-origin:50% 50%;will-change:transform,filter,opacity}
+.tile{border-radius:22%;background:linear-gradient(160deg,#26262a,#111114);border:2px solid rgba(255,255,255,.10);display:flex;align-items:center;justify-content:center;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.tile img{width:70%;height:70%;object-fit:contain}
+.lbl{font-weight:800;color:#fff;text-align:center;margin-top:18px}
+.glass{border-radius:28px;background:linear-gradient(160deg,rgba(40,40,44,.92),rgba(18,18,20,.92));border:2px solid rgba(255,255,255,.12);box-shadow:0 40px 100px rgba(0,0,0,.7);padding:34px 40px}
+.pic{border-radius:26px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,.75);border:2px solid rgba(255,255,255,.14)}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.big{font-weight:900;line-height:.95;letter-spacing:-2px;white-space:nowrap}
+.it{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:#c6f432;letter-spacing:0}
+.stamp{font-weight:900;padding:14px 30px;border-radius:14px;white-space:nowrap;letter-spacing:1px}
+.sticker{border-radius:34px;background:#f3ead8;display:flex;align-items:center;justify-content:center;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.sticker img{width:78%;height:78%;object-fit:contain}
+.row{display:flex;align-items:center;gap:18px;font-weight:800;font-size:38px;margin:14px 0;white-space:nowrap}
+.chk{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:900;flex:none}
+.name{font-weight:900;font-size:40px;color:#fff;margin-top:20px;text-align:center;white-space:nowrap}
+.role{font-weight:600;font-size:24px;color:rgba(243,234,216,.65);text-align:center;margin-top:6px;letter-spacing:2px;text-transform:uppercase}
+.hl{background:#c6f432;color:#111;padding:0 14px;border-radius:10px}
+.tog{width:200px;height:110px;border-radius:55px;background:#333;position:relative}
+.tog i{position:absolute;top:10px;left:10px;width:90px;height:90px;border-radius:50%;background:#fff}
+.mono{font-family:Menlo,monospace;font-size:34px;line-height:1.6;white-space:pre}
+.bub{padding:26px 34px;border-radius:26px;font-weight:700;font-size:38px;max-width:900px;line-height:1.3}
+</style></head><body>
+<div id="bg"></div><div id="glow"></div><div id="handle">@manoelthiago</div><div id="vig"></div>
+<div id="stage"></div>
+<script src="data.js"></script>
+<script>
+const A='assets/';
+const LIME='#c6f432', ORANGE='#ff6a2b', RED='#ff3b3b', GREEN='#2fbf71', BLUE='#4f7cff';
+const icon=(src,label,size=230,glow=LIME,inv=false)=>`<div style="display:flex;flex-direction:column;align-items:center"><div class="tile" style="width:${size}px;height:${size}px;box-shadow:0 0 70px ${glow}55,0 30px 80px rgba(0,0,0,.6);border-color:${glow}66"><img src="${A+src}" style="${inv?'filter:invert(1)':''}"></div>${label?`<div class="lbl" style="font-size:${Math.round(size*.19)}px">${label}</div>`:''}</div>`;
+const pic=(src,w,h,extra='')=>`<div class="pic" style="width:${w}px;height:${h}px;${extra}"><img src="${A+src}"></div>`;
+const big=(t,size,color='#f3ead8')=>`<div class="big" style="font-size:${size}px;color:${color}">${t}</div>`;
+const stamp=(t,bg,fg='#111',size=44,rot=-5)=>`<div class="stamp" style="background:${bg};color:${fg};font-size:${size}px;transform:rotate(${rot}deg)">${t}</div>`;
+const sticker=(src,s)=>`<div class="sticker" style="width:${s}px;height:${s}px"><img src="${A+src}"></div>`;
+const person=(src,name,role,w=460,h=460)=>`<div style="display:flex;flex-direction:column;align-items:center">${pic(src,w,h)}<div class="name">${name}</div><div class="role">${role}</div></div>`;
+const cutout=(src,w)=>`<img src="${A+src}" style="width:${w}px;display:block;filter:drop-shadow(0 30px 60px rgba(0,0,0,.7))">`;
+const pill=(t,size=34)=>`<div style="padding:12px 28px;border-radius:999px;border:2px solid rgba(198,244,50,.5);background:rgba(10,10,10,.85);font-weight:800;font-size:${size}px;white-space:nowrap">${t}</div>`;
+const cap=(t)=>`<div style="font-weight:600;font-size:28px;letter-spacing:4px;color:rgba(243,234,216,.6);text-transform:uppercase">${t}</div>`;
+const isPic=s=>/\.(jpg|png)$/.test(s||'');
+const INV=['github.png'];
+const COLS={red:RED,lime:LIME,orange:ORANGE,green:GREEN,blue:BLUE};
+const fit=(t,max,base)=>Math.max(54,Math.min(base,Math.floor(max/(Math.max(1,t.length)*0.62))));
+const glowOf=s=>/anthropic|claude/.test(s)?ORANGE:/youtube|instagram/.test(s)?RED:/gemini/.test(s)?BLUE:LIME;
+const STOP=new Set('porque quando também ainda sobre antes depois então agora você vocês nesse nessa desse dessa esse essa isso aquilo muito mesmo cada seu sua seus suas tudo todo toda está estão fazer ficar pode podem coisa vai vou ser são foi tem têm onde como mais menos pra para pelo pela entre isso aqui'.split(' '));
+function keyword(txt){const w=txt.replace(/[.,:;!?"“”]/g,'').split(/\s+/);let best=[],sc=-1;
+  for(let i=0;i<w.length;i++){const a=w[i];if(STOP.has(a.toLowerCase()))continue;const s=a.length+(/\d/.test(a)?8:0)+(a[0]==a[0].toUpperCase()&&i>0?3:0);if(s>sc){sc=s;best=[a];if(w[i+1]&&w[i+1].length>3&&!STOP.has(w[i+1].toLowerCase()))best.push(w[i+1]);}}
+  return best.join(' ')||w.slice(-2).join(' ');}
+// cada tipo devolve {g, els:[[x,y,html,from,delay]]}
+const R={
+ num:([v,u,l,img])=>{const dec=v.includes('.')?1:0;const n=`<span data-count="${v}" data-dec="${dec}">0</span>`;const tx=(u=='R$'?'R$ '+n:n+' '+u);
+   return img?{g:LIME,els:[[640,520,pic(img,820,461),'l',0],[1400,470,big(tx,fit(v+u,560,190)),'r',.12],[1400,640,`<div style="font-weight:800;font-size:44px">${l}</div>`,'r',.3]]}
+   :{g:LIME,els:[[960,440,big(tx,fit(v+u,1500,260)),'z',0],[960,660,pill(l,46),'u',.25]]};},
+ pic:([img,c])=>({g:LIME,els:[[960,480,pic(img,1240,698),'u',0],[960,900,pill(c||'',42),'d',.25]]}),
+ stamp:([t,c])=>({g:COLS[c]||RED,els:[[960,520,stamp(t,COLS[c]||RED,c=='red'?'#fff':'#111',fit(t,1500,120),-4),'z',0]]}),
+ icon:([img,l,s])=>({g:glowOf(img),els:[[620,520,icon(img,'',360,glowOf(img),INV.includes(img)),'l',0],[1330,s?460:520,big(l,fit(l,860,130)),'r',.12]].concat(s?[[1330,640,pill(s,40),'u',.28]]:[])}),
+ duo:([a,an,b,bn])=>({g:ORANGE,els:[[640,500,person(a,an,'Anthropic'),'l',0],[1280,500,person(b,bn,'Anthropic'),'r',.15]]}),
+ big:([a,b])=>({g:LIME,els:[[960,b?440:520,big(a,fit(a,1600,170)),'z',0]].concat(b?[[960,640,`<span class="it" style="font-size:${fit(b,1500,120)}px">${b}</span>`,'u',.2]]:[])}),
+ list:([t,items])=>{const it=items.split(';');return {g:GREEN,els:[[960,530,`<div class="glass" style="min-width:880px">${cap(t)}<div style="height:14px"></div>${it.map((x,i)=>`<div class="row" data-seq="${i}"><div class="chk" style="background:${GREEN}">${i+1}</div>${x}</div>`).join('')}</div>`,'u',0]]};},
+ folder:([n,items])=>({g:LIME,els:[[560,520,`<div style="position:relative;width:420px;height:330px"><div style="position:absolute;left:0;top:0;width:180px;height:60px;border-radius:18px 18px 0 0;background:#d8a93a"></div><div style="position:absolute;left:0;top:40px;width:420px;height:290px;border-radius:0 22px 22px 22px;background:linear-gradient(160deg,#f2c54d,#c8921f);box-shadow:0 40px 90px rgba(0,0,0,.6)"></div></div>`,'l',0],[1290,520,`<div class="glass" style="min-width:700px"><div class="mono" style="color:${LIME}">${n}/</div>${items.split(';').map((x,i)=>`<div class="mono" data-seq="${i}">  ├─ ${x}</div>`).join('')}</div>`,'r',.12]]}),
+ cut:([img,l])=>({g:ORANGE,els:[[700,540,cutout(img,460),'l',0],[1340,520,big(`<span class="it" style="font-size:${fit(l,800,140)*1.15|0}px">${l}</span>`,fit(l,800,140)),'r',.15]]}),
+ sub:()=>({g:RED,els:[[960,500,`<div style="display:flex;gap:22px;align-items:center"><div data-sub style="padding:30px 64px;border-radius:999px;background:${RED};font-weight:900;font-size:64px;color:#fff">INSCREVER-SE</div><div style="width:120px;height:120px;border-radius:50%;background:#222;display:flex;align-items:center;justify-content:center;font-size:62px">🔔</div></div>`,'u',0],[1130,600,`<svg data-cur width="70" height="90" viewBox="0 0 24 30"><path d="M2 2 L2 24 L8 18 L12 28 L16 26 L12 16 L20 16 Z" fill="#fff" stroke="#000" stroke-width="1.5"/></svg>`,'r',.3]]}),
+ week:([n])=>{const k=n?+n:7;return {g:LIME,els:[[960,500,`<div style="display:flex;gap:20px">${['SEG','TER','QUA','QUI','SEX','SÁB','DOM'].map((d,i)=>`<div ${i<k?`data-day="${i}"`:''} class="glass" style="width:200px;height:230px;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center"><div style="font-weight:800;font-size:34px">${d}</div><div class="chk" style="margin-top:20px;width:70px;height:70px;font-size:40px;background:#333">✓</div></div>`).join('')}</div>`,'u',0]]};},
+ step:([n,t])=>({g:LIME,els:[[960,400,`<div style="font-weight:800;font-size:40px;letter-spacing:10px;color:${LIME}">CAPÍTULO ${n}</div>`,'d',0],[960,560,big(t,fit(t,1600,150)),'z',.12],[960,700,`<div style="width:520px;height:6px;border-radius:3px;background:${LIME};box-shadow:0 0 30px ${LIME}"></div>`,'u',.3]]}),
+ photo:([img,n,r])=>({g:ORANGE,els:[[640,500,person(img,n,r,520,520),'l',0],[1360,500,icon('anthropic.png','',220,ORANGE),'r',.2]]}),
+ term:([lines])=>({g:GREEN,els:[[960,520,`<div class="glass" style="min-width:1200px;background:#0c0c0e"><div style="display:flex;gap:12px;margin-bottom:20px">${[RED,'#f5b400',GREEN].map(c=>`<div style="width:22px;height:22px;border-radius:50%;background:${c}"></div>`).join('')}</div>${lines.split(';').map((x,i)=>`<div class="mono" data-seq="${i}"><span style="color:${GREEN}">$</span> ${x}</div>`).join('')}</div>`,'u',0]]}),
+ sticker:([img,l])=>({g:ORANGE,els:[[680,520,sticker(img,420),'l',0],[1350,520,big(l,fit(l,820,130)),'r',.15]]}),
+ vs:([a,b])=>({g:ORANGE,els:[[560,520,`<div class="glass" style="width:640px;text-align:center;border-color:${RED}88">${big(a,fit(a,560,76))}</div>`,'l',0],[960,520,`<div style="width:130px;height:130px;border-radius:50%;background:${LIME};color:#111;font-weight:900;font-size:56px;display:flex;align-items:center;justify-content:center">VS</div>`,'z',.25],[1360,520,`<div class="glass" style="width:640px;text-align:center;border-color:${GREEN}88">${big(b,fit(b,560,76))}</div>`,'r',.12]]}),
+ chat:([q,a])=>({g:ORANGE,els:[[1180,330,`<div class="bub" style="background:#2b2b30">${q}</div>`,'r',0],[820,640,`<div style="display:flex;gap:22px;align-items:flex-start"><div class="tile" style="width:110px;height:110px;flex:none"><img src="${A}claude.png"></div><div class="bub" style="background:rgba(255,106,43,.16);border:2px solid ${ORANGE}66" data-type>${a}</div></div>`,'l',.35]]}),
+ pin:()=>({g:LIME,els:[[540,500,icon('github.png','GitHub',280,LIME,true),'l',0],[1250,470,`<div class="glass" style="width:820px"><div style="font-weight:800;font-size:26px;color:rgba(243,234,216,.6);letter-spacing:2px">📌 FIXADO POR @MANOELTHIAGO</div><div style="font-weight:800;font-size:44px;margin-top:18px;line-height:1.25">A skill que clona o estilo de qualquer viral 👇<br><span style="color:${LIME}">github.com/mtcf2025/guias</span></div></div>`,'r',.12],[1420,760,stamp('DE GRAÇA',LIME,'#111',72,-6),'d',.35]]}),
+ menu:([items])=>{const it=items.split(';');return {g:ORANGE,els:[[960,520,`<div style="display:flex;gap:26px;align-items:center">${it.map((x,i)=>`<div data-seq="${i}" class="glass" style="padding:26px 40px;font-weight:900;font-size:50px">${x}</div>${i<it.length-1?'<div style="font-size:60px;color:'+LIME+'">›</div>':''}`).join('')}</div>`,'u',0]]};},
+ toggle:([n])=>({g:GREEN,els:[[960,520,`<div class="glass" style="display:flex;align-items:center;gap:60px;padding:44px 60px"><div style="font-weight:900;font-size:${fit(n,900,64)}px">${n}</div><div class="tog" data-tog><i></i></div></div>`,'u',0]]}),
+ grid:([imgs])=>{const it=imgs.split(';');const ph=it[0].startsWith('clawd')||it[0]=='claude.png';return {g:LIME,els:it.map((s,i)=>[[560,1360][i%2],[330,750][i>>1],ph?sticker(s,330):pic(s,620,349),i%2?'r':'l',i*.08])};},
+ strip:([img])=>({g:LIME,els:[[960,470,`<div style="display:flex;gap:16px;padding:22px 26px;border-radius:22px;background:#111;border:2px solid rgba(255,255,255,.12)">${[0,1,2,3,4].map(i=>`<div class="pic" style="width:300px;height:169px;border-radius:12px;filter:${i==2?'none':'brightness(.6)'}"><img src="${A+img}" style="object-position:${i*25}% 50%"></div>`).join('')}</div>`,'u',0],[960,470,`<div data-scan style="width:1700px;height:6px;background:${LIME};box-shadow:0 0 30px ${LIME}"></div>`,'z',.3],[960,720,pill('<span class="it" style="font-size:52px">quadro a</span> quadro',50),'d',.2]]}),
+ palette:()=>({g:LIME,els:[[820,520,`<div class="glass" style="width:820px"><div style="font-weight:900;font-size:44px;margin-bottom:22px">ESTILO.md</div><div style="display:flex;gap:14px;margin-bottom:22px">${[['#c6f432','C6F432'],['#ff6a2b','FF6A2B'],['#f3ead8','F3EAD8'],['#050505','050505']].map(([c,h])=>`<div style="text-align:center"><div style="width:150px;height:110px;border-radius:18px;background:${c};border:2px solid rgba(255,255,255,.2)"></div><div style="font-family:Menlo;font-size:22px;margin-top:8px">#${h}</div></div>`).join('')}</div><div class="row"><div class="chk" style="background:${GREEN}">✓</div>Montserrat 900</div><div class="row"><div class="chk" style="background:${GREEN}">✓</div><span class="it" style="font-size:44px">Instrument Serif</span></div></div>`,'l',0],[1530,560,cutout('clawd-detetive.png',360),'r',.2]]}),
+ curve:()=>({g:LIME,els:[[960,520,`<div class="glass" style="width:1100px"><div style="font-weight:900;font-size:44px;margin-bottom:10px">movimento.md</div><svg width="1020" height="380" viewBox="0 0 1020 380"><path d="M20 360 L1000 360 M20 360 L20 20" stroke="rgba(255,255,255,.25)" stroke-width="3" fill="none"/><path data-curve d="M20 360 C 220 40, 420 30, 1000 26" stroke="${LIME}" stroke-width="8" fill="none" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg><div class="row" style="font-size:32px">entra deslizando · desfoque some em 0,5 s</div></div>`,'u',0]]}),
+ table:()=>({g:GREEN,els:[[960,520,`<div class="glass" style="width:1300px;padding:0;overflow:hidden">${[['CENA','FALA','NA TELA'],['1','“340 mil views…”','número gigante'],['2','“a pegadinha”','carimbo vermelho'],['3','“a Anthropic…”','logo + Dario']].map((r,i)=>`<div data-seq="${i}" style="display:grid;grid-template-columns:160px 1fr 1fr;padding:24px 40px;font-weight:${i?700:900};font-size:36px;${i?'border-top:2px solid rgba(255,255,255,.08)':'background:rgba(198,244,50,.12);color:'+LIME}">${r.map(c=>`<div>${c}</div>`).join('')}</div>`).join('')}</div>`,'u',0]]}),
+ like:()=>({g:RED,els:[[960,500,`<div style="display:flex;gap:30px;align-items:center"><div data-like style="display:flex;align-items:center;gap:20px;padding:30px 56px;border-radius:999px;background:#222;font-weight:900;font-size:64px;color:#fff">👍 <span>GOSTEI</span></div></div>`,'u',0],[1130,600,`<svg data-cur width="70" height="90" viewBox="0 0 24 30"><path d="M2 2 L2 24 L8 18 L12 28 L16 26 L12 16 L20 16 Z" fill="#fff" stroke="#000" stroke-width="1.5"/></svg>`,'r',.3]]}),
+};
+function mirror(T){return {g:T.g,els:T.els.map(([x,y,h,f,d])=>[1920-x,y,h,f=='l'?'r':f=='r'?'l':f=='u'?'d':f=='d'?'u':f,d])};}
+function kwTake(txt,beat){const k=keyword(txt);const ty=beat.split(':')[0];const args=beat.slice(ty.length+1).split('|');const img=args.find(isPic);
+  const els=[[960,img?380:500,`<span class="it" style="font-size:${fit(k,1600,190)}px">${k}</span>`,'z',0]];
+  if(img) els.push([960,720,isPic(img)&&/clawd|claude|anthropic|github|youtube|gemini|instagram|png$/.test(img)?icon(img,'',200,glowOf(img),INV.includes(img)):pic(img,420,236),'u',.18]);
+  return {g:glowOf(img||''),els};}
+// monta a lista de takes a partir das falas
+let TAKES=[];
+function plan(S){TAKES=[];
+  BEATS.forEach((bs,f)=>{const st=S[f][0],en=(f+1<S.length?S[f+1][0]:S[f][1]+1),len=en-st;
+    const N=Math.max(bs.length,Math.ceil(len/2.9));
+    for(let i=0;i<N;i++){const b=bs[i%bs.length]||'big:…|';const ty=b.split(':')[0];const args=b.slice(ty.length+1).split('|');
+      const v=Math.floor(i/bs.length);let T;
+      const fixed=['sub','like','pin','week','step'].includes(ty);
+      if(v==0||fixed&&v<2) T=(R[ty]||R.big)(args); else if(v==1) {T=(R[ty]||R.big)(args); T=mirror(T);} else T=kwTake(FALAS[f],b);
+      TAKES.push({start:f==0&&i==0?0:st+len*i/N,...T});}});}
+const ease=x=>1-Math.pow(1-Math.max(0,Math.min(1,x)),4);
+const easeIO=x=>{x=Math.max(0,Math.min(1,x));return x<.5?8*x*x*x*x:1-Math.pow(-2*x+2,4)/2};
+const stage=document.getElementById('stage');
+let built=false,starts=[],nodes=[];
+function build(){plan(window.SEGS);starts=TAKES.map(t=>t.start);built=true;}
+function mk(i){const tk=TAKES[i];const d=document.createElement('div');d.className='take';
+  tk.els.forEach(([x,y,h,from,del],j)=>{const e=document.createElement('div');e.className='el';e.innerHTML=h;Object.assign(e.dataset,{x,y,from,del,j});d.appendChild(e);});
+  stage.appendChild(d);d.querySelectorAll('.el').forEach(e=>{const r=e.getBoundingClientRect();e.dataset.w=r.width;e.dataset.h=r.height;});return d;}
+const TR=.32;
+window.NTAKES=()=>{if(!built)build();return TAKES.length;};
+window.frame=function(t){
+  if(!built) build();
+  let cur=0; for(let i=0;i<starts.length;i++) if(t>=starts[i]) cur=i;
+  document.getElementById('glow').style.background=TAKES[cur].g;
+  const want=new Set([cur,cur-1].filter(i=>i>=0));
+  for(const k in nodes){if(!want.has(+k)){nodes[k].remove();delete nodes[k];}}
+  want.forEach(i=>{if(!nodes[i])nodes[i]=mk(i);});
+  want.forEach(i=>{const d=nodes[i];const st=starts[i],en=i+1<starts.length?starts[i+1]:1e9;
+    if(t>en+TR){d.style.display='none';return;} d.style.display='block';
+    const loc=t-st,dur=Math.min(en-st,4);
+    const push=1.06+0.05*Math.min(1,loc/Math.max(dur,1));
+    let tx=0,op=1,bl=0;
+    if(t>en){const k=easeIO((t-en)/TR);tx=-260*k;op=1-k;bl=14*k;}
+    d.style.opacity=op;d.style.filter=bl?`blur(${bl}px)`:'none';d.style.transform=`translateX(${tx}px) scale(${push})`;
+    d.querySelectorAll('.el').forEach(e=>{const x=+e.dataset.x,y=+e.dataset.y,w=+e.dataset.w,h=+e.dataset.h,del=+e.dataset.del,j=+e.dataset.j;
+      const k=ease((loc-del)/0.55),dist=1-k;let dx=0,dy=0,sc=1;const f=e.dataset.from;
+      if(f=='l')dx=-320*dist;if(f=='r')dx=320*dist;if(f=='u')dy=220*dist;if(f=='d')dy=-220*dist;if(f=='z')sc=1+0.18*dist;
+      const fy=Math.sin(loc*1.3+j*1.7)*5;
+      e.style.left=(x-w/2)+'px';e.style.top=(y-h/2)+'px';e.style.opacity=Math.min(1,k*1.4);
+      e.style.filter=dist>0.02?`blur(${(dist*16).toFixed(1)}px)`:'none';e.style.transform=`translate(${dx}px,${dy+fy}px) scale(${sc})`;
+      e.querySelectorAll('[data-count]').forEach(c=>{const v=+c.dataset.count*ease((loc-del)/1.2);c.textContent=(+c.dataset.dec?v.toFixed(1).replace('.',','):Math.round(v));});
+      e.querySelectorAll('[data-seq]').forEach(c=>{const kk=ease((loc-del-0.25-(+c.dataset.seq)*0.28)/0.4);c.style.opacity=Math.max(.0,kk);c.style.transform=`translateX(${(1-kk)*-40}px)`;});
+      e.querySelectorAll('[data-scan]').forEach(c=>{const p=((loc-del)%1.6)/1.6;c.style.transform=`translateY(${-110+220*p}px)`;});
+      e.querySelectorAll('[data-day]').forEach(c=>{const on=loc>0.25+(+c.dataset.day)*0.18;c.querySelector('.chk').style.background=on?GREEN:'#333';c.style.borderColor=on?GREEN:'rgba(255,255,255,.12)';});
+      e.querySelectorAll('[data-cur]').forEach(c=>{const p=ease((loc-0.3)/0.7);c.style.transform=`translate(${(1-p)*260-200*p}px,${(1-p)*120-80*p}px)`;});
+      e.querySelectorAll('[data-sub]').forEach(c=>{const on=loc>1.05;c.textContent=on?'INSCRITO ✓':'INSCREVER-SE';c.style.background=on?'#333':RED;c.style.transform=`scale(${loc>0.95&&loc<1.15?0.94:1})`;});
+      e.querySelectorAll('[data-like]').forEach(c=>{const on=loc>1.05;c.style.background=on?'#2563eb':'#222';c.style.transform=`scale(${loc>0.95&&loc<1.15?0.94:1})`;});
+      e.querySelectorAll('[data-tog]').forEach(c=>{const p=ease((loc-0.6)/0.3);c.style.background=p>.5?GREEN:'#333';c.querySelector('i').style.left=(10+90*p)+'px';});
+      e.querySelectorAll('[data-curve]').forEach(c=>{c.style.strokeDashoffset=1-ease((loc-0.2)/1.4);});
+      e.querySelectorAll('[data-type]').forEach(c=>{if(!c.dataset.full)c.dataset.full=c.textContent;const n=Math.floor(Math.max(0,loc-del-0.3)*38);c.textContent=c.dataset.full.slice(0,n);});
+    });});
+};
+</script></body></html>

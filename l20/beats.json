@@ -1,0 +1,718 @@
+[
+[
+"num:340|MIL|views em 6 dias|labs.jpg"
+],
+[
+"pic:labs.jpg|Canal LABS · 340 mil views em 6 dias"
+],
+[
+"stamp:A PEGADINHA|red"
+],
+[
+"icon:gemini.png|Google|≈ R$ 100 por mês"
+],
+[
+"icon:anthropic.png|Anthropic|",
+"icon:claude.png|Claude|"
+],
+[
+"duo:barry.jpg|Barry Zhang|mahesh.jpg|Mahesh Murag",
+"stamp:PAREM DE CONSTRUIR AGENTES|lime"
+],
+[
+"num:1.6|MI|views na palestra|talk.jpg"
+],
+[
+"big:a sua maior dor|"
+],
+[
+"list:A SUA DOR|postar todo dia;sem saber editar;sem pagar curso;sem estourar o limite"
+],
+[
+"stamp:DE GRAÇA|lime"
+],
+[
+"folder:clonar-estilo-de-video|SKILL.md;referencias/;biblioteca/",
+"cut:clawd-detetive.png|estuda o viral"
+],
+[
+"list:ATÉ O FINAL|biblioteca de estilo;primeiro vídeo pronto"
+],
+[
+"stamp:ERRO Nº 1|red"
+],
+[
+"big:quase todo mundo|comete esse erro"
+],
+[
+"sub:"
+],
+[
+"week:"
+],
+[
+"step:1|O que a Anthropic falou"
+],
+[
+"pic:talk.jpg|AI Engineer Code Summit · Anthropic"
+],
+[
+"big:AI Engineer|Code Summit"
+],
+[
+"photo:barry.jpg|Barry Zhang|Engenheiro · Anthropic",
+"photo:mahesh.jpg|Mahesh Murag|Engenheiro · Anthropic"
+],
+[
+"photo:dario.png|Dario Amodei|CEO · Anthropic",
+"icon:anthropic.png|Anthropic|"
+],
+[
+"big:não é qualquer um|são os criadores"
+],
+[
+"stamp:TUDO ERRADO|red"
+],
+[
+"big:2 anos|correndo atrás de agente"
+],
+[
+"list:UM AGENTE PRA CADA COISA|programar;pesquisar;finanças;marketing"
+],
+[
+"term:agente_programar.py;agente_pesquisa.py;agente_financas.py;agente_marketing.py"
+],
+[
+"big:por baixo|todos iguais"
+],
+[
+"icon:claude.png|o mesmo cérebro|"
+],
+[
+"big:o exemplo|que eles usaram no palco"
+],
+[
+"sticker:maco-de-dinheiro.png|imposto de renda"
+],
+[
+"photo:mahesh.jpg|o gênio da matemática|exemplo do palco"
+],
+[
+"photo:barry.jpg|o contador experiente|exemplo do palco"
+],
+[
+"stamp:O CONTADOR|lime"
+],
+[
+"vs:gênio sem experiência|contador com processo"
+],
+[
+"big:skill|transforma o gênio no contador"
+],
+[
+"folder:minha-skill|SKILL.md;exemplos/;scripts/"
+],
+[
+"folder:minha-skill|SKILL.md · o passo a passo;exemplos/ · modelos;scripts/ · atalhos"
+],
+[
+"cut:clawd-notebook.png|vira especialista"
+],
+[
+"big:o modelo|é o processador"
+],
+[
+"big:o agente|é o sistema operacional"
+],
+[
+"big:as skills|são os aplicativos"
+],
+[
+"vs:fabricar processador|criar aplicativo"
+],
+[
+"stamp:SEM PROGRAMAR|lime"
+],
+[
+"chat:Como eu faço meu vídeo?|Passo 1: escolho a referência. Passo 2: estudo os quadros…"
+],
+[
+"icon:anthropic.png|padrão aberto|"
+],
+[
+"list:ONDE FUNCIONA|app do Claude;Claude Code;outros agentes"
+],
+[
+"big:monta uma vez|usa em qualquer lugar"
+],
+[
+"step:2|A pegadinha"
+],
+[
+"pic:labs.jpg|Canal LABS"
+],
+[
+"icon:gemini.png|Antigravity · Google|"
+],
+[
+"stamp:SÓ NO PLANO PAGO|red"
+],
+[
+"num:100|R$|por mês|"
+],
+[
+"sticker:cadeado-e-chave.png|travou"
+],
+[
+"big:o segundo problema|é o que mais dói"
+],
+[
+"chat:Analisa esse vídeo viral|Claro! Vi o vídeo inteiro…"
+],
+[
+"num:1|quadro|por segundo|"
+],
+[
+"num:30|quadros|por segundo|"
+],
+[
+"list:O QUE A IA PERDE|movimento de câmera;transições;tempo de cada corte;cores exatas"
+],
+[
+"stamp:ERRO Nº 1|red"
+],
+[
+"big:resolve isso|de um jeito simples"
+],
+[
+"step:3|A skill grátis"
+],
+[
+"icon:github.png|GitHub|clonar-estilo-de-video"
+],
+[
+"pin:"
+],
+[
+"big:4 coisas|que ela faz"
+],
+[
+"list:A SKILL|1 · escolhe a referência"
+],
+[
+"list:A SKILL|1 · escolhe a referência;2 · estuda quadro a quadro"
+],
+[
+"list:A SKILL|1 · escolhe a referência;2 · estuda quadro a quadro;3 · monta a biblioteca"
+],
+[
+"list:A SKILL|1 · escolhe a referência;2 · estuda quadro a quadro;3 · monta a biblioteca;4 · cria vídeos novos"
+],
+[
+"vs:copiar história e áudio|copiar só o estilo"
+],
+[
+"stamp:SÓ O ESTILO|lime"
+],
+[
+"step:4|Instalar em 2 minutos"
+],
+[
+"icon:claude.png|app do Claude|"
+],
+[
+"icon:github.png|GitHub|baixar a pasta"
+],
+[
+"folder:clonar-estilo-de-video.zip|SKILL.md"
+],
+[
+"menu:Configurações;Capacidades;Skills"
+],
+[
+"toggle:clonar-estilo-de-video"
+],
+[
+"icon:claude-code.png|Claude Code|"
+],
+[
+"term:mkdir -p ~/.claude/skills;cp -r clonar-estilo-de-video ~/.claude/skills/"
+],
+[
+"chat:clona o estilo desse vídeo|Usando a skill clonar-estilo-de-video…"
+],
+[
+"stamp:SALVA O SEU LIMITE|lime"
+],
+[
+"big:não pesa|na conversa"
+],
+[
+"vs:tudo carregado sempre|só quando precisa"
+],
+[
+"icon:anthropic.png|carregamento progressivo|"
+],
+[
+"num:30|skills|sem gastar limite à toa|"
+],
+[
+"step:5|Escolher a referência"
+],
+[
+"stamp:ERRO COMUM|red"
+],
+[
+"list:A REFERÊNCIA CERTA|3 ou 4 vídeos;mesmo estilo;viralizaram;últimos 7 dias"
+],
+[
+"big:1 vídeo só|copia os defeitos junto"
+],
+[
+"grid:labs.jpg;maestros.jpg;fabiano.jpg;talk.jpg"
+],
+[
+"sticker:calendario.png|últimos 7 dias"
+],
+[
+"big:saturado|o que bombou há um ano"
+],
+[
+"icon:youtube.png|YouTube|filtro: esta semana"
+],
+[
+"num:31|x|acima da média do canal|labs.jpg"
+],
+[
+"pic:labs.jpg|outlier · 31x a média"
+],
+[
+"stamp:ESTUDE O OUTLIER|lime"
+],
+[
+"folder:referencias|video-1.mp4;video-2.mp4;video-3.mp4"
+],
+[
+"step:6|Quadro a quadro"
+],
+[
+"vs:1 quadro por segundo|10 quadros por segundo"
+],
+[
+"big:FFmpeg|gratuito"
+],
+[
+"chat:Extrai os quadros desse vídeo|Rodando o FFmpeg…"
+],
+[
+"term:ffmpeg -i referencia.mp4 -vf fps=10 quadros/%04d.jpg"
+],
+[
+"num:300|imagens|de um vídeo de 30 s|"
+],
+[
+"strip:labs.jpg"
+],
+[
+"strip:maestros.jpg"
+],
+[
+"chat:Analise estes quadros e separe numa biblioteca|Separando personagens, cores, fontes, movimentos…"
+],
+[
+"list:A ANÁLISE|personagens e cenários;cores e fontes;movimentos de câmera;transições;duração de cada cena"
+],
+[
+"big:o tempo|de cada corte"
+],
+[
+"num:1.5|s|por cena no vídeo dinâmico|"
+],
+[
+"stamp:O OLHO VAI EMBORA|red"
+],
+[
+"step:7|A biblioteca de estilo"
+],
+[
+"folder:biblioteca|ESTILO.md;assets/;movimento.md"
+],
+[
+"palette:"
+],
+[
+"grid:clawd-notebook.png;clawd-detetive.png;clawd-pulando.png;claude.png"
+],
+[
+"curve:"
+],
+[
+"big:uma coisa|que a maioria não tem"
+],
+[
+"stamp:CONSISTÊNCIA|lime"
+],
+[
+"big:reconhecer você|no meio do feed"
+],
+[
+"grid:labs.jpg;maestros.jpg;fabiano.jpg;talk.jpg"
+],
+[
+"folder:biblioteca|ESTILO.md;assets/;movimento.md"
+],
+[
+"step:8|As regras fixas"
+],
+[
+"list:REGRAS FIXAS|1 · confere a biblioteca"
+],
+[
+"list:REGRAS FIXAS|1 · confere a biblioteca;2 · volta ao original"
+],
+[
+"big:xerox de xerox|perde qualidade"
+],
+[
+"stamp:SE PERDEU|red"
+],
+[
+"list:REGRAS FIXAS|1 · confere a biblioteca;2 · volta ao original;3 · só o estilo"
+],
+[
+"cut:clawd-notebook.png|ela lembra por você"
+],
+[
+"step:9|O primeiro vídeo"
+],
+[
+"big:falta só|a ideia"
+],
+[
+"list:QUALQUER NICHO|culinária;finanças;futebol;fitness"
+],
+[
+"chat:Roteiro de 1 minuto sobre o meu tema|Cena 1 (0 a 1,5 s): gancho…"
+],
+[
+"table:"
+],
+[
+"folder:biblioteca|ESTILO.md;assets/;movimento.md"
+],
+[
+"vs:o seu vídeo|a referência"
+],
+[
+"chat:O que está diferente da referência?|O ritmo está lento nas cenas 3 e 4…"
+],
+[
+"num:3|rodadas|e fica no nível do viral|"
+],
+[
+"chat:Atualize a biblioteca com este vídeo|Biblioteca atualizada: 4 estilos"
+],
+[
+"big:soma|sem começar do zero"
+],
+[
+"stamp:TIRA PRINT|lime"
+],
+[
+"chat:Use a skill clonar-estilo-de-video com os vídeos da pasta referencias/|Entendido. Vou começar extraindo os quadros…"
+],
+[
+"big:chame pelo nome|e ele não improvisa"
+],
+[
+"chat:O que se repete nos 3 vídeos?|Fundo escuro, cortes de 1,5 s, texto entrando pela direita…"
+],
+[
+"vs:o que muda é acaso|o que se repete é estilo"
+],
+[
+"chat:Escreva o ESTILO.md com paleta em hex, fontes e 10 regras|ESTILO.md criado · 6 cores · 2 fontes · 10 regras"
+],
+[
+"palette:"
+],
+[
+"vs:cena de teste|quadro original"
+],
+[
+"chat:Liste os 3 piores defeitos e corrija|1. ritmo lento · 2. fonte fina · 3. sem desfoque na entrada"
+],
+[
+"stamp:A IA SE CRITICA|lime"
+],
+[
+"num:5|prompts|do feio ao estúdio|"
+],
+[
+"big:exemplo completo|a biblioteca deste vídeo"
+],
+[
+"strip:labs.jpg"
+],
+[
+"list:ESTILO.md|fundo preto;grade de pontos sutil"
+],
+[
+"palette:"
+],
+[
+"big:Montserrat|e uma palavra em <span class=it>itálico</span>"
+],
+[
+"icon:claude.png|ícone com brilho|"
+],
+[
+"vs:logo chapada pequena|marca grande e viva"
+],
+[
+"curve:"
+],
+[
+"big:desliza|nunca pula"
+],
+[
+"num:3|s|no máximo por cena|"
+],
+[
+"stamp:REGRA ESCRITA|lime"
+],
+[
+"folder:biblioteca|estilo-escuro/;estilo-colagem/;estilo-3d/"
+],
+[
+"grid:clawd-notebook.png;clawd-detetive.png;clawd-pulando.png;claude.png"
+],
+[
+"big:as perguntas|que todo mundo faz"
+],
+[
+"stamp:NÃO|lime"
+],
+[
+"list:COMPUTADOR|qualquer um serve;o pesado vai pra nuvem"
+],
+[
+"num:1|real|de servidor, menos que isso|"
+],
+[
+"stamp:NÃO|lime"
+],
+[
+"chat:Pode rodar o comando pra mim?|Claro, rodando agora…"
+],
+[
+"big:isso é copiar?|"
+],
+[
+"vs:copiar a história|aprender o estilo"
+],
+[
+"list:NUNCA COPIE|a história;a voz;a imagem"
+],
+[
+"big:todo mundo estuda referência|agora a IA estuda por você"
+],
+[
+"big:e se eu|não tiver ideia?"
+],
+[
+"num:31|x|o outlier é o seu tema|labs.jpg"
+],
+[
+"list:A FÓRMULA|assunto quente;estilo da biblioteca;a sua ideia"
+],
+[
+"vs:primeira vez: uma tarde|depois: muito mais rápido"
+],
+[
+"stamp:UMA VEZ SÓ|lime"
+],
+[
+"list:3 NICHOS|culinária;finanças;futebol"
+],
+[
+"sticker:frigideira.png|culinária"
+],
+[
+"list:ESTILO DA RECEITA|câmera de cima;corte a cada ingrediente;texto com a quantidade"
+],
+[
+"vs:gravação do jeito que der|montagem no estilo viral"
+],
+[
+"num:12|%|ao ano, o número gigante|"
+],
+[
+"sticker:moedas.png|o assunto da semana"
+],
+[
+"list:ESTILO DO FUTEBOL|escudo no 1º segundo;foto do jogador;pergunta polêmica"
+],
+[
+"big:não é o assunto|é a estrutura que prende"
+],
+[
+"big:por que não|um prompt salvo?"
+],
+[
+"vs:prompt colado|skill instalada"
+],
+[
+"stamp:TODA VEZ|lime"
+],
+[
+"folder:clonar-estilo-de-video|SKILL.md;exemplos/;scripts/extrair_quadros.sh"
+],
+[
+"icon:anthropic.png|mais skills, não mais agentes|"
+],
+[
+"list:UM AGENTE + SKILLS|roteiro;estilo;edição;publicação"
+],
+[
+"grid:clawd-notebook.png;clawd-detetive.png;clawd-pulando.png;claude.png"
+],
+[
+"big:cada correção|vira regra"
+],
+[
+"stamp:NUNCA O MESMO ERRO 2X|lime"
+],
+[
+"big:3 novidades|dos últimos dias"
+],
+[
+"icon:instagram.png|Instagram|2 de dezembro"
+],
+[
+"stamp:ALCANCE CORTADO|red"
+],
+[
+"toggle:Rótulo de IA"
+],
+[
+"chat:Meu post foi marcado por engano|Você pode pedir uma revisão"
+],
+[
+"icon:youtube.png|YouTube Studio|"
+],
+[
+"list:YOUTUBE STUDIO|ajuda + análise juntas;padrões de conteúdo;resumo do canal;fidelidade do público"
+],
+[
+"vs:YouTube acha o outlier|a skill clona o estilo"
+],
+[
+"icon:claude.png|Claude Design|1º de dezembro"
+],
+[
+"list:NA MESMA CONVERSA|skill de estilo;capa;cenas"
+],
+[
+"big:o manual|e quem aplica, juntos"
+],
+[
+"vs:produzir com IA|ser transparente"
+],
+[
+"stamp:SAI NA FRENTE|lime"
+],
+[
+"step:10|A prova"
+],
+[
+"stamp:ESTE VÍDEO|lime"
+],
+[
+"list:ESTE VÍDEO|voz por IA;cenas por IA;servidor na nuvem;zero editor"
+],
+[
+"grid:labs.jpg;maestros.jpg;fabiano.jpg;talk.jpg"
+],
+[
+"vs:curso e plano pago|uma pasta certa"
+],
+[
+"duo:barry.jpg|Barry Zhang|mahesh.jpg|Mahesh Murag"
+],
+[
+"big:a inteligência existe|falta a experiência"
+],
+[
+"step:11|Os 4 erros"
+],
+[
+"list:OS 4 ERROS|1 · vídeo inteiro de uma vez"
+],
+[
+"list:OS 4 ERROS|1 · vídeo inteiro de uma vez;2 · uma referência só"
+],
+[
+"list:OS 4 ERROS|1 · vídeo inteiro de uma vez;2 · uma referência só;3 · cópia de cópia"
+],
+[
+"list:OS 4 ERROS|1 · vídeo inteiro de uma vez;2 · uma referência só;3 · cópia de cópia;4 · copiar história e áudio"
+],
+[
+"num:99|%|das pessoas ficam pra trás|"
+],
+[
+"step:12|Rotina diária"
+],
+[
+"week:1"
+],
+[
+"week:2"
+],
+[
+"week:7"
+],
+[
+"vs:fim de semana editando|fim de semana criando"
+],
+[
+"big:processo|não dinheiro"
+],
+[
+"big:resumindo|tudo de hoje"
+],
+[
+"icon:anthropic.png|skill > agente|"
+],
+[
+"vs:1 quadro por segundo|10 quadros por segundo"
+],
+[
+"list:RESUMO|3 ou 4 referências;biblioteca de estilo;regras fixas"
+],
+[
+"pin:"
+],
+[
+"stamp:QUEM INSTALA HOJE|lime"
+],
+[
+"stamp:QUEM DEIXA PRA DEPOIS|red"
+],
+[
+"chat:Vou clonar o estilo do…|Comenta aqui embaixo 👇"
+],
+[
+"big:eu leio|e respondo todos"
+],
+[
+"like:"
+],
+[
+"sub:"
+],
+[
+"cut:clawd-pulando.png|até amanhã"
+]
+]
