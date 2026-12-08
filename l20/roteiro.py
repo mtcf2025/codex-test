@@ -323,7 +323,7 @@ if __name__ == "__main__":
     # PADRÃO DO CLIPE (Manel, 08/12): a qualidade do clipe "08.12.2026 - CLIPE TESTE 15s - motor v2" vale nos 20 min, minuto a minuto
     RICOS = {"chat", "prompt", "model", "download", "dialog", "term", "folder", "menu", "toggle", "pin", "catalog", "grid", "icon",
              "circle", "film", "maze", "plans", "fan", "phones", "layers", "docassets", "nodes", "choice", "slots", "pic", "photo",
-             "duo", "cut", "sticker", "strip", "sub", "like", "curve", "palette", "num", "table", "bars", "flip", "buy"}
+             "duo", "cut", "sticker", "strip", "sub", "like", "curve", "palette", "num", "table", "bars", "flip", "buy", "artifact", "dock", "perms"}
     t, mins = 0.0, {}
     for f, bs in zip(falas, beats):
         m = int(t // 60); mins.setdefault(m, []).extend(b.split(":")[0] for b in bs); t += len(f.split()) / 2.95 + 0.12
