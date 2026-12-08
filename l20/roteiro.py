@@ -320,3 +320,17 @@ if __name__ == "__main__":
     for b in rep[:15]: print("  repetido:", b)
     for i in seq[:15]: print("  em sequência:", i, beats[i][0][:50])
     if texto / len(flat) > 0.25: print("  ALERTA: mais de 25% dos beats são só texto (big/stamp). Troque por tela real ou ilustração.")
+    # PADRÃO DO CLIPE (Manel, 08/12): a qualidade do clipe "08.12.2026 - CLIPE TESTE 15s - motor v2" vale nos 20 min, minuto a minuto
+    RICOS = {"chat", "prompt", "model", "download", "dialog", "term", "folder", "menu", "toggle", "pin", "catalog", "grid", "icon",
+             "circle", "film", "maze", "plans", "fan", "phones", "layers", "docassets", "nodes", "choice", "slots", "pic", "photo",
+             "duo", "cut", "sticker", "strip", "sub", "like", "curve", "palette", "num", "table", "bars", "flip", "buy"}
+    t, mins = 0.0, {}
+    for f, bs in zip(falas, beats):
+        m = int(t // 60); mins.setdefault(m, []).extend(b.split(":")[0] for b in bs); t += len(f.split()) / 2.95 + 0.12
+    ruins = []
+    for m, ts in sorted(mins.items()):
+        ricos = [x for x in ts if x in RICOS]; big = ts.count("big"); stamp = ts.count("stamp")
+        ok = len(ricos) / len(ts) >= 0.7 and big <= 1 and stamp <= 1 and len(set(ricos)) >= 4
+        if not ok: ruins.append(m)
+        print(f"  min {m:02d}: {len(ts)} beats, ricos {len(ricos)/len(ts):.0%}, tipos {len(set(ricos))}, big {big}, stamp {stamp} {'ok' if ok else 'REPROVADO'}")
+    print("PADRÃO DO CLIPE:", "APROVADO" if not ruins else f"REPROVADO nos minutos {ruins} (reescreva esses beats antes da voz)")
