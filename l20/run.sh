@@ -8,7 +8,7 @@ PY=/workspace/venv/bin/python
 ( $PY -m playwright install-deps chromium > /tmp/deps.log 2>&1; echo deps-ok >> /tmp/deps.log ) &
 if [ "$1" != render ]; then
   ffmpeg -loglevel error -y -i $R/vozes/helio-15s.mp3 -ac 1 -ar 24000 $W/ref.wav
-  SPEED=${SPEED:-1.2} $PY $V/tts.py $W/ref.wav $R/vozes/helio-15s.txt $V/falas.json $W/voz
+  OLD_FALAS=$W/falas_old.json OLD_DIR=$W/voz_old SPEED=${SPEED:-1.2} $PY $V/tts.py $W/ref.wav $R/vozes/helio-15s.txt $V/falas.json $W/voz
   T1=$(date +%s); echo "voz $((T1-T0)) s"; echo VOZ-OK
   [ "$1" = voz ] && exit 0
 fi

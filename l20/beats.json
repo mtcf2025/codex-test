@@ -623,6 +623,109 @@
 "stamp:SAI NA FRENTE|lime"
 ],
 [
+"stamp:O TRUQUE DO ESTÚDIO|lime"
+],
+[
+"vs:o seu quadro|o quadro da referência"
+],
+[
+"chat:Compara meu quadro com a referência, sem dó|Fonte menor, cor mais apagada, falta o brilho no ícone…"
+],
+[
+"list:O FISCAL CONFERE|tamanho da fonte;cor de destaque;brilho do ícone;entrada do texto"
+],
+[
+"folder:biblioteca|ESTILO.md · regra nova;movimento.md;assets/"
+],
+[
+"big:nunca mais volta|agora é regra escrita"
+],
+[
+"num:10|erros|na primeira rodada|",
+"num:3|erros|na segunda rodada|"
+],
+[
+"num:3|rodadas|e não três meses|"
+],
+[
+"list:5 QUADROS PRO FISCAL|abertura;número na tela;lista;transição;final"
+],
+[
+"num:2|minutos|pra conferir tudo|"
+],
+[
+"stamp:AÍ JÁ FOI|red"
+],
+[
+"stamp:O ERRO MORRE ANTES|lime"
+],
+[
+"big:1 vídeo|vira 7 conteúdos"
+],
+[
+"grid:clawd-notebook.png;clawd-detetive.png;clawd-pulando.png;claude.png"
+],
+[
+"icon:youtube.png|vídeo longo|cria autoridade"
+],
+[
+"list:3 CORTES VERTICAIS|Reels;Shorts;TikTok"
+],
+[
+"icon:instagram.png|mesmo estilo|reconhece na hora"
+],
+[
+"list:CARROSSEL|passo 1;passo 2;passo 3;salva pra depois"
+],
+[
+"chat:Resume a lição principal em um post curto|A Anthropic parou de criar agentes. Eis o que isso muda…"
+],
+[
+"pin:"
+],
+[
+"big:1 roteiro|7 formatos"
+],
+[
+"num:10|pessoas|de equipe que você não precisa|"
+],
+[
+"vs:trabalhar mais|reaproveitar melhor"
+],
+[
+"menu:Corte;Vídeo longo;Seu canal"
+],
+[
+"num:210|conteúdos|em 30 dias|"
+],
+[
+"folder:clonar-estilo-de-video|SKILL.md;referencias/;biblioteca/"
+],
+[
+"stamp:TIRA PRINT|lime"
+],
+[
+"list:CHECKLIST|gancho em 3 segundos"
+],
+[
+"num:3|s|no máximo por cena|"
+],
+[
+"photo:dario.png|Dario Amodei|CEO · Anthropic"
+],
+[
+"toggle:Rótulo de IA"
+],
+[
+"pin:"
+],
+[
+"vs:o seu quadro|o quadro da referência"
+],
+[
+"list:CHECKLIST|gancho em 3 s;cenas de até 3 s;nomes e logos oficiais;rótulo de IA;link fixado;fiscal lado a lado"
+],
+[
 "step:10|A prova"
 ],
 [
