@@ -28,7 +28,7 @@ R = [
 ("Primeiro motivo: tirar você do ChatGPT e do Claude.",
  ["choice:ChatGPT e Claude|Muse da Meta"], "1. Tirar você do|ChatGPT e do Claude"),
 ("Segundo: criar o hábito. Quanto mais você usa, mais difícil fica sair.",
- ["curve:"], "2. Criar|o hábito"),
+ ["slots:O HÁBITO|testa;usa todo dia;não sai mais"], "2. Criar|o hábito"),
 ("Terceiro: você gosta, indica pros amigos, e o Muse cresce no boca a boca.",
  ["cut:muse/muse-megafone.png|boca a boca"], "3. Você|indica"),
 ("Só fica de olho: o grátis tem limite de uso, e pra usar mais tem assinatura.",
@@ -48,7 +48,7 @@ if __name__ == "__main__":
     js = ("window.VERT=true;window.TITLES=" + json.dumps(tit, ensure_ascii=False) +
           ";window.MASCOTS=['muse/muse-acenando.png','muse/muse-pensando.png','muse/muse-comemorando.png']"
           ";window.CHARS=['muse/muse-apontando.png','muse/muse-foguete.png','muse/muse-comemorando.png']"
-          ";window.FILL=['wall','char','dashed'];")
+          ";window.FILL=['char','dashed'];window.NOWALL=true;")
     open(f"{out}/injM.js", "w").write(js)
     w = sum(len(f.split()) for f in falas); print(len(falas), "falas", w, "palavras", f"~{w/3.36:.0f} s a 1.2")
     flat = [b for bs in beats for b in bs]; print("repetidos:", [b for b, n in Counter(flat).items() if n > 1])
