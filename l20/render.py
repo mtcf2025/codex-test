@@ -19,7 +19,10 @@ def work(k):
         pg.goto(HTML)
         pg.wait_for_load_state("networkidle")
         pg.evaluate("document.fonts.ready")
-        pg.evaluate(f"window.SEGS={json.dumps(SEGS)}")
+        inj = f"window.SEGS={json.dumps(SEGS)}"
+        if os.environ.get("BEATS"):
+            inj += f";window.BEATS={open(os.environ['BEATS']).read()};window.FALAS={open(os.environ['FALAS_TELA']).read()}"
+        pg.evaluate(inj)
         for i in range(k, N, W):
             pg.evaluate(f"frame({i / FPS})")
             pg.screenshot(path=f"{OUT}/{i:05d}.jpg", type="jpeg", quality=88)
