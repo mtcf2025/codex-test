@@ -1,13 +1,13 @@
 #!/bin/bash
 # Clipe v2 no pod: voz Helio 1.15 + render + mux. Saída em /workspace/vps1min2/
 set -e
-T0=$(date +%s); W=/workspace/vps1min2; R=$(cd "$(dirname "$0")/.." && pwd); V=$R/vps2
+T0=$(date +%s); W=/workspace/vps1min${OUT:-2}; R=$(cd "$(dirname "$0")/.." && pwd); V=$R/vps2
 mkdir -p $W; cd $W; exec > >(tee -a $W/log.txt) 2>&1
 echo "inicio $(date -u +%T)"
 PY=/workspace/venv/bin/python
 ( $PY -m playwright install-deps chromium > /tmp/deps.log 2>&1; echo deps-ok >> /tmp/deps.log ) &
 ffmpeg -loglevel error -y -i $R/vozes/helio-15s.mp3 -ac 1 -ar 24000 $W/ref.wav
-[ "$1" = render ] || SPEED=1.15 $PY $V/tts.py $W/ref.wav $R/vozes/helio-15s.txt $V/falas.json $W/voz
+[ "$1" = render ] || SPEED=${SPEED:-1.15} $PY $V/tts.py $W/ref.wav $R/vozes/helio-15s.txt $V/falas.json $W/voz
 T1=$(date +%s); echo "voz $((T1-T0)) s"; cat $W/voz/segs.json; echo; echo VOZ-OK
 [ "$1" = voz ] && exit 0
 while ! grep -q deps-ok /tmp/deps.log; do sleep 2; done
