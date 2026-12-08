@@ -1,0 +1,131 @@
+{
+ "falas": [
+  [
+   "O Google está liberando duas placas de vídeo pra você rodar inteligência artificial de graça.",
+   [
+    "gpus:GOOGLE · DE GRAÇA",
+    "icon:google/google-g.png|2 GPUs|de graça"
+   ],
+   "Google liberou|2 GPUs de graça"
+  ],
+  [
+   "E dá pra economizar nas suas assinaturas de IA. Mas ninguém te mostra o passo a passo.",
+   [
+    "cut:google/gemini-mascote-pensando.png|passo a passo"
+   ],
+   "Ninguém mostra|o passo a passo"
+  ],
+  [
+   "Passo um: entra no Kaggle. Ele é do próprio Google, então pode criar a sua conta tranquilo.",
+   [
+    "icon:google/kaggle.svg|Kaggle|do Google"
+   ],
+   "1. Entra|no Kaggle"
+  ],
+  [
+   "Passo dois: cria um notebook e escolhe a GPU nas configurações. São duas T4 ou uma P100, de graça.",
+   [
+    "slots:ACELERADOR GRÁTIS|GPU T4 x2;GPU P100;zero reais"
+   ],
+   "2. Liga a GPU|no notebook"
+  ],
+  [
+   "Cada sessão roda até doze horas seguidas.",
+   [
+    "num:12|horas|por sessão"
+   ],
+   "Até 12 horas|por sessão"
+  ],
+  [
+   "E deixa a internet ligada nas configurações, pra conseguir baixar os modelos.",
+   [
+    "nodes:Kaggle;Internet;Hugging Face"
+   ],
+   "Internet|ligada"
+  ],
+  [
+   "Passo três: instala a extensão do Claude no Chrome.",
+   [
+    "icon:claude.png|Claude no Chrome|extensão"
+   ],
+   "3. Claude|no Chrome"
+  ],
+  [
+   "E deixa o Claude fazer toda a parte chata, que envolve código.",
+   [
+    "cut:clawd-notebook.png|zero código"
+   ],
+   "Ele faz|o código"
+  ],
+  [
+   "O pedido é simples: cria um notebook novo e configura a IA que eu quero rodar.",
+   [
+    "prompt:PEDIDO AO CLAUDE · KAGGLE|Cria um notebook novo no Kaggle com GPU T4 x2 e configura essa IA pra rodar aqui"
+   ],
+   "O pedido|é simples"
+  ],
+  [
+   "Passo quatro: pega o link do modelo no Hugging Face e manda o Claude instalar no notebook.",
+   [
+    "chat:Instala esse modelo do Hugging Face no meu notebook do Kaggle|Pronto ✓ Modelo instalado e rodando na GPU T4"
+   ],
+   "4. Link do|Hugging Face"
+  ],
+  [
+   "Dá pra rodar o Wan pra gerar vídeo e o Qwen pra texto e código.",
+   [
+    "slots:DÁ PRA RODAR|Wan · vídeo;Qwen · texto;Qwen · código"
+   ],
+   "Vídeo, texto|e código"
+  ],
+  [
+   "E até um modelo de voz aberto, no lugar de pagar o ElevenLabs todo mês.",
+   [
+    "choice:pagar ElevenLabs todo mês|voz aberta na GPU grátis"
+   ],
+   "Voz sem|mensalidade"
+  ],
+  [
+   "Pronto: qualquer IA aberta rodando de graça, na máquina do Google.",
+   [
+    "stamp:DE GRAÇA|lime"
+   ],
+   "Rodando|de graça"
+  ],
+  [
+   "Só fica de olho: o tempo de GPU grátis tem limite por semana. Terminou, desliga a sessão.",
+   [
+    "sticker:moedas.png|tem limite"
+   ],
+   "GPU grátis|tem limite"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "cut:google/gemini-mascote-trofeu.png|comenta DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ]
+ ],
+ "mascotes": [
+  "google/gemini-mascote-acenando.png",
+  "clawd-pulando.png",
+  "google/gemini-mascote-pulando.png"
+ ],
+ "chars": [
+  "clawd-notebook.png",
+  "google/gemini-mascote-cafe.png",
+  "clawd-detetive.png"
+ ],
+ "voz": {
+  "Kaggle": "Kégou",
+  "Hugging Face": "Râguin Fêis",
+  "Qwen": "Quén",
+  "Wan": "Uán",
+  "T4": "tê quatro",
+  "P100": "pê cem",
+  "ElevenLabs": "Ilévem Labs",
+  "IA": "I A"
+ }
+}
