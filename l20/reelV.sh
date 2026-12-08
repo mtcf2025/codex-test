@@ -15,7 +15,7 @@ rm -rf $W/f; VW=1080 VH=1920 INJ_JS=$D/inj.js BEATS=$D/beats.json FALAS_TELA=$D/
 T2=$(date +%s); echo "render $((T2-T1)) s"
 # trilha embutida (Manel, 08/12): música padrão baixinha, abaixa mais quando a voz fala, some no fim. MUSICA=1..5 (padrão: dia do ano)
 N=${MUSICA:-$(( $(date +%j | sed 's/^0*//') % 5 + 1 ))}; [ -f /workspace/musicas/0$N.mp3 ] || bash $V/musicas.sh
-ffmpeg -loglevel error -y -i $W/voz/narracao.wav -stream_loop -1 -i /workspace/musicas/0$N.mp3 -filter_complex "[1:a]aresample=48000,ac=1,loudnorm=I=-16:TP=-1.5,volume=0.22[m];[0:a]aresample=48000,asplit[v][sc];[m][sc]sidechaincompress=threshold=0.02:ratio=5:attack=30:release=500[md];[v][md]amix=inputs=2:duration=first:normalize=0,afade=t=out:st=$(python3 -c "print(max(0,$DUR-2.2))"):d=2[a]" -map "[a]" -ar 48000 $W/mix.wav
+ffmpeg -loglevel error -y -i $W/voz/narracao.wav -stream_loop -1 -i /workspace/musicas/0$N.mp3 -filter_complex "[1:a]loudnorm=I=-16:TP=-1.5,aresample=48000,aformat=channel_layouts=mono,volume=0.22[m];[0:a]aresample=48000,aformat=channel_layouts=mono,asplit[v][sc];[m][sc]sidechaincompress=threshold=0.02:ratio=5:attack=30:release=500[md];[v][md]amix=inputs=2:duration=first:normalize=0,afade=t=out:st=$(python3 -c "print(round(max(0,$DUR-2.2),2))"):d=2[a]" -map "[a]" -ar 48000 $W/mix.wav
 echo "musica $N"
 ffmpeg -loglevel error -y -framerate 30 -i $W/f/%05d.jpg -i $W/mix.wav -c:v libx264 -preset slow -crf 25 -maxrate 900k -bufsize 1800k -pix_fmt yuv420p -c:a aac -b:a 96k -shortest -movflags +faststart $W/reel.mp4
 ffmpeg -loglevel error -y -i $W/reel.mp4 -vf "fps=1/2.5,scale=216:-1,tile=10x4" -frames:v 1 $W/folha.jpg
