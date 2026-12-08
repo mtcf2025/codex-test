@@ -1,0 +1,53 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<!-- teste30 v2 · padrao do canal Manoel Thiago (ref. video 6oyCs5clXag): fundo grafite, centralizado,
+     kicker cinza, titulo branco pesado em caixa alta, numero em serifa italica coral, barra vermelha, selo inclinado. window.render(t) -->
+<style>
+@font-face{font-family:MS;src:url(fontes/Montserrat.ttf);font-weight:100 900}
+@font-face{font-family:PF;src:url(fontes/PlayfairDisplay-Italic.ttf);font-style:italic}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#0B0B0C;color:#F5F3EF;font-family:MS,sans-serif}
+#bg{position:absolute;inset:0;background:radial-gradient(ellipse 70% 65% at 50% 46%,#202022 0%,#141415 55%,#09090A 100%)}
+#grao{position:absolute;inset:0;opacity:.05;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+#handle{position:absolute;left:70px;top:58px;font-weight:600;font-size:26px;letter-spacing:.02em;color:rgba(245,243,239,.82)}
+.cena{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;visibility:hidden;padding-bottom:120px}
+.kk{font-weight:600;font-size:26px;letter-spacing:.42em;color:rgba(245,243,239,.48);margin-bottom:26px}
+.big{font-weight:800;font-size:124px;line-height:1.04;text-transform:uppercase;text-align:center;max-width:1500px;letter-spacing:-.005em}
+.big .n{font-family:PF;font-style:italic;font-weight:400;color:#E2553F;font-size:1.12em;margin-right:.18em;letter-spacing:0}
+.barra{height:7px;background:#E2553F;margin-top:34px;border-radius:2px}
+.sub{margin-top:26px;font-weight:600;font-size:28px;letter-spacing:.06em;color:rgba(245,243,239,.45)}
+#cap{position:absolute;left:0;right:0;bottom:118px;text-align:center;font-weight:600;font-size:40px;line-height:1.35;padding:0 260px;color:#F5F3EF}
+#cap .w{opacity:.18}#cap .w.on{opacity:1}
+#selo{position:absolute;right:120px;bottom:120px;border:5px solid #E2553F;color:#E2553F;font-weight:800;font-size:34px;letter-spacing:.08em;padding:12px 26px;border-radius:6px;transform:rotate(-8deg);opacity:0}
+#prog{position:absolute;left:0;bottom:0;height:5px;background:#E2553F;width:0;opacity:.85}
+</style></head><body>
+<div id="bg"></div><div id="grao"></div>
+<div id="handle">@manoelthiago_</div>
+<div id="palco"></div><div id="cap"></div><div id="selo"></div><div id="prog"></div>
+<script src="legenda.js"></script><script src="dados.js"></script>
+<script>
+const palco=document.getElementById('palco'),cap=document.getElementById('cap'),selo=document.getElementById('selo');
+const els=window.DADOS.map(s=>{const d=document.createElement('div');d.className='cena';
+ d.innerHTML=`<div class="kk">${s.kick}</div><div class="big"><span class="n">${s.n}</span>${s.big}</div><div class="barra"></div><div class="sub">${s.sub}</div>`;
+ palco.appendChild(d);return {d,kk:d.querySelector('.kk'),big:d.querySelector('.big'),barra:d.querySelector('.barra'),sub:d.querySelector('.sub')}});
+const ease=q=>1-Math.pow(1-Math.min(1,Math.max(0,q)),3);
+function esc(x){return x.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+let cs=-1,cb=-1;
+function render(t){
+ const F=window.F;let si=F.length-1;for(let i=0;i<F.length;i++){if(t>=F[i][0]&&t<F[i][1]){si=i;break}}
+ const lt=t-F[si][0],dur=F[si][1]-F[si][0],e=els[si],sc=window.DADOS[si];
+ els.forEach((x,i)=>{x.d.style.opacity=i===si?1:0;x.d.style.visibility=i===si?'visible':'hidden'});
+ const out=ease((lt-(dur-0.35))/0.35); // saida suave
+ e.kk.style.opacity=ease(lt/0.4)*(1-out);
+ const qb=ease((lt-0.1)/0.55); e.big.style.opacity=qb*(1-out); e.big.style.transform=`translateY(${(1-qb)*40}px) scale(${1+0.012*Math.min(lt,dur)/dur})`;
+ e.barra.style.width=(ease((lt-0.45)/0.5)*220)+'px'; e.barra.style.opacity=1-out;
+ e.sub.style.opacity=ease((lt-0.7)/0.5)*(1-out);
+ const qs=ease((lt-1.1)/0.35); selo.textContent=sc.selo; selo.style.opacity=qs*(1-out);
+ selo.style.transform=`rotate(-8deg) scale(${1.6-0.6*qs})`;
+ const B=window.B[si];let bi=B.length-1;for(let i=0;i<B.length;i++){if(lt<B[i][1]){bi=i;break}}
+ if(si!==cs||bi!==cb){cs=si;cb=bi;cap.innerHTML=B[bi][2].split(' ').map(w=>`<span class="w">${esc(w)}</span>`).join(' ')}
+ const p=Math.max(0,(lt-B[bi][0])/(B[bi][1]-B[bi][0]));const ws=cap.querySelectorAll('.w');const n=Math.floor(p*ws.length*1.12)+1;
+ ws.forEach((w,i)=>w.className='w'+(i<n?' on':''));
+ document.getElementById('prog').style.width=(100*t/F[F.length-1][1])+'%';
+}
+window.render=render;
+</script></body></html>
