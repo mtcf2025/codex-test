@@ -14,7 +14,7 @@ DUR=$($PY -c "import json;s=json.load(open('$W/voz/segs.json'));print(s[-1][1]+0
 [ -n "$SO_AUDIO" ] && [ -d $W/f ] || { rm -rf $W/f; VW=1080 VH=1920 INJ_JS=$D/inj.js BEATS=$D/beats.json FALAS_TELA=$D/falas_tela.json WORKERS=${WORKERS:-12} $PY $V/render.py $W/voz/segs.json $DUR $W/f; }
 T2=$(date +%s); echo "render $((T2-T1)) s"
 # trilha embutida (Manel, 08/12): música padrão baixinha (~10 dB sob a voz), áudio final em -14 LUFS, abaixa mais quando a voz fala, some no fim. MUSICA=1..5 (padrão: dia do ano)
-N=${MUSICA:-1}; [ -f /workspace/musicas/0$N.mp3 ] || bash $V/musicas.sh
+N=1  # trilha única aprovada pelo Manel (08/12); não trocar sem ele pedir; [ -f /workspace/musicas/0$N.mp3 ] || bash $V/musicas.sh
 ffmpeg -loglevel error -y -i $W/voz/narracao.wav -stream_loop -1 -i /workspace/musicas/0$N.mp3 -filter_complex "[1:a]loudnorm=I=-16:TP=-1.5,aresample=48000,aformat=channel_layouts=mono,volume=0.22[m];[0:a]aresample=48000,aformat=channel_layouts=mono,asplit[v][sc];[m][sc]sidechaincompress=threshold=0.03:ratio=3:attack=40:release=600[md];[v][md]amix=inputs=2:duration=first:normalize=0,afade=t=out:st=$(python3 -c "print(round(max(0,$DUR-2.2),2))"):d=2,loudnorm=I=-14:TP=-1.5:LRA=11[a]" -map "[a]" -ar 48000 $W/mix.wav
 echo "musica $N"
 ffmpeg -loglevel error -y -framerate 30 -i $W/f/%05d.jpg -i $W/mix.wav -c:v libx264 -preset slow -crf 25 -maxrate 900k -bufsize 1800k -pix_fmt yuv420p -c:a aac -b:a 96k -shortest -movflags +faststart $W/reel.mp4

@@ -1,5 +1,5 @@
 #!/bin/bash
-# Baixa as 5 trilhas padrão (troca sozinho quando o musicas.json muda) (Pixabay Content License) para o volume e corta os clipes de 10 s. Uso: bash musicas.sh
+# Baixa a trilha padrão (troca sozinho quando o musicas.json muda) (Pixabay Content License) para o volume e corta os clipes de 10 s. Uso: bash musicas.sh
 set -e; V=$(cd "$(dirname "$0")" && pwd); M=/workspace/musicas; mkdir -p $M/clipes
 python3 - "$V/musicas.json" "$M" <<'PY'
 import json,sys,subprocess,os
