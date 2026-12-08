@@ -15,7 +15,7 @@ os.makedirs(OUT, exist_ok=True)
 def work(k):
     with sync_playwright() as p:
         b = p.chromium.launch(args=["--no-sandbox", "--disable-gpu"])
-        pg = b.new_page(viewport={"width": 1920, "height": 1080})
+        pg = b.new_page(viewport={"width": int(os.environ.get("VW", 1920)), "height": int(os.environ.get("VH", 1080))})
         pg.goto(HTML)
         pg.wait_for_load_state("networkidle")
         pg.evaluate("document.fonts.ready")
@@ -24,6 +24,8 @@ def work(k):
             inj += f";window.BEATS={open(os.environ['BEATS']).read()};window.FALAS={open(os.environ['FALAS_TELA']).read()}"
         if os.environ.get("FILL"):
             inj += f";window.FILL={os.environ['FILL']}"
+        if os.environ.get("INJ_JS"):
+            inj = open(os.environ["INJ_JS"]).read() + inj
         pg.evaluate(inj)
         for i in range(k, N, W):
             pg.evaluate(f"frame({i / FPS})")
