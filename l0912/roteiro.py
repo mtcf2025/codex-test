@@ -235,7 +235,7 @@ R = [
 ("Nos três casos, a lógica é a mesma: referência, skill, prova, cofre.", ["nodes:Referência;Skill;Prova;Cofre"]),
 # ===== CAP 15: rotina diária =====
 ("Capítulo quinze. A rotina diária, depois que o setup está pronto.", ["step:15|Rotina diária"]),
-("De manhã, você escolhe um assunto que está bombando no seu nicho.", ["grid:" + MAE.replace("maestrosdaia_Ech1vDJjWAE.jpg;", "") + "|Maestros da IA|ref"]),
+("De manhã, você escolhe um assunto que está bombando no seu nicho.", ["grid:" + MAE.replace(Y + "maestrosdaia_Ech1vDJjWAE.jpg;", "") + "|Maestros da IA|ref"]),
 ("Pede o roteiro pra IA, curto, com gancho nos três primeiros segundos.", ["prompt:ROTEIRO DO DIA|Escreve um roteiro de 60 segundos sobre esse assunto, com gancho nos 3 primeiros segundos"]),
 ("Roda a skill de estilo. Ela devolve o plano de edição.", ["term:skill estilo-motion;plano · 14 cenas;tempo total · 58 s;aguardando aprovação"]),
 ("Você aprova o plano, ela gera o vídeo.", ["dialog:confiar|Gerar o vídeo com este plano?"]),
