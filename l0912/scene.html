@@ -74,7 +74,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:#0b0c0d;font-fam
 <script>
 const A='assets/';
 const LIME='#c6f432',ORANGE='#ff6a2b',RED='#ff3b3b',GREEN='#2fbf71',BLUE='#4f7cff',PURPLE='#8b5cf6',TEAL='#14b8a6',CLAUDE='#d97757';
-const THUMBS=Array.from({length:40},(_,i)=>`thumbs/t${i}.jpg`);
+const THUMBS=["real/yt/Orafavoss_B2YavPCPJsY.jpg", "real/yt/Orafavoss_LVq0yrhbUy0.jpg", "real/yt/Orafavoss_YBDj164W5Fw.jpg", "real/yt/Orafavoss_gNSnCDo55pg.jpg", "real/yt/Orafavoss_jcmdrJtaf-U.jpg", "real/yt/Orafavoss_oID1PzQGwI4.jpg", "real/yt/Orafavoss_rbn3a8WwZIY.jpg", "real/yt/Orafavoss_yxl8YzE3rLM.jpg", "real/yt/canal-labs_3tViOaG8NV8.jpg", "real/yt/canal-labs_LzURZXJQhrM.jpg", "real/yt/canal-labs_XAy4qR8msG0.jpg", "real/yt/canal-labs_bZG4ggXvdvE.jpg", "real/yt/canal-labs_ih2e18DR7BM.jpg", "real/yt/canal-labs_jva-WNYcHHc.jpg", "real/yt/canal-labs_pdNn-BsbOTA.jpg", "real/yt/canal-labs_tmgwfcIcD0w.jpg", "real/yt/fabianocarvalhojr_3DvGmZH7x4s.jpg", "real/yt/fabianocarvalhojr_3xEPyTmdq_c.jpg", "real/yt/fabianocarvalhojr_66eVqpoA1Bs.jpg", "real/yt/fabianocarvalhojr_AiRUmnh2nAk.jpg", "real/yt/fabianocarvalhojr_LhGhP1vxA8w.jpg", "real/yt/fabianocarvalhojr__8kyKG-42GM.jpg", "real/yt/fabianocarvalhojr__wBsJiQANbw.jpg", "real/yt/fabianocarvalhojr_eKGoxccxEOs.jpg", "real/yt/maestrosdaia_1Pi1Gcqwuuc.jpg", "real/yt/maestrosdaia_7fUt20ytjUA.jpg", "real/yt/maestrosdaia_9jwWtIxL0Kk.jpg", "real/yt/maestrosdaia_Ech1vDJjWAE.jpg", "real/yt/maestrosdaia_cjZiO-R8mp0.jpg", "real/yt/maestrosdaia_guk52GYzEqI.jpg", "real/yt/maestrosdaia_qj19tA1_bQI.jpg", "real/yt/maestrosdaia_t7tNh8saAiE.jpg"];
 const INV=['github.png'];
 const isPic=s=>/\.(jpg|png|jpeg)$/i.test(s||'');
 const isThumb=s=>/\.jpe?g$/i.test(s||'')&&!/barry|mahesh|dario/.test(s);
@@ -460,7 +460,8 @@ function filler(txt){const t=txt.toLowerCase();const k=keyword(txt);const o=[];
  if(/curso|pag|caro|cartão|real|reais|dinheiro/.test(t)) o.push(['buy',()=>({els:[[960,540,buy('Curso de Animação com IA','R$ 1.997'),'z',0]]})]);
  if(/movimento|desliz|anima|curva/.test(t)) o.push(['link',()=>({els:[[960,540,linkPill(k),'z',0]]})]);
  if(/erro|segredo|ninguém|maioria|pergunta/.test(t)) o.push(['dashed',()=>({els:[[960,500,dashed(5),'u',0],[960,860,pill(k,40),'d',.3]]})]);
- const CH=window.CHARS||['clawd-detetive.png','clawd-notebook.png','clawd-pulando.png'];
+ const BR=[[/nvidia/,['real/nvidia.png']],[/cloudflare/,['real/cloudflare.png']],[/pinterest/,['real/pinterest.png']],[/archive/,['real/archive.png']],[/github|commit|branch|pull request|cofre|repositório/,['github.png','real/git.png']],[/google|antigravity|gemini|neon|hydrogen|ai studio|z ai|openrouter|free llm|token|chave|motor/,['google/gemini-mascote-pensando.png','google/gemini-mascote-notebook.png','google/gemini-mascote-cafe.png','google/gemini-mascote-acenando.png']],[/labs|fabiano|maestros|canal|youtube|vídeo|viral/,['youtube.png','lupa.png','calendario.png']],[/dinheiro|dólar|centavo|pag|cartão|custo|gasta|saldo/,['moedas.png','maco-de-dinheiro.png','cartao-de-credito.png']]];
+ let CH=window.CHARS||['clawd-detetive.png','clawd-notebook.png','clawd-pulando.png'];for(const [re,im] of BR){if(re.test(t)){CH=[im[0],im[1%im.length],im[2%im.length]];break;}}
  if(/instal|baix|download/.test(t)) o.push(['download',()=>({screen:1,dark:1,fx:960,fy:470,els:[[960,540,downloadPage(),'u',0]]})]);
  if(/modelo|opus|sonnet|limite/.test(t)) o.push(['model',()=>({screen:1,dark:1,fx:1300,fy:500,els:[[960,520,modelMenu(),'u',0]]})]);
  if(/conect|junta|liga|mcp|voz|narra/.test(t)) o.push(['nodes',()=>({els:[[960,540,nodeDiag('Claude;Skill;YouTube'),'u',0]]})]);
