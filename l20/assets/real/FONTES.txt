@@ -5,3 +5,8 @@ google-datacenter-iowa.jpg: Wikimedia Commons "Google Data Center, Council Bluff
 google-datacenter-placa.jpg: Wikimedia Commons "Google data center.jpg"
 huggingface, qwen, chrome, chromestore, elevenlabs, gemini_logo, gemini_icon: Wikimedia Commons (SVG oficiais renderizados)
 nb3-gemini.png, nb3-flow.png, nb3-pics.png: blog.google (posts oficiais do Nano Banana 3, 08/12/2026)
+ffmpeg.png / ffmpeg-logo.png: Wikimedia Commons FFmpeg_icon.svg / FFmpeg_Logo_new.svg
+openai_icon.png / openai-logo.png: Wikimedia Commons ChatGPT-Logo.svg / OpenAI_Logo.svg (Whisper é da OpenAI)
+heygen.png: avatar oficial github.com/heygen-com
+hyperframes.svg: github.com/heygen-com/hyperframes docs/logo/light.svg
+ytdlp.svg: github.com/yt-dlp/yt-dlp .github/banner.svg

@@ -1,0 +1,130 @@
+{
+ "falas": [
+  [
+   "Os criadores mais espertos já estão editando vídeo com o Claude. E ninguém te mostra como.",
+   [
+    "icon:claude.png|Editor de vídeo|de graça no Claude",
+    "cut:clawd-notebook.png|editando sozinho"
+   ],
+   "Editor de vídeo|de graça no Claude"
+  ],
+  [
+   "Então aqui vai o passo a passo pra montar a sua linha de montagem inteira, só com ferramenta grátis.",
+   [
+    "slots:LINHA DE MONTAGEM|1 · pasta;2 · ferramentas;3 · estilo;4 · montagem"
+   ],
+   "Passo a passo|só ferramenta grátis"
+  ],
+  [
+   "Passo um: baixa o aplicativo do Claude no computador.",
+   [
+    "download:"
+   ],
+   "1. Baixa o|Claude no computador"
+  ],
+  [
+   "Cria uma pasta chamada Editor de Vídeo, com três pastas dentro: gravações, referências e exportados.",
+   [
+    "docassets:Editor de Vídeo|gravações;referências;exportados|real/reel-1.jpg;real/reel-2.jpg;real/reel-3.jpg"
+   ],
+   "Uma pasta|com 3 dentro"
+  ],
+  [
+   "E abre essa pasta numa sessão do Claude, no seu computador.",
+   [
+    "dialog:Claude|Abrir a pasta Editor de Vídeo nesta sessão?"
+   ],
+   "Abre a pasta|no Claude"
+  ],
+  [
+   "Passo dois: as ferramentas. HyperFrames, da HeyGen, faz as animações e os gráficos.",
+   [
+    "icon:real/heygen.png|HyperFrames|grátis, da HeyGen"
+   ],
+   "2. HyperFrames|anima tudo"
+  ],
+  [
+   "FFmpeg faz os cortes e a montagem.",
+   [
+    "prod:real/ffmpeg-logo.png|FFmpeg|corta e monta"
+   ],
+   "FFmpeg|corta e monta"
+  ],
+  [
+   "Whisper, da OpenAI, escreve as legendas sozinho.",
+   [
+    "icon:real/openai_icon.png|Whisper|legenda sozinho"
+   ],
+   "Whisper|faz a legenda"
+  ],
+  [
+   "E o yt-dlp baixa os vídeos que você quer estudar.",
+   [
+    "prod:real/ytdlp.svg|yt-dlp|baixa as referências"
+   ],
+   "yt-dlp|baixa referência"
+  ],
+  [
+   "Cola os links no Claude e pede pra ele instalar tudo. Ele resolve sozinho.",
+   [
+    "term:$ npx skills add heygen-com/hyperframes;$ brew install ffmpeg;$ pip install openai-whisper yt-dlp;✓ 4 ferramentas instaladas"
+   ],
+   "Ele instala|tudo sozinho"
+  ],
+  [
+   "Passo três: o estilo. Manda pro Claude de três a cinco Reels de um criador que você admira.",
+   [
+    "phones:real/reel-1.jpg;real/reel-2.jpg;real/reel-3.jpg|Reel 1;Reel 2;Reel 3"
+   ],
+   "3. Manda 3 a 5|Reels que você ama"
+  ],
+  [
+   "Ele desmonta tudo: corte, cor, fonte, ritmo e efeito sonoro. E vira uma folha de estilo.",
+   [
+    "check:1-5|Corte;Cor;Fonte;Ritmo;Efeito sonoro"
+   ],
+   "Vira a sua|folha de estilo"
+  ],
+  [
+   "Passo quatro: joga a sua gravação na pasta e pede o vídeo. Primeiro ele te mostra o roteiro visual, cena por cena.",
+   [
+    "prompt:PEDIDO AO CLAUDE · MONTAGEM|Monta um Reel vertical com a minha gravação, no estilo da folha. Primeiro me mostra o roteiro visual cena por cena"
+   ],
+   "4. Ele mostra|o plano antes"
+  ],
+  [
+   "Você aprova, pede ajuste, tipo texto maior, e ele entrega o vídeo pronto.",
+   [
+    "choice:pagar editor todo mês|Claude monta com ferramenta grátis",
+    "stamp:PRONTO|lime"
+   ],
+   "Aprova e|sai pronto"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ]
+ ],
+ "mascotes": [
+  "clawd-notebook.png",
+  "clawd-detetive.png",
+  "clawd-pulando.png"
+ ],
+ "chars": [
+  "claude.png",
+  "real/ffmpeg.png",
+  "real/heygen.png"
+ ],
+ "voz": {
+  "HyperFrames": "Ráiper Freimes",
+  "HeyGen": "Rei Djén",
+  "FFmpeg": "éfe éfe émpeg",
+  "Whisper": "Uíspar",
+  "OpenAI": "Ópen ei ái",
+  "yt-dlp": "uai tí dê éle pê"
+ }
+}
