@@ -23,7 +23,11 @@ flat = [b for bs in beats for b in bs]; ts = [b.split(":")[0] for b in flat]
 rep = [b for b, n in Counter(flat).items() if n > 1]
 erros = []
 if not 60 <= s <= 90: erros.append(f"duração estimada {s:.0f} s (tem que ficar entre 60 e 90)")
-if falas[-1] != CTA: erros.append("última fala tem que ser o CTA DORME exato")
+# CTA DORME no MEIO do vídeo (Manel, 09/12/2026): fala exata, 1 vez só, começando entre 35% e 65% das palavras, nunca a última.
+if falas.count(CTA) != 1: erros.append("CTA DORME exato tem que aparecer 1 vez")
+else:
+    i = falas.index(CTA); pos = sum(len(f.split()) for f in falas[:i]) / w
+    if i == len(falas) - 1 or not 0.35 <= pos <= 0.65: erros.append(f"CTA DORME tem que ficar no MEIO (começa em {pos:.0%}; vale 35% a 65%)")
 if rep: erros.append(f"beats repetidos {rep}")
 if ts.count("big") > 1 or ts.count("stamp") > 1: erros.append("no máximo 1 big e 1 stamp")
 if len(set(ts)) < 6: erros.append("pelo menos 6 tipos de beat")
