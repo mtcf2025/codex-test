@@ -1,0 +1,842 @@
+[
+[
+"circle:real/yt/big_Ech1vDJjWAE.jpg|o medo de quem usa IA"
+],
+[
+"folder:minhas-skills|roteiro-diario/;capa-youtube/;corte-viral/;SKILL.md"
+],
+[
+"num:200|US$|por mês no plano mais caro|cartao-de-credito.png"
+],
+[
+"fan:real/yt/big_XAy4qR8msG0.jpg;real/yt/big_LhGhP1vxA8w.jpg;real/yt/big_Ech1vDJjWAE.jpg"
+],
+[
+"grid:real/yt/canal-labs_XAy4qR8msG0.jpg;real/yt/canal-labs_tmgwfcIcD0w.jpg;real/yt/canal-labs_LzURZXJQhrM.jpg;real/yt/canal-labs_jva-WNYcHHc.jpg;real/yt/canal-labs_bZG4ggXvdvE.jpg;real/yt/canal-labs_3tViOaG8NV8.jpg;real/yt/canal-labs_ih2e18DR7BM.jpg;real/yt/canal-labs_pdNn-BsbOTA.jpg|Canal LABS|8x"
+],
+[
+"num:7.4|BI|tokens grátis por mês|real/yt/big_LhGhP1vxA8w.jpg"
+],
+[
+"pic:real/yt/big_Ech1vDJjWAE.jpg|Maestros da IA · o setup que todo mundo deveria ter"
+],
+[
+"stamp:A PROVA|lime"
+],
+[
+"prod:real/google-datacenter-placa.jpg|computador alugado na nuvem|ligou, trabalhou, desligou"
+],
+[
+"slots:O SETUP|estúdio grátis;combustível grátis;cofre com checkpoint;máquina na nuvem"
+],
+[
+"icon:github.png|GitHub|presente grátis no fim"
+],
+[
+"sticker:frigideira.png|o erro nº 1"
+],
+[
+"sub:"
+],
+[
+"week:"
+],
+[
+"step:1|Por que você perde tudo"
+],
+[
+"chat:Lembra do meu estilo de capa?|Não tenho acesso às conversas antigas. Pode me explicar de novo?"
+],
+[
+"docassets:O QUE VOCÊ JÁ CONSTRUIU|prompts;instruções;skills;agentes|claude.png;clawd-notebook.png;lupa.png;calendario.png"
+],
+[
+"dialog:pasta|minhas-skills · só neste Mac"
+],
+[
+"grid:real/yt/maestrosdaia_Ech1vDJjWAE.jpg;real/yt/maestrosdaia_7fUt20ytjUA.jpg;real/yt/maestrosdaia_t7tNh8saAiE.jpg;real/yt/maestrosdaia_guk52GYzEqI.jpg;real/yt/maestrosdaia_qj19tA1_bQI.jpg;real/yt/maestrosdaia_1Pi1Gcqwuuc.jpg;real/yt/maestrosdaia_9jwWtIxL0Kk.jpg;real/yt/maestrosdaia_cjZiO-R8mp0.jpg|Maestros da IA|2x"
+],
+[
+"sticker:cadeado-e-chave.png|sem cópia, sem volta"
+],
+[
+"cut:clawd-detetive.png|o medo silencioso"
+],
+[
+"term:skill v15 · funcionando;editando SKILL.md...;skill v16 · ERRO;cadê a versão que funcionava?"
+],
+[
+"maze:clawd-pulando.png"
+],
+[
+"curve:"
+],
+[
+"plans:Max"
+],
+[
+"dialog:aviso|Você atingiu o limite de uso. Volte mais tarde."
+],
+[
+"nodes:Perder tudo;Medo de mexer;Pagar caro"
+],
+[
+"choice:pagar e torcer|montar o setup"
+],
+[
+"step:2|O estúdio grátis"
+],
+[
+"pic:real/yt/big_XAy4qR8msG0.jpg|LABS · 92 mil views em 1 dia"
+],
+[
+"icon:claude-code.png|parecido com o Claude Code|janela + arquivos"
+],
+[
+"choice:Claude Code|Antigravity"
+],
+[
+"icon:google/google-logo.png|login com a conta Google|sem cartão"
+],
+[
+"num:0|R$|pra instalar e começar|google/google-g.png"
+],
+[
+"model:Sonnet 5.5"
+],
+[
+"duo:google/gemini-3d.png|Neon|google/gemini-mascote-pensando.png|Hydrogen"
+],
+[
+"sticker:google/gemini-mascote-trofeu.png|Neon: o mais forte"
+],
+[
+"cut:google/gemini-mascote-cafe.png|Hydrogen: plano grátis"
+],
+[
+"stamp:LEIA AS LETRAS MIÚDAS|red"
+],
+[
+"prompt:NOVO PROJETO|Cria uma pasta chamada motion-design para os meus vídeos animados"
+],
+[
+"folder:motion-design|referencias/;biblioteca/;videos/"
+],
+[
+"docassets:CONHECIMENTO EM ARQUIVO|o estilo;os passos;os exemplos|lupa.png;calendario.png;clawd-notebook.png"
+],
+[
+"icon:claude.png|funciona no Claude também|mesmo processo"
+],
+[
+"step:3|As referências"
+],
+[
+"chat:Faz um vídeo bonito, estilo moderno|Claro! Aqui está um vídeo com fundo azul e texto centralizado."
+],
+[
+"layers:real/yt/canal-labs_pdNn-BsbOTA.jpg"
+],
+[
+"maze:google/gemini-mascote-pensando.png"
+],
+[
+"vs:descrever com palavras|mostrar o resultado"
+],
+[
+"icon:real/pinterest.png|Pinterest|busca: motion design"
+],
+[
+"phones:real/yt/canal-labs_XAy4qR8msG0.jpg;real/yt/canal-labs_tmgwfcIcD0w.jpg;real/yt/canal-labs_jva-WNYcHHc.jpg|referência 1;referência 2;referência 3"
+],
+[
+"stamp:SÓ PARA ESTUDO|lime"
+],
+[
+"cut:clawd-notebook.png|estudar, nunca repostar"
+],
+[
+"pic:labs.jpg|o pulo do gato do LABS"
+],
+[
+"strip:real/yt/canal-labs_XAy4qR8msG0.jpg"
+],
+[
+"num:900|quadros|em 30 segundos de vídeo|lupa.png"
+],
+[
+"film:real/yt/canal-labs_tmgwfcIcD0w.jpg|MOVIMENTO PERDIDO"
+],
+[
+"prompt:ANÁLISE QUADRO A QUADRO|Analise esses 3 vídeos quadro a quadro e extraia os movimentos, as cores, as transições e todo o estilo de edição, para replicar depois"
+],
+[
+"dock:Antigravity|abre"
+],
+[
+"palette:"
+],
+[
+"sticker:google/gemini-mascote-notebook.png|ela entende por você"
+],
+[
+"step:4|Vira skill"
+],
+[
+"big:extraiu|mas não aprendeu"
+],
+[
+"chat:Faz outro vídeo naquele estilo de ontem|Qual estilo? Não tenho registro da conversa anterior."
+],
+[
+"prompt:VIRA SKILL|Agora transforma todo esse processo numa skill, com o passo a passo para eu repetir esse estilo sempre"
+],
+[
+"term:/learn;analisando o processo...;skill criada: documentary-collage-motion"
+],
+[
+"chat:Transforma isso numa skill|Pronto! Criei a skill com o passo a passo, os exemplos e as regras."
+],
+[
+"folder:estilo-motion|SKILL.md · o passo a passo;exemplos/ · referências;biblioteca/ · cores e movimentos"
+],
+[
+"menu:Configurações;Capacidades;Skills"
+],
+[
+"toggle:estilo-motion"
+],
+[
+"sticker:maco-de-dinheiro.png|o presente"
+],
+[
+"download:"
+],
+[
+"pin:"
+],
+[
+"check:4|escolhe a referência;estuda quadro a quadro;monta a biblioteca;cria o vídeo novo"
+],
+[
+"artifact:clonar-estilo-de-video|instalar"
+],
+[
+"step:5|A prova"
+],
+[
+"big:quase ninguém faz|esse passo"
+],
+[
+"prompt:PROVA|Agora replica o primeiro vídeo 100% igual, para eu comparar com o original"
+],
+[
+"cut:clawd-pulando.png|é só um teste"
+],
+[
+"prod2:real/yt/canal-labs_XAy4qR8msG0.jpg|original|real/yt/canal-labs_jva-WNYcHHc.jpg|réplica da IA"
+],
+[
+"choice:o original|a réplica"
+],
+[
+"chat:A transição ficou lenta. Corrige e salva na skill|Corrigido. Atualizei a regra de transição no SKILL.md."
+],
+[
+"icon:real/archive.png|Internet Archive|acervo aberto de imagens e vídeos"
+],
+[
+"sticker:lupa.png|confere a licença"
+],
+[
+"step:6|O plano de edição"
+],
+[
+"prompt:PLANO PRIMEIRO|Antes de criar, me mostra o plano: beat, tempo, duração, narração, cenário e movimento de cada parte"
+],
+[
+"slots:CADA LINHA DO PLANO|o que se fala;o que aparece;como se mexe"
+],
+[
+"dialog:aviso|Plano incompleto: falta tempo e movimento de cada cena"
+],
+[
+"layers:real/yt/big_XAy4qR8msG0.jpg"
+],
+[
+"term:fala 1 · num · 4,2 s;fala 2 · pic · 3,8 s;fala 3 · stamp · 2,9 s;fala 4 · prod · 4,4 s"
+],
+[
+"nodes:Fala;Cena;Movimento"
+],
+[
+"slots:6 VOZES DE AMOSTRA|grave;média;feminina;rápida;calma;narrador"
+],
+[
+"sticker:google/gemini-mascote-dancando.png|voz, efeito e trilha"
+],
+[
+"stamp:LICENÇA SEMPRE|red"
+],
+[
+"icon:youtube.png|direitos autorais|vídeo sem monetização"
+],
+[
+"step:7|O combustível grátis"
+],
+[
+"grid:real/yt/fabianocarvalhojr_LhGhP1vxA8w.jpg;real/yt/fabianocarvalhojr_3DvGmZH7x4s.jpg;real/yt/fabianocarvalhojr_eKGoxccxEOs.jpg;real/yt/fabianocarvalhojr__8kyKG-42GM.jpg;real/yt/fabianocarvalhojr_66eVqpoA1Bs.jpg;real/yt/fabianocarvalhojr__wBsJiQANbw.jpg;real/yt/fabianocarvalhojr_3xEPyTmdq_c.jpg;real/yt/fabianocarvalhojr_AiRUmnh2nAk.jpg|Fabiano Carvalho Jr|7x"
+],
+[
+"vs:o app do Claude é o carro|o modelo é o motor"
+],
+[
+"nodes:App do Claude;Free LLM API;Motores grátis"
+],
+[
+"num:50|MIL|estrelas no GitHub|github.png"
+],
+[
+"sticker:clawd-pulando.png|estrela = curtida"
+],
+[
+"pic:real/yt/big_LhGhP1vxA8w.jpg|Fabiano · 7,4 bi de tokens por mês"
+],
+[
+"catalog:o que é token"
+],
+[
+"choice:Windows · setup.exe|Mac · .dmg"
+],
+[
+"perms:Sem conta;Sem cartão;Sem assinatura|Free LLM API"
+],
+[
+"sticker:cadeado-e-chave.png|cada chave é uma senha"
+],
+[
+"icon:google/gemini-3d.png|Google AI Studio|1ª chave"
+],
+[
+"prod:real/nvidia.png|NVIDIA|2ª chave · modelos abertos grátis"
+],
+[
+"num:3|ª chave|Z AI · login com Google em 30 s|lupa.png"
+],
+[
+"icon:real/cloudflare.png|Cloudflare|4ª chave + ID da conta"
+],
+[
+"cut:clawd-detetive.png|o truque da 5ª chave"
+],
+[
+"num:0|US$|limite de crédito da chave|moedas.png"
+],
+[
+"toggle:limite zero"
+],
+[
+"dialog:aviso|Copie sua chave agora. Ela não será mostrada de novo."
+],
+[
+"stamp:CHAVE É SENHA|red"
+],
+[
+"num:788|MI|tokens com 5 chaves|real/yt/big_LhGhP1vxA8w.jpg"
+],
+[
+"model:Opus 5.5"
+],
+[
+"slots:AS 3 VAGAS|Opus · o mais forte;Sonnet · o dia a dia;Haiku · o rápido"
+],
+[
+"cut:clawd-detetive.png|a parte honesta"
+],
+[
+"sticker:google/gemini-mascote-pensando.png|motor pequeno: dia a dia"
+],
+[
+"choice:tudo no plano pago|grátis no volume"
+],
+[
+"week:5"
+],
+[
+"step:8|O cofre"
+],
+[
+"pic:real/yt/big_Ech1vDJjWAE.jpg|Maestros · o setup que todo mundo deveria ter"
+],
+[
+"icon:github.png|1 · guarda na nuvem|tipo um Google Drive"
+],
+[
+"phones:real/yt/fabianocarvalhojr_eKGoxccxEOs.jpg;real/yt/maestrosdaia_guk52GYzEqI.jpg;real/yt/Orafavoss_yxl8YzE3rLM.jpg|repositório;estrelas;comentários"
+],
+[
+"big:as versões|"
+],
+[
+"docassets:HISTÓRICO DA SKILL|versão 10;versão 15;versão 20|calendario.png;lupa.png;clawd-notebook.png"
+],
+[
+"term:git log;v20 · quebrou;v15 · funcionando;git checkout v15"
+],
+[
+"sticker:google/gemini-mascote-pulando.png|o checkpoint"
+],
+[
+"icon:real/git.png|commit|a foto do momento"
+],
+[
+"strip:clawd-notebook.png"
+],
+[
+"nodes:Versão principal;Branch de teste;Aprovação"
+],
+[
+"dialog:confiar|Aprovar a mudança na versão principal?"
+],
+[
+"slots:AS 3 PALAVRAS|commit · a foto;branch · o teste;pull request · a aprovação"
+],
+[
+"chat:Salva tudo no GitHub antes de mexer na skill|Feito. Commit criado: antes de mudar a skill de capa."
+],
+[
+"stamp:COMMIT ANTES DE MEXER|lime"
+],
+[
+"vs:medo de mexer|volta em um clique"
+],
+[
+"prod:real/google-datacenter-iowa.jpg|tudo salvo fora do seu computador|data center · Iowa, EUA"
+],
+[
+"perms:Repositório privado;Só você acessa|GitHub"
+],
+[
+"prompt:INSTALAR O COFRE|Me guia passo a passo para salvar minhas skills num repositório privado no GitHub, com commit antes de cada mudança"
+],
+[
+"step:9|A máquina na nuvem"
+],
+[
+"circle:real/yt/big_Ech1vDJjWAE.jpg|o computador alugado"
+],
+[
+"choice:meu computador|computador na nuvem"
+],
+[
+"prod:real/nvidia-t4.png|placa de vídeo alugada por hora|só enquanto trabalha"
+],
+[
+"slots:NA MÁQUINA ALUGADA|liga;gera a voz;monta os quadros;junta o vídeo"
+],
+[
+"term:ligar a máquina;gerar voz · ok;render · ok;baixar final.mp4;desligar a máquina"
+],
+[
+"num:57|min|do roteiro ao vídeo pronto|calendario.png"
+],
+[
+"num:0.71|US$|o vídeo longo inteiro|moedas.png"
+],
+[
+"cut:clawd-notebook.png|o Mac ficou livre"
+],
+[
+"sticker:calendario.png|a regra de ouro"
+],
+[
+"stamp:LIGOU, TRABALHOU, DESLIGOU|lime"
+],
+[
+"num:24|h|máquina esquecida ligada|maco-de-dinheiro.png"
+],
+[
+"plans:Pro"
+],
+[
+"check:3|estúdio grátis;combustível grátis;cofre no GitHub;máquina na nuvem (depois)"
+],
+[
+"step:10|Quanto gasta"
+],
+[
+"pic:real/yt/canal-labs_XAy4qR8msG0.jpg|LABS mostrou o consumo na tela"
+],
+[
+"num:26|%|do plano semanal para montar o estilo|lupa.png"
+],
+[
+"sticker:moedas.png|gasta só uma vez"
+],
+[
+"vs:estudar o estilo · caro|usar o estilo · barato"
+],
+[
+"num:15|vídeos|depois da skill pronta|clawd-pulando.png"
+],
+[
+"nodes:Estudar uma vez;Guardar no cofre;Usar sempre"
+],
+[
+"sticker:cartao-de-credito.png|skill perdida = dinheiro perdido"
+],
+[
+"step:11|Um viral, três vídeos"
+],
+[
+"grid:real/yt/Orafavoss_LVq0yrhbUy0.jpg;real/yt/Orafavoss_rbn3a8WwZIY.jpg;real/yt/Orafavoss_jcmdrJtaf-U.jpg;real/yt/Orafavoss_yxl8YzE3rLM.jpg;real/yt/Orafavoss_B2YavPCPJsY.jpg;real/yt/Orafavoss_YBDj164W5Fw.jpg;real/yt/Orafavoss_oID1PzQGwI4.jpg;real/yt/Orafavoss_gNSnCDo55pg.jpg|Rafa Voss|1x"
+],
+[
+"fan:real/yt/canal-labs_ih2e18DR7BM.jpg;real/yt/canal-labs_3tViOaG8NV8.jpg;real/yt/canal-labs_bZG4ggXvdvE.jpg"
+],
+[
+"slots:3 VERSÕES|outro gancho;outra história;outra edição"
+],
+[
+"phones:real/yt/fabianocarvalhojr__8kyKG-42GM.jpg;real/yt/fabianocarvalhojr_3DvGmZH7x4s.jpg;real/yt/fabianocarvalhojr__wBsJiQANbw.jpg|versão A;versão B;versão C"
+],
+[
+"chat:A versão B ganhou. Salva o que funcionou na skill|Salvo. Regra nova: gancho com número nos 3 primeiros segundos."
+],
+[
+"icon:github.png|nada se perde|cada aprendizado vira commit"
+],
+[
+"step:12|Tudo numa manhã"
+],
+[
+"maze:google/gemini-mascote-cafe.png"
+],
+[
+"num:30|min|primeiro: o cofre|calendario.png"
+],
+[
+"dialog:pasta|minhas-skills · repositório privado"
+],
+[
+"chat:Liga minha pasta de skills ao repositório minhas-skills|Feito. Primeiro commit enviado: 12 skills salvas na nuvem."
+],
+[
+"icon:real/git.png|a partir de agora|nada se perde"
+],
+[
+"num:60|min|depois: o combustível|moedas.png"
+],
+[
+"check:2|chave do Google AI Studio;chave do OpenRouter com limite zero;as outras 3 (depois)"
+],
+[
+"prompt:TESTE DO MOTOR|Responde em uma frase: qual é a capital da Austrália?"
+],
+[
+"sticker:google/gemini-mascote-trofeu.png|motor funcionando"
+],
+[
+"num:90|min|por último: o estúdio|clawd-pulando.png"
+],
+[
+"folder:motion-design-estudio|referencias/ · 3 vídeos;biblioteca/ · vazia;videos/ · vazia"
+],
+[
+"phones:real/yt/canal-labs_3tViOaG8NV8.jpg;real/yt/canal-labs_ih2e18DR7BM.jpg;real/yt/canal-labs_bZG4ggXvdvE.jpg|estilo 1;estilo 2;estilo 3"
+],
+[
+"term:/learn;skill criada · ok;prova lado a lado · ok;git commit -m estilo-motion-v1"
+],
+[
+"choice:meses tentando sozinho|uma manhã com o passo a passo"
+],
+[
+"prod:real/google-datacenter-placa.jpg|máquina na nuvem: só quando crescer|não é o primeiro passo"
+],
+[
+"step:13|Perguntas frequentes"
+],
+[
+"chat:Preciso saber programar pra montar isso?|Não. Você explica em português e eu faço os comandos por você."
+],
+[
+"cut:clawd-notebook.png|em português"
+],
+[
+"sticker:lupa.png|computador fraco?"
+],
+[
+"choice:render no meu computador|render na nuvem"
+],
+[
+"perms:Repositório privado;Login com dois fatores;Chaves fora do código|minhas-skills"
+],
+[
+"stamp:NUNCA CHAVE NO CÓDIGO|red"
+],
+[
+"term:criando .gitignore;ignorando chaves.env;ignorando senhas/;pronto · nada sensível sobe"
+],
+[
+"icon:google/gemini-3d.png|o grátis vai acabar?|pode mudar"
+],
+[
+"slots:O SEU ATIVO|a skill;não a ferramenta"
+],
+[
+"nodes:Skill;Antigravity;Claude"
+],
+[
+"sticker:maco-de-dinheiro.png|posso vender?"
+],
+[
+"check:3|ideia e roteiro seus;estilo como inspiração;música e imagem licenciadas"
+],
+[
+"toggle:IA"
+],
+[
+"step:14|Três nichos"
+],
+[
+"icon:instagram.png|quem vende serviço|dentista, advogado, personal"
+],
+[
+"docassets:SKILL DO CONSULTÓRIO|cores da marca;tipo de cena;tom de voz|calendario.png;lupa.png;clawd-detetive.png"
+],
+[
+"week:7"
+],
+[
+"pic:real/yt/canal-labs_ih2e18DR7BM.jpg|canal de história e curiosidade"
+],
+[
+"film:real/yt/canal-labs_bZG4ggXvdvE.jpg|COLAGEM DOCUMENTAL"
+],
+[
+"slots:CANAL DE HISTÓRIA|roteiro;acervo;colagem;narração"
+],
+[
+"sticker:google/gemini-mascote-notebook.png|quem ensina"
+],
+[
+"check:4|ingredientes;preparo;forno;servir"
+],
+[
+"nodes:Referência;Skill;Prova;Cofre"
+],
+[
+"step:15|Rotina diária"
+],
+[
+"grid:real/yt/real/yt/maestrosdaia_7fUt20ytjUA.jpg;real/yt/maestrosdaia_t7tNh8saAiE.jpg;real/yt/maestrosdaia_guk52GYzEqI.jpg;real/yt/maestrosdaia_qj19tA1_bQI.jpg;real/yt/maestrosdaia_1Pi1Gcqwuuc.jpg;real/yt/maestrosdaia_9jwWtIxL0Kk.jpg;real/yt/maestrosdaia_cjZiO-R8mp0.jpg|Maestros da IA|ref"
+],
+[
+"prompt:ROTEIRO DO DIA|Escreve um roteiro de 60 segundos sobre esse assunto, com gancho nos 3 primeiros segundos"
+],
+[
+"term:skill estilo-motion;plano · 14 cenas;tempo total · 58 s;aguardando aprovação"
+],
+[
+"dialog:confiar|Gerar o vídeo com este plano?"
+],
+[
+"chat:O texto da cena 3 ficou pequeno. Corrige e guarda a regra|Corrigido e salvo: texto mínimo de 90 pixels."
+],
+[
+"icon:real/git.png|commit do dia|a skill evolui"
+],
+[
+"num:20|min|por dia depois do hábito|calendario.png"
+],
+[
+"phones:real/yt/Orafavoss_rbn3a8WwZIY.jpg;real/yt/Orafavoss_jcmdrJtaf-U.jpg;real/yt/Orafavoss_B2YavPCPJsY.jpg|segunda;terça;quarta"
+],
+[
+"step:16|Os prompts exatos"
+],
+[
+"docassets:OS 6 PROMPTS|análise;skill;prova;plano;cofre;correção|lupa.png;clawd-notebook.png;calendario.png"
+],
+[
+"prompt:PROMPT 1 · ANÁLISE|Estude esses vídeos quadro a quadro: movimentos, cores, transições, ritmo e tempo de cada corte. Monte uma biblioteca de estilo"
+],
+[
+"sticker:clawd-detetive.png|a palavra biblioteca"
+],
+[
+"prompt:PROMPT 2 · SKILL|Transforme a biblioteca e o processo numa skill com SKILL.md, exemplos e regras do que nunca fazer"
+],
+[
+"dialog:aviso|Regra da skill: nunca texto parado mais de 3 segundos"
+],
+[
+"prompt:PROMPT 3 · PROVA|Replique a referência 1 o mais igual possível e me mostre lado a lado com o original"
+],
+[
+"slots:PROMPT 4 · O PLANO|cena;fala;o que aparece;movimento;duração"
+],
+[
+"vs:corrigir vídeo pronto|corrigir o plano"
+],
+[
+"prompt:PROMPT 5 · COFRE|Sempre que for mudar uma skill, faça um commit antes, com uma mensagem dizendo o que vai mudar"
+],
+[
+"chat:Corrija isso e salve a regra na skill|Corrigido. Regra salva: nunca mais repito esse erro."
+],
+[
+"layers:real/yt/big_LhGhP1vxA8w.jpg"
+],
+[
+"step:17|O teste de cada peça"
+],
+[
+"prod2:real/yt/canal-labs_tmgwfcIcD0w.jpg|referência|real/yt/canal-labs_jva-WNYcHHc.jpg|prova"
+],
+[
+"num:0|avisos|de limite no meio do dia|clawd-pulando.png"
+],
+[
+"chat:Volta a skill de capa para a versão de ontem|Pronto. A skill de capa voltou para o commit de ontem, às 18:40."
+],
+[
+"sticker:google/gemini-mascote-acenando.png|teste de propósito"
+],
+[
+"term:vídeo baixado · ok;desligando a máquina;lista de máquinas · vazia;saldo conferido"
+],
+[
+"check:4|prova engana você;limite não acaba;versão volta;máquina desliga"
+],
+[
+"step:18|Do zero, hoje"
+],
+[
+"circle:real/yt/big_XAy4qR8msG0.jpg|do zero, hoje"
+],
+[
+"num:1|semana|cofre e combustível|calendario.png"
+],
+[
+"num:2|semanas|um estilo só|lupa.png"
+],
+[
+"week:3"
+],
+[
+"fan:real/yt/maestrosdaia_7fUt20ytjUA.jpg;real/yt/maestrosdaia_t7tNh8saAiE.jpg;real/yt/maestrosdaia_qj19tA1_bQI.jpg"
+],
+[
+"choice:pagar no dia 1|pagar depois do mês 1"
+],
+[
+"sticker:cartao-de-credito.png|ferramenta antes de processo"
+],
+[
+"nodes:Processo;Cofre;Pra sempre"
+],
+[
+"step:19|Por dentro do meu setup"
+],
+[
+"folder:skills-do-manel|roteiro-diario/;capa-youtube/;videos-na-vps/;clonar-estilo-de-video/"
+],
+[
+"slots:VIROU SKILL|roteiro;capa;corte;publicação"
+],
+[
+"term:git log --oneline;b9df092 fundo gelo xadrez;e014298 logo legível no escuro;regra nova de capa · salva"
+],
+[
+"chat:A capa nova ficou pior. Volta a regra de ontem|Voltei. A regra de capa está igual à versão de ontem."
+],
+[
+"prod2:real/nvidia-t4.png|placa alugada|real/google-datacenter-iowa.jpg|data center"
+],
+[
+"nodes:Roteiro;Voz;Quadros;Vídeo pronto"
+],
+[
+"strip:real/yt/big_XAy4qR8msG0.jpg"
+],
+[
+"cut:clawd-pulando.png|processo, não mágica"
+],
+[
+"artifact:clonar-estilo-de-video|instalar e testar"
+],
+[
+"fan:real/yt/big_LhGhP1vxA8w.jpg;real/yt/big_Ech1vDJjWAE.jpg;real/yt/big_XAy4qR8msG0.jpg"
+],
+[
+"photo:labs.jpg|Canal LABS|estúdio de motion grátis"
+],
+[
+"photo:fabiano.jpg|Fabiano Carvalho Jr|combustível grátis"
+],
+[
+"photo:maestros.jpg|Maestros da IA|cofre e máquina na nuvem"
+],
+[
+"grid:real/yt/canal-labs_tmgwfcIcD0w.jpg;real/yt/canal-labs_LzURZXJQhrM.jpg;real/yt/canal-labs_jva-WNYcHHc.jpg;real/yt/canal-labs_bZG4ggXvdvE.jpg;real/yt/canal-labs_3tViOaG8NV8.jpg;real/yt/canal-labs_ih2e18DR7BM.jpg;real/yt/canal-labs_pdNn-BsbOTA.jpg|Canal LABS|ref"
+],
+[
+"check:3|estúdio do LABS;combustível do Fabiano;cofre do Maestros"
+],
+[
+"step:21|Novidades"
+],
+[
+"duo:google/google-g.png|Google|claude.png|Anthropic"
+],
+[
+"sticker:google/gemini-mascote-acenando.png|concorrência = grátis pra você"
+],
+[
+"icon:anthropic.png|skills em padrão aberto|"
+],
+[
+"nodes:Claude;Claude Code;Outros agentes"
+],
+[
+"icon:github.png|sua skill vale em qualquer lugar|guarde no cofre"
+],
+[
+"check:8|3 referências;quadro a quadro;vira skill;prova lado a lado;plano de edição;combustível grátis;commit antes de mexer;máquina desligada"
+],
+[
+"sticker:frigideira.png|os 4 erros"
+],
+[
+"chat:Faz no estilo moderno e bonito|Ok! Fundo azul, texto centralizado e ícone no meio."
+],
+[
+"layers:real/yt/canal-labs_LzURZXJQhrM.jpg"
+],
+[
+"stamp:ERRO Nº 1|red"
+],
+[
+"dialog:aviso|Chave exposta: revogue e crie uma nova agora"
+],
+[
+"big:na frente|de quase todo mundo"
+],
+[
+"cut:clawd-pulando.png|em uma frase"
+],
+[
+"slots:O SETUP QUE NÃO MORRE|estúdio;combustível;cofre;máquina"
+],
+[
+"artifact:clonar-estilo-de-video|teste"
+],
+[
+"like:"
+],
+[
+"dock:Claude|instala"
+]
+]

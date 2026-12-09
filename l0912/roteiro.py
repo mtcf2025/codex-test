@@ -1,0 +1,351 @@
+# Roteiro do longo VPS de 09/12/2026: O setup de IA que não morre. Cada linha: (fala, [beats]).
+import json, re, sys
+Y = "real/yt/"
+LABS = ";".join(Y + x for x in ["canal-labs_XAy4qR8msG0.jpg", "canal-labs_tmgwfcIcD0w.jpg", "canal-labs_LzURZXJQhrM.jpg", "canal-labs_jva-WNYcHHc.jpg", "canal-labs_bZG4ggXvdvE.jpg", "canal-labs_3tViOaG8NV8.jpg", "canal-labs_ih2e18DR7BM.jpg", "canal-labs_pdNn-BsbOTA.jpg"])
+FAB = ";".join(Y + x for x in ["fabianocarvalhojr_LhGhP1vxA8w.jpg", "fabianocarvalhojr_3DvGmZH7x4s.jpg", "fabianocarvalhojr_eKGoxccxEOs.jpg", "fabianocarvalhojr__8kyKG-42GM.jpg", "fabianocarvalhojr_66eVqpoA1Bs.jpg", "fabianocarvalhojr__wBsJiQANbw.jpg", "fabianocarvalhojr_3xEPyTmdq_c.jpg", "fabianocarvalhojr_AiRUmnh2nAk.jpg"])
+MAE = ";".join(Y + x for x in ["maestrosdaia_Ech1vDJjWAE.jpg", "maestrosdaia_7fUt20ytjUA.jpg", "maestrosdaia_t7tNh8saAiE.jpg", "maestrosdaia_guk52GYzEqI.jpg", "maestrosdaia_qj19tA1_bQI.jpg", "maestrosdaia_1Pi1Gcqwuuc.jpg", "maestrosdaia_9jwWtIxL0Kk.jpg", "maestrosdaia_cjZiO-R8mp0.jpg"])
+RAFA = ";".join(Y + x for x in ["Orafavoss_LVq0yrhbUy0.jpg", "Orafavoss_rbn3a8WwZIY.jpg", "Orafavoss_jcmdrJtaf-U.jpg", "Orafavoss_yxl8YzE3rLM.jpg", "Orafavoss_B2YavPCPJsY.jpg", "Orafavoss_YBDj164W5Fw.jpg", "Orafavoss_oID1PzQGwI4.jpg", "Orafavoss_gNSnCDo55pg.jpg"])
+CL, CF, CM = Y + "big_XAy4qR8msG0.jpg", Y + "big_LhGhP1vxA8w.jpg", Y + "big_Ech1vDJjWAE.jpg"
+TRES = ";".join([CL, CF, CM])
+R = [
+# ===== GANCHO 0:00-0:45 =====
+("Se o seu computador pegasse fogo hoje, tudo que você ensinou pra sua IA ia junto.", ["circle:" + CM + "|o medo de quem usa IA"]),
+("Cada skill. Cada prompt. Cada agente que você levou semanas pra montar.", ["folder:minhas-skills|roteiro-diario/;capa-youtube/;corte-viral/;SKILL.md"]),
+("E tem gente pagando duzentos dólares por mês pra isso.", ["num:200|US$|por mês no plano mais caro|cartao-de-credito.png"]),
+("Só que três vídeos bombaram nas últimas quarenta e oito horas mostrando o caminho contrário.", ["fan:" + TRES]),
+("Um mostra um estúdio de animação grátis do Google. Noventa e duas mil views em um dia.", ["grid:" + LABS + "|Canal LABS|8x"]),
+("Outro mostra como rodar o Claude com combustível grátis. Sete vírgula quatro bilhões de tokens.", ["num:7.4|BI|tokens grátis por mês|" + CF]),
+("E o terceiro mostra o setup que impede você de perder tudo.", ["pic:" + CM + "|Maestros da IA · o setup que todo mundo deveria ter"]),
+("Hoje eu juntei os três num setup só. E esse vídeo que você está vendo é a prova.", ["stamp:A PROVA|lime"]),
+("Ele foi feito inteiro num computador alugado na nuvem. Meu Mac nem esquentou.", ["prod:real/google-datacenter-placa.jpg|computador alugado na nuvem|ligou, trabalhou, desligou"]),
+("Até o final você vai ter quatro peças funcionando: estúdio, combustível, cofre e máquina.", ["slots:O SETUP|estúdio grátis;combustível grátis;cofre com checkpoint;máquina na nuvem"]),
+("E tem um presente grátis no meu GitHub que já faz metade do trabalho por você.", ["icon:github.png|GitHub|presente grátis no fim"]),
+("Mas presta atenção no erro número um. Quase todo mundo comete, e ele apaga meses de trabalho.", ["sticker:frigideira.png|o erro nº 1"]),
+# ===== CTA 0:45-1:00 =====
+("Se você quer aprender a usar IA pra criar conteúdo todo dia, gastando quase nada, se inscreve agora.", ["sub:"]),
+("Aqui sai um tutorial desses todo santo dia. Bora pro passo a passo.", ["week:"]),
+# ===== CAP 1: por que você vai perder tudo =====
+("Capítulo um. Por que quem usa IA perde tudo, e nem percebe.", ["step:1|Por que você perde tudo"]),
+("Pensa no que você já construiu conversando com a IA.", ["chat:Lembra do meu estilo de capa?|Não tenho acesso às conversas antigas. Pode me explicar de novo?"]),
+("Prompt que deu certo, instrução que você ajustou dez vezes, a skill que finalmente funcionou.", ["docassets:O QUE VOCÊ JÁ CONSTRUIU|prompts;instruções;skills;agentes|claude.png;clawd-notebook.png;lupa.png;calendario.png"]),
+("Tudo isso mora numa pasta. Geralmente, uma pasta só, num computador só.", ["dialog:pasta|minhas-skills · só neste Mac"]),
+("O Maestros da IA mostrou isso muito bem no vídeo de ontem.", ["grid:" + MAE + "|Maestros da IA|2x"]),
+("Se o computador quebra, é roubado, ou cai café em cima, acabou.", ["sticker:cadeado-e-chave.png|sem cópia, sem volta"]),
+("E tem um segundo medo, que é mais silencioso.", ["cut:clawd-detetive.png|o medo silencioso"]),
+("A sua skill funciona. Aí você quer melhorar, mexe, e ela quebra.", ["term:skill v15 · funcionando;editando SKILL.md...;skill v16 · ERRO;cadê a versão que funcionava?"]),
+("E você não lembra mais como ela era quando funcionava.", ["maze:clawd-pulando.png"]),
+("Resultado: as pessoas param de melhorar as próprias ferramentas, com medo de quebrar.", ["curve:"]),
+("E aí aparece o terceiro problema: o limite.", ["plans:Max"]),
+("Você está no meio do trabalho e aparece o aviso de que acabou a sua cota.", ["dialog:aviso|Você atingiu o limite de uso. Volte mais tarde."]),
+("Então são três dores: perder tudo, ter medo de mexer e pagar caro pra trabalhar.", ["nodes:Perder tudo;Medo de mexer;Pagar caro"]),
+("O setup de hoje resolve as três. E cada peça tem um nome.", ["choice:pagar e torcer|montar o setup"]),
+# ===== CAP 2: estúdio grátis =====
+("Capítulo dois. A primeira peça, o estúdio grátis.", ["step:2|O estúdio grátis"]),
+("O canal LABS mostrou um estúdio de animação do Google chamado Antigravity.", ["pic:" + CL + "|LABS · 92 mil views em 1 dia"]),
+("Ele é muito parecido com o Claude Code. Uma janela onde você conversa e a IA mexe nos arquivos.", ["icon:claude-code.png|parecido com o Claude Code|janela + arquivos"]),
+("A diferença está nos nomes e nos modelos. O resto funciona quase igual.", ["choice:Claude Code|Antigravity"]),
+("Pra instalar, você entra no site do Antigravity e faz login com a sua conta do Google.", ["icon:google/google-logo.png|login com a conta Google|sem cartão"]),
+("Segundo o LABS, ele é gratuito pra começar.", ["num:0|R$|pra instalar e começar|google/google-g.png"]),
+("Lá dentro, você escolhe o modelo, igual escolhe o modelo no Claude.", ["model:Sonnet 5.5"]),
+("O Google acabou de colocar dois modelos novos ali: o Neon e o Hydrogen.", ["duo:google/gemini-3d.png|Neon|google/gemini-mascote-pensando.png|Hydrogen"]),
+("O Neon é o mais forte. O LABS compara ele com o modelo top do Claude.", ["sticker:google/gemini-mascote-trofeu.png|Neon: o mais forte"]),
+("E o Hydrogen, segundo o vídeo, está no plano gratuito, num nível parecido com o Sonnet.", ["cut:google/gemini-mascote-cafe.png|Hydrogen: plano grátis"]),
+("Atenção, pra não cair em pegadinha: o mais forte costuma pedir plano pago. O grátis tem limite.", ["stamp:LEIA AS LETRAS MIÚDAS|red"]),
+("Depois de instalar, você clica em nova conversa e cria um projeto.", ["prompt:NOVO PROJETO|Cria uma pasta chamada motion-design para os meus vídeos animados"]),
+("O projeto fica numa pasta no seu computador. A IA lê essa pasta sozinha, sem você repetir tudo.", ["folder:motion-design|referencias/;biblioteca/;videos/"]),
+("Isso é importante. É a mesma ideia de uma skill: o conhecimento fica guardado em arquivo.", ["docassets:CONHECIMENTO EM ARQUIVO|o estilo;os passos;os exemplos|lupa.png;calendario.png;clawd-notebook.png"]),
+("E se você prefere ficar no Claude, tudo que eu vou mostrar funciona igual no Claude Code.", ["icon:claude.png|funciona no Claude também|mesmo processo"]),
+# ===== CAP 3: referências =====
+("Capítulo três. As referências. Aqui é onde quase todo mundo erra.", ["step:3|As referências"]),
+("A maioria abre a IA e escreve: faz um vídeo bonito, no estilo moderno.", ["chat:Faz um vídeo bonito, estilo moderno|Claro! Aqui está um vídeo com fundo azul e texto centralizado."]),
+("E a IA entrega um vídeo genérico, com cara de slide.", ["layers:" + Y + "canal-labs_pdNn-BsbOTA.jpg"]),
+("Por quê? Porque ela não sabe qual caminho seguir. Você não mostrou o destino.", ["maze:google/gemini-mascote-pensando.png"]),
+("O certo é mostrar o resultado final. Aí ela descobre o caminho sozinha.", ["vs:descrever com palavras|mostrar o resultado"]),
+("O LABS entrou no Pinterest e procurou por motion design.", ["icon:real/pinterest.png|Pinterest|busca: motion design"]),
+("Escolhe três vídeos com o estilo que você quer. Três é o número ideal.", ["phones:" + Y + "canal-labs_XAy4qR8msG0.jpg;" + Y + "canal-labs_tmgwfcIcD0w.jpg;" + Y + "canal-labs_jva-WNYcHHc.jpg|referência 1;referência 2;referência 3"]),
+("E isso aqui é sério: esses vídeos não vão pro seu perfil. Eles são só material de estudo.", ["stamp:SÓ PARA ESTUDO|lime"]),
+("Você nunca posta o vídeo de outra pessoa. Você ensina a IA a entender o estilo.", ["cut:clawd-notebook.png|estudar, nunca repostar"]),
+("Aí vem o pulo do gato, que o LABS explicou muito bem.", ["pic:labs.jpg|o pulo do gato do LABS"]),
+("Se você só manda o vídeo, a IA olha um ou dois quadros e acha que entendeu.", ["strip:" + Y + "canal-labs_XAy4qR8msG0.jpg"]),
+("Só que um vídeo de trinta segundos tem uns novecentos quadros.", ["num:900|quadros|em 30 segundos de vídeo|lupa.png"]),
+("Olhando dois, ela perde o movimento, a transição, o tempo de cada corte.", ["film:" + Y + "canal-labs_tmgwfcIcD0w.jpg|MOVIMENTO PERDIDO"]),
+("Por isso o prompt pede, com todas as letras, a análise quadro a quadro.", ["prompt:ANÁLISE QUADRO A QUADRO|Analise esses 3 vídeos quadro a quadro e extraia os movimentos, as cores, as transições e todo o estilo de edição, para replicar depois"]),
+("Você copia esse prompt, cola, anexa os três vídeos e manda.", ["dock:Antigravity|abre"]),
+("E ela volta com uma biblioteca: cores, tipos de cena, ritmo, movimentos.", ["palette:"]),
+("Repara que você não precisa entender nada desses termos técnicos. Ela entende por você.", ["sticker:google/gemini-mascote-notebook.png|ela entende por você"]),
+# ===== CAP 4: skill =====
+("Capítulo quatro. Transformar o estilo numa skill.", ["step:4|Vira skill"]),
+("Até aqui, a IA extraiu o estilo. Mas ela ainda não aprendeu.", ["big:extraiu|mas não aprendeu"]),
+("Se você fechar a conversa, ela esquece tudo amanhã.", ["chat:Faz outro vídeo naquele estilo de ontem|Qual estilo? Não tenho registro da conversa anterior."]),
+("Pra ela aprender de verdade, você manda ela criar uma skill.", ["prompt:VIRA SKILL|Agora transforma todo esse processo numa skill, com o passo a passo para eu repetir esse estilo sempre"]),
+("No Antigravity, o LABS usou o comando barra learn.", ["term:/learn;analisando o processo...;skill criada: documentary-collage-motion"]),
+("No Claude, você pode simplesmente pedir: transforma isso numa skill.", ["chat:Transforma isso numa skill|Pronto! Criei a skill com o passo a passo, os exemplos e as regras."]),
+("E a skill é só uma pasta, com um arquivo de texto explicando o passo a passo.", ["folder:estilo-motion|SKILL.md · o passo a passo;exemplos/ · referências;biblioteca/ · cores e movimentos"]),
+("No app do Claude, ela aparece em Configurações, Capacidades, Skills.", ["menu:Configurações;Capacidades;Skills"]),
+("E dá pra ligar e desligar quando você quiser.", ["toggle:estilo-motion"]),
+("E aqui está o presente que eu prometi.", ["sticker:maco-de-dinheiro.png|o presente"]),
+("Eu deixei grátis no meu GitHub a skill clonar estilo de vídeo, que faz esse processo inteiro.", ["download:"]),
+("O link está no comentário fixado e na descrição.", ["pin:"]),
+("Ela escolhe referência, estuda quadro a quadro, monta a biblioteca e cria o vídeo novo.", ["check:4|escolhe a referência;estuda quadro a quadro;monta a biblioteca;cria o vídeo novo"]),
+("Você baixa, instala no Claude em dois minutos e já sai usando.", ["artifact:clonar-estilo-de-video|instalar"]),
+# ===== CAP 5: prova =====
+("Capítulo cinco. A prova de que a IA entendeu.", ["step:5|A prova"]),
+("Esse passo quase ninguém faz, e é por isso que o primeiro vídeo sai diferente da referência.", ["big:quase ninguém faz|esse passo"]),
+("Você pede pra IA replicar uma das referências, cem por cento igual.", ["prompt:PROVA|Agora replica o primeiro vídeo 100% igual, para eu comparar com o original"]),
+("Não é pra postar. É uma prova, igual exercício de escola.", ["cut:clawd-pulando.png|é só um teste"]),
+("Depois você coloca os dois lado a lado, sem som, e compara.", ["prod2:" + Y + "canal-labs_XAy4qR8msG0.jpg|original|" + Y + "canal-labs_jva-WNYcHHc.jpg|réplica da IA"]),
+("Se você não consegue dizer qual é o original, ela entendeu.", ["choice:o original|a réplica"]),
+("Se ficou diferente, você aponta a diferença e pede pra ela salvar a correção na skill.", ["chat:A transição ficou lenta. Corrige e salva na skill|Corrigido. Atualizei a regra de transição no SKILL.md."]),
+("Um detalhe legal do vídeo do LABS: a IA buscou imagens sozinha no Internet Archive.", ["icon:real/archive.png|Internet Archive|acervo aberto de imagens e vídeos"]),
+("É um acervo enorme de imagens e vídeos antigos. Mas confere a licença de cada arquivo antes de usar.", ["sticker:lupa.png|confere a licença"]),
+# ===== CAP 6: plano de edição =====
+("Capítulo seis. O plano de edição, que é onde o vídeo fica profissional.", ["step:6|O plano de edição"]),
+("Antes de criar o vídeo, a IA tem que te mostrar um plano.", ["prompt:PLANO PRIMEIRO|Antes de criar, me mostra o plano: beat, tempo, duração, narração, cenário e movimento de cada parte"]),
+("Cada linha do plano é um pedaço do vídeo: o que se fala, o que aparece e como se mexe.", ["slots:CADA LINHA DO PLANO|o que se fala;o que aparece;como se mexe"]),
+("Se ela não te entregar assim, ela não entendeu como funciona motion design.", ["dialog:aviso|Plano incompleto: falta tempo e movimento de cada cena"]),
+("Aí você manda um print de um plano bom e pede pra ela seguir aquele formato.", ["layers:" + CL]),
+("É exatamente assim que o vídeo que você está vendo foi montado.", ["term:fala 1 · num · 4,2 s;fala 2 · pic · 3,8 s;fala 3 · stamp · 2,9 s;fala 4 · prod · 4,4 s"]),
+("Cada fala do roteiro tem uma cena. Tudo que eu falo aparece na tela no mesmo segundo.", ["nodes:Fala;Cena;Movimento"]),
+("Depois vem a voz. O LABS pediu seis vozes de amostra e escolheu a melhor.", ["slots:6 VOZES DE AMOSTRA|grave;média;feminina;rápida;calma;narrador"]),
+("E pediu efeitos sonoros e trilha. Ele mesmo diz: ainda está explorando.", ["sticker:google/gemini-mascote-dancando.png|voz, efeito e trilha"]),
+("Aqui uma regra de ouro: música só com licença que permite uso comercial.", ["stamp:LICENÇA SEMPRE|red"]),
+("Senão o seu vídeo toma reivindicação de direitos autorais e você perde a monetização.", ["icon:youtube.png|direitos autorais|vídeo sem monetização"]),
+# ===== CAP 7: combustível grátis =====
+("Capítulo sete. A segunda peça, o combustível grátis.", ["step:7|O combustível grátis"]),
+("Esse foi o vídeo do Fabiano Carvalho, que fez sete vezes a média do canal.", ["grid:" + FAB + "|Fabiano Carvalho Jr|7x"]),
+("A ideia dele é simples. O app do Claude é o carro. O modelo de IA é o motor.", ["vs:o app do Claude é o carro|o modelo é o motor"]),
+("E dá pra colocar motores gratuitos dentro do mesmo carro.", ["nodes:App do Claude;Free LLM API;Motores grátis"]),
+("A ferramenta se chama Free LLM API. Ela está no GitHub, com mais de cinquenta mil estrelas.", ["num:50|MIL|estrelas no GitHub|github.png"]),
+("Estrela no GitHub é tipo curtida. Cinquenta mil programadores dizendo: isso aqui presta.", ["sticker:clawd-pulando.png|estrela = curtida"]),
+("Segundo a página do projeto, são trinta e quatro provedores e sete vírgula quatro bilhões de tokens por mês.", ["pic:" + CF + "|Fabiano · 7,4 bi de tokens por mês"]),
+("Token é o pedaço de palavra que a IA conta pra cobrar. Um token é uns três quartos de palavra.", ["catalog:o que é token"]),
+("Você baixa o instalador na página de releases. No Mac, escolhe o arquivo ponto dmg.", ["choice:Windows · setup.exe|Mac · .dmg"]),
+("Abriu, instalou. Sem conta e sem cartão.", ["perms:Sem conta;Sem cartão;Sem assinatura|Free LLM API"]),
+("Agora o combustível. Cada provedor te dá uma chave grátis, que funciona como uma senha.", ["sticker:cadeado-e-chave.png|cada chave é uma senha"]),
+("Primeira chave: Google AI Studio. Você entra com a conta do Google e clica em pegar chave.", ["icon:google/gemini-3d.png|Google AI Studio|1ª chave"]),
+("Segunda: NVIDIA. Ela hospeda alguns dos modelos abertos mais fortes e deixa usar de graça.", ["prod:real/nvidia.png|NVIDIA|2ª chave · modelos abertos grátis"]),
+("Terceira: Z AI, a empresa dos modelos GLM. Login com Google e pronto.", ["num:3|ª chave|Z AI · login com Google em 30 s|lupa.png"]),
+("Quarta: Cloudflare. Essa pede duas coisas, a chave e o número da sua conta.", ["icon:real/cloudflare.png|Cloudflare|4ª chave + ID da conta"]),
+("Quinta: OpenRouter. E aqui tem um truque de segurança muito bom.", ["cut:clawd-detetive.png|o truque da 5ª chave"]),
+("Você coloca o limite de crédito da chave em zero dólares.", ["num:0|US$|limite de crédito da chave|moedas.png"]),
+("Assim ela só consegue usar modelo grátis. Mesmo se quisesse gastar, não ia conseguir.", ["toggle:limite zero"]),
+("E guarda cada chave na hora. A maioria dos sites mostra a chave uma vez só.", ["dialog:aviso|Copie sua chave agora. Ela não será mostrada de novo."]),
+("Nunca manda essa chave pra ninguém, nem cola em print. Ela é a sua senha.", ["stamp:CHAVE É SENHA|red"]),
+("Com essas cinco, o Fabiano chegou a uns setecentos e oitenta milhões de tokens grátis por mês.", ["num:788|MI|tokens com 5 chaves|" + CF]),
+("Depois, no app do Claude, existem três vagas de modelo: Opus, Sonnet e Haiku.", ["model:Opus 5.5"]),
+("E você escolhe qual motor grátis senta em cada vaga.", ["slots:AS 3 VAGAS|Opus · o mais forte;Sonnet · o dia a dia;Haiku · o rápido"]),
+("Agora, a parte honesta que pouca gente fala.", ["cut:clawd-detetive.png|a parte honesta"]),
+("A maioria desses motores grátis é menor. Serve pro dia a dia, não pra trabalho pesado.", ["sticker:google/gemini-mascote-pensando.png|motor pequeno: dia a dia"]),
+("Então use o grátis pro volume, e guarda o seu plano pago pro que exige mais cabeça.", ["choice:tudo no plano pago|grátis no volume"]),
+("Só isso já tira você do limite no meio do dia.", ["week:5"]),
+# ===== CAP 8: o cofre =====
+("Capítulo oito. A terceira peça, o cofre. E esse é o que salva a sua vida.", ["step:8|O cofre"]),
+("O GitHub tem três funções, e o Maestros explicou de um jeito que qualquer pessoa entende.", ["pic:" + CM + "|Maestros · o setup que todo mundo deveria ter"]),
+("Primeira: é um Google Drive. Ele guarda os seus arquivos na nuvem.", ["icon:github.png|1 · guarda na nuvem|tipo um Google Drive"]),
+("Segunda: é uma rede social de quem cria com IA. Você compartilha skills e projetos.", ["phones:" + Y + "fabianocarvalhojr_eKGoxccxEOs.jpg;" + Y + "maestrosdaia_guk52GYzEqI.jpg;" + Y + "Orafavoss_yxl8YzE3rLM.jpg|repositório;estrelas;comentários"]),
+("E a terceira é a mais importante de todas: as versões.", ["big:as versões|"]),
+("O GitHub guarda cada versão da sua skill. A dez, a quinze, a vinte.", ["docassets:HISTÓRICO DA SKILL|versão 10;versão 15;versão 20|calendario.png;lupa.png;clawd-notebook.png"]),
+("Se a versão vinte quebrou, você volta pra quinze em um clique.", ["term:git log;v20 · quebrou;v15 · funcionando;git checkout v15"]),
+("Pra quem jogou videogame, é o checkpoint antes da fase difícil.", ["sticker:google/gemini-mascote-pulando.png|o checkpoint"]),
+("Três palavras que você precisa conhecer. Primeira: commit.", ["icon:real/git.png|commit|a foto do momento"]),
+("Commit é tirar uma foto da sua pasta naquele momento.", ["strip:clawd-notebook.png"]),
+("Segunda: branch. É uma cópia paralela, pra testar sem mexer na versão que funciona.", ["nodes:Versão principal;Branch de teste;Aprovação"]),
+("Terceira: pull request. É o pedido de aprovação, pra mudança entrar na versão principal.", ["dialog:confiar|Aprovar a mudança na versão principal?"]),
+("Commit é a foto. Branch é o teste. Pull request é a aprovação.", ["slots:AS 3 PALAVRAS|commit · a foto;branch · o teste;pull request · a aprovação"]),
+("E você não precisa digitar nada disso. Você pede pra IA.", ["chat:Salva tudo no GitHub antes de mexer na skill|Feito. Commit criado: antes de mudar a skill de capa."]),
+("A regra que eu uso: commit sempre antes de mudar qualquer skill.", ["stamp:COMMIT ANTES DE MEXER|lime"]),
+("Mudou e piorou? Volta. Mudou e melhorou? Fica. Acabou o medo de mexer.", ["vs:medo de mexer|volta em um clique"]),
+("E se o computador pegar fogo, você baixa tudo de volta em outra máquina em minutos.", ["prod:real/google-datacenter-iowa.jpg|tudo salvo fora do seu computador|data center · Iowa, EUA"]),
+("O repositório pode ser privado. Só você vê. As suas skills não ficam expostas.", ["perms:Repositório privado;Só você acessa|GitHub"]),
+("O Maestros ainda deixou um prompt que faz a IA te guiar nessa instalação, passo a passo.", ["prompt:INSTALAR O COFRE|Me guia passo a passo para salvar minhas skills num repositório privado no GitHub, com commit antes de cada mudança"]),
+# ===== CAP 9: máquina na nuvem =====
+("Capítulo nove. A quarta peça, a máquina na nuvem.", ["step:9|A máquina na nuvem"]),
+("Lembra que eu falei que esse vídeo foi feito fora do meu computador? Agora eu vou te mostrar como.", ["circle:" + CM + "|o computador alugado"]),
+("O Maestros chamou isso de VPS. É um computador que você aluga e acessa pela internet.", ["choice:meu computador|computador na nuvem"]),
+("No meu caso, eu alugo uma placa de vídeo forte por hora, só enquanto o vídeo está sendo feito.", ["prod:real/nvidia-t4.png|placa de vídeo alugada por hora|só enquanto trabalha"]),
+("A IA liga a máquina, gera a voz, monta cada quadro do vídeo e junta tudo.", ["slots:NA MÁQUINA ALUGADA|liga;gera a voz;monta os quadros;junta o vídeo"]),
+("Depois ela baixa o vídeo pronto e desliga a máquina.", ["term:ligar a máquina;gerar voz · ok;render · ok;baixar final.mp4;desligar a máquina"]),
+("O primeiro vídeo longo que eu fiz desse jeito ficou pronto em cinquenta e sete minutos.", ["num:57|min|do roteiro ao vídeo pronto|calendario.png"]),
+("E custou setenta e um centavos de dólar.", ["num:0.71|US$|o vídeo longo inteiro|moedas.png"]),
+("Enquanto isso, o meu Mac ficou livre pra eu gravar e trabalhar.", ["cut:clawd-notebook.png|o Mac ficou livre"]),
+("E o mais importante: a regra de ouro da máquina alugada.", ["sticker:calendario.png|a regra de ouro"]),
+("Nunca deixa a máquina ligada esperando. Ligou, trabalhou, desligou.", ["stamp:LIGOU, TRABALHOU, DESLIGOU|lime"]),
+("Máquina esquecida ligada é dinheiro indo embora por hora.", ["num:24|h|máquina esquecida ligada|maco-de-dinheiro.png"]),
+("E coloca saldo pré-pago, pequeno, pra nunca ter susto na fatura.", ["plans:Pro"]),
+("Você não precisa começar por essa peça. Ela é a última. Primeiro, estúdio, combustível e cofre.", ["check:3|estúdio grátis;combustível grátis;cofre no GitHub;máquina na nuvem (depois)"]),
+# ===== CAP 10: quanto gasta =====
+("Capítulo dez. Quanto isso gasta de verdade.", ["step:10|Quanto gasta"]),
+("O LABS mostrou o consumo dele na tela, com toda a honestidade.", ["pic:" + Y + "canal-labs_XAy4qR8msG0.jpg|LABS mostrou o consumo na tela"]),
+("Montar a biblioteca e a skill gastou uns vinte e seis por cento do plano semanal dele.", ["num:26|%|do plano semanal para montar o estilo|lupa.png"]),
+("Parece muito. Mas é o que gasta só uma vez.", ["sticker:moedas.png|gasta só uma vez"]),
+("Estudar o estilo é caro. Usar o estilo é barato.", ["vs:estudar o estilo · caro|usar o estilo · barato"]),
+("Depois da skill pronta, ele fala em dez, quinze vídeos sem pesar.", ["num:15|vídeos|depois da skill pronta|clawd-pulando.png"]),
+("É por isso que guardar a skill no cofre é tão importante. Você não paga pra estudar de novo.", ["nodes:Estudar uma vez;Guardar no cofre;Usar sempre"]),
+("Perder a skill é perder o dinheiro que você gastou pra criar ela.", ["sticker:cartao-de-credito.png|skill perdida = dinheiro perdido"]),
+# ===== CAP 11: escala =====
+("Capítulo onze. Como transformar um viral em três vídeos seus.", ["step:11|Um viral, três vídeos"]),
+("Você viu um vídeo bombando no Instagram ou no YouTube.", ["grid:" + RAFA + "|Rafa Voss|1x"]),
+("Você não copia. Você pega o ângulo e faz três versões suas.", ["fan:" + Y + "canal-labs_ih2e18DR7BM.jpg;" + Y + "canal-labs_3tViOaG8NV8.jpg;" + Y + "canal-labs_bZG4ggXvdvE.jpg"]),
+("Muda o gancho, muda o tipo de história e muda o estilo de edição.", ["slots:3 VERSÕES|outro gancho;outra história;outra edição"]),
+("Posta as três e vê qual o público escolhe. O público é o seu juiz.", ["phones:" + Y + "fabianocarvalhojr__8kyKG-42GM.jpg;" + Y + "fabianocarvalhojr_3DvGmZH7x4s.jpg;" + Y + "fabianocarvalhojr__wBsJiQANbw.jpg|versão A;versão B;versão C"]),
+("A que ganhar vira regra na skill. E a skill fica mais esperta a cada semana.", ["chat:A versão B ganhou. Salva o que funcionou na skill|Salvo. Regra nova: gancho com número nos 3 primeiros segundos."]),
+("E com o cofre, nenhum aprendizado se perde.", ["icon:github.png|nada se perde|cada aprendizado vira commit"]),
+# ===== CAP 12: montando tudo em uma manhã =====
+("Capítulo doze. Montando tudo numa manhã, na ordem certa.", ["step:12|Tudo numa manhã"]),
+("Se você tentar montar as quatro peças de uma vez, você trava. Então vai na ordem.", ["maze:google/gemini-mascote-cafe.png"]),
+("Primeira meia hora: o cofre. Parece estranho começar por ele, mas é o mais importante.", ["num:30|min|primeiro: o cofre|calendario.png"]),
+("Você cria a conta no GitHub, se ainda não tiver, e cria um repositório privado chamado minhas skills.", ["dialog:pasta|minhas-skills · repositório privado"]),
+("Depois pede pra IA ligar a sua pasta de skills a esse repositório.", ["chat:Liga minha pasta de skills ao repositório minhas-skills|Feito. Primeiro commit enviado: 12 skills salvas na nuvem."]),
+("Pronto. A partir desse minuto, nada do que você criar se perde.", ["icon:real/git.png|a partir de agora|nada se perde"]),
+("Segunda meia hora: o combustível grátis.", ["num:60|min|depois: o combustível|moedas.png"]),
+("Instala o Free LLM API e pega só duas chaves pra começar: Google e OpenRouter com limite zero.", ["check:2|chave do Google AI Studio;chave do OpenRouter com limite zero;as outras 3 (depois)"]),
+("Testa no playground do próprio app. Manda uma pergunta e vê se volta resposta.", ["prompt:TESTE DO MOTOR|Responde em uma frase: qual é a capital da Austrália?"]),
+("Voltou? O motor está funcionando. Não precisa das trinta e quatro de uma vez.", ["sticker:google/gemini-mascote-trofeu.png|motor funcionando"]),
+("Terceira etapa, a mais divertida: o estúdio.", ["num:90|min|por último: o estúdio|clawd-pulando.png"]),
+("Instala o Antigravity, ou abre o Claude Code, e cria a pasta motion design.", ["folder:motion-design-estudio|referencias/ · 3 vídeos;biblioteca/ · vazia;videos/ · vazia"]),
+("Separa as três referências do Pinterest e roda o prompt do quadro a quadro.", ["phones:" + Y + "canal-labs_3tViOaG8NV8.jpg;" + Y + "canal-labs_ih2e18DR7BM.jpg;" + Y + "canal-labs_bZG4ggXvdvE.jpg|estilo 1;estilo 2;estilo 3"]),
+("Transforma em skill, faz a prova lado a lado e, no fim, faz um commit.", ["term:/learn;skill criada · ok;prova lado a lado · ok;git commit -m estilo-motion-v1"]),
+("Em uma manhã, você tem o setup que muita gente leva meses pra perceber que precisa.", ["choice:meses tentando sozinho|uma manhã com o passo a passo"]),
+("E a máquina na nuvem fica pra quando o seu volume crescer. Não tem pressa.", ["prod:real/google-datacenter-placa.jpg|máquina na nuvem: só quando crescer|não é o primeiro passo"]),
+# ===== CAP 13: perguntas frequentes =====
+("Capítulo treze. As perguntas que todo mundo faz.", ["step:13|Perguntas frequentes"]),
+("Primeira pergunta: eu preciso saber programar?", ["chat:Preciso saber programar pra montar isso?|Não. Você explica em português e eu faço os comandos por você."]),
+("Não. Todos os comandos você pede em português. A IA digita por você.", ["cut:clawd-notebook.png|em português"]),
+("Segunda: meu computador é fraco. Funciona?", ["sticker:lupa.png|computador fraco?"]),
+("Funciona. O estúdio e o cofre rodam leve. O que pesa é renderizar vídeo, e isso vai pra nuvem.", ["choice:render no meu computador|render na nuvem"]),
+("Terceira: é seguro colocar minhas skills no GitHub?", ["perms:Repositório privado;Login com dois fatores;Chaves fora do código|minhas-skills"]),
+("É, desde que o repositório seja privado e você nunca coloque senha ou chave dentro dos arquivos.", ["stamp:NUNCA CHAVE NO CÓDIGO|red"]),
+("Pede pra IA criar um arquivo que ignora as chaves. Ela sabe fazer isso.", ["term:criando .gitignore;ignorando chaves.env;ignorando senhas/;pronto · nada sensível sobe"]),
+("Quarta: o grátis vai acabar um dia?", ["icon:google/gemini-3d.png|o grátis vai acabar?|pode mudar"]),
+("Pode mudar, sim. Plano grátis muda o tempo todo. Por isso o seu ativo não é a ferramenta.", ["slots:O SEU ATIVO|a skill;não a ferramenta"]),
+("O seu ativo é a skill. Se uma ferramenta fechar, você leva a pasta pra outra.", ["nodes:Skill;Antigravity;Claude"]),
+("Quinta: posso vender vídeo feito assim?", ["sticker:maco-de-dinheiro.png|posso vender?"]),
+("Pode, desde que o estilo seja inspiração e o conteúdo seja seu, com música e imagem licenciadas.", ["check:3|ideia e roteiro seus;estilo como inspiração;música e imagem licenciadas"]),
+("E marca o vídeo como feito com IA quando a plataforma pedir. Isso protege o seu canal.", ["toggle:IA"]),
+# ===== CAP 14: três nichos na prática =====
+("Capítulo catorze. Como isso fica em três nichos diferentes.", ["step:14|Três nichos"]),
+("Nicho um: quem vende serviço, tipo dentista, advogado ou personal.", ["icon:instagram.png|quem vende serviço|dentista, advogado, personal"]),
+("Uma skill de estilo pra explicar o serviço em animação, sempre com a mesma cara da marca.", ["docassets:SKILL DO CONSULTÓRIO|cores da marca;tipo de cena;tom de voz|calendario.png;lupa.png;clawd-detetive.png"]),
+("Um vídeo animado por dia, sem gravar e sem contratar editor.", ["week:7"]),
+("Nicho dois: quem tem canal de curiosidade ou história.", ["pic:" + Y + "canal-labs_ih2e18DR7BM.jpg|canal de história e curiosidade"]),
+("Esse é o estilo que o LABS mostrou: colagem documental, imagem de acervo e narração.", ["film:" + Y + "canal-labs_bZG4ggXvdvE.jpg|COLAGEM DOCUMENTAL"]),
+("A IA busca a imagem no acervo, monta a colagem e você só aprova o roteiro.", ["slots:CANAL DE HISTÓRIA|roteiro;acervo;colagem;narração"]),
+("Nicho três: quem ensina alguma coisa, tipo idioma, finanças ou receita.", ["sticker:google/gemini-mascote-notebook.png|quem ensina"]),
+("O passo a passo vira animação, com cada etapa aparecendo na hora em que você fala.", ["check:4|ingredientes;preparo;forno;servir"]),
+("Nos três casos, a lógica é a mesma: referência, skill, prova, cofre.", ["nodes:Referência;Skill;Prova;Cofre"]),
+# ===== CAP 15: rotina diária =====
+("Capítulo quinze. A rotina diária, depois que o setup está pronto.", ["step:15|Rotina diária"]),
+("De manhã, você escolhe um assunto que está bombando no seu nicho.", ["grid:" + MAE.replace("maestrosdaia_Ech1vDJjWAE.jpg;", "") + "|Maestros da IA|ref"]),
+("Pede o roteiro pra IA, curto, com gancho nos três primeiros segundos.", ["prompt:ROTEIRO DO DIA|Escreve um roteiro de 60 segundos sobre esse assunto, com gancho nos 3 primeiros segundos"]),
+("Roda a skill de estilo. Ela devolve o plano de edição.", ["term:skill estilo-motion;plano · 14 cenas;tempo total · 58 s;aguardando aprovação"]),
+("Você aprova o plano, ela gera o vídeo.", ["dialog:confiar|Gerar o vídeo com este plano?"]),
+("Você assiste uma vez, corrige o que incomodar e pede pra ela salvar a correção.", ["chat:O texto da cena 3 ficou pequeno. Corrige e guarda a regra|Corrigido e salvo: texto mínimo de 90 pixels."]),
+("No fim do dia, um commit. A skill de amanhã é melhor que a de hoje.", ["icon:real/git.png|commit do dia|a skill evolui"]),
+("Isso leva uns vinte minutos por dia, depois que vira hábito.", ["num:20|min|por dia depois do hábito|calendario.png"]),
+("E é exatamente o tipo de rotina que transforma um perfil parado num perfil que posta todo dia.", ["phones:" + Y + "Orafavoss_rbn3a8WwZIY.jpg;" + Y + "Orafavoss_jcmdrJtaf-U.jpg;" + Y + "Orafavoss_B2YavPCPJsY.jpg|segunda;terça;quarta"]),
+# ===== CAP 16: os prompts exatos =====
+("Capítulo dezesseis. Os prompts exatos, pra você copiar.", ["step:16|Os prompts exatos"]),
+("Eu vou passar um por um, e todos estão no guia grátis do comentário fixado.", ["docassets:OS 6 PROMPTS|análise;skill;prova;plano;cofre;correção|lupa.png;clawd-notebook.png;calendario.png"]),
+("Prompt um, a análise. Ele pede quadro a quadro, movimento, cor, transição e ritmo.", ["prompt:PROMPT 1 · ANÁLISE|Estude esses vídeos quadro a quadro: movimentos, cores, transições, ritmo e tempo de cada corte. Monte uma biblioteca de estilo"]),
+("Repara que ele pede uma biblioteca. Sem essa palavra, a IA só te devolve um resumo.", ["sticker:clawd-detetive.png|a palavra biblioteca"]),
+("Prompt dois, a skill. Ele transforma a biblioteca num passo a passo que a IA segue sozinha.", ["prompt:PROMPT 2 · SKILL|Transforme a biblioteca e o processo numa skill com SKILL.md, exemplos e regras do que nunca fazer"]),
+("O detalhe aqui é a parte do que nunca fazer. É ela que evita o vídeo com cara de slide.", ["dialog:aviso|Regra da skill: nunca texto parado mais de 3 segundos"]),
+("Prompt três, a prova. Replica uma referência igual, pra comparar lado a lado.", ["prompt:PROMPT 3 · PROVA|Replique a referência 1 o mais igual possível e me mostre lado a lado com o original"]),
+("Prompt quatro, o plano. A IA mostra cena por cena antes de gastar o seu limite gerando o vídeo.", ["slots:PROMPT 4 · O PLANO|cena;fala;o que aparece;movimento;duração"]),
+("Isso economiza muito. Corrigir um plano custa pouco. Corrigir um vídeo pronto custa caro.", ["vs:corrigir vídeo pronto|corrigir o plano"]),
+("Prompt cinco, o cofre. Commit antes de qualquer mudança em qualquer skill.", ["prompt:PROMPT 5 · COFRE|Sempre que for mudar uma skill, faça um commit antes, com uma mensagem dizendo o que vai mudar"]),
+("E prompt seis, a correção. Toda vez que você corrigir algo, a regra vai pra skill.", ["chat:Corrija isso e salve a regra na skill|Corrigido. Regra salva: nunca mais repito esse erro."]),
+("Esse sexto é o que faz a sua IA ficar mais esperta a cada vídeo, em vez de repetir o mesmo erro.", ["layers:" + CF]),
+# ===== CAP 17: como saber se está funcionando =====
+("Capítulo dezessete. Como saber se cada peça está funcionando.", ["step:17|O teste de cada peça"]),
+("O estúdio está funcionando quando a prova lado a lado engana você.", ["prod2:" + Y + "canal-labs_tmgwfcIcD0w.jpg|referência|" + Y + "canal-labs_jva-WNYcHHc.jpg|prova"]),
+("O combustível está funcionando quando o playground responde e o seu limite para de acabar no meio do dia.", ["num:0|avisos|de limite no meio do dia|clawd-pulando.png"]),
+("O cofre está funcionando quando você consegue voltar uma versão. Faz esse teste de propósito.", ["chat:Volta a skill de capa para a versão de ontem|Pronto. A skill de capa voltou para o commit de ontem, às 18:40."]),
+("Estraga uma coisa pequena, pede pra voltar, e vê se volta. Se voltou, você está protegido.", ["sticker:google/gemini-mascote-acenando.png|teste de propósito"]),
+("E a máquina na nuvem está funcionando quando ela desliga sozinha no fim e a conta não tem susto.", ["term:vídeo baixado · ok;desligando a máquina;lista de máquinas · vazia;saldo conferido"]),
+("Se as quatro passam no teste, você tem um setup que não morre.", ["check:4|prova engana você;limite não acaba;versão volta;máquina desliga"]),
+# ===== CAP 18: do zero =====
+("Capítulo dezoito. O que eu faria se começasse do zero hoje.", ["step:18|Do zero, hoje"]),
+("Se eu não tivesse nada, nenhum seguidor e nenhuma skill, eu faria exatamente isso.", ["circle:" + CL + "|do zero, hoje"]),
+("Semana um: cofre e combustível. Nada de vídeo ainda. Só a base.", ["num:1|semana|cofre e combustível|calendario.png"]),
+("Semana dois: um estilo só. Uma skill, três referências, prova lado a lado.", ["num:2|semanas|um estilo só|lupa.png"]),
+("Semana três: um vídeo por dia, no mesmo estilo, corrigindo e salvando regra.", ["week:3"]),
+("Semana quatro: olho o que mais deu resultado e faço três versões do vencedor.", ["fan:" + Y + "maestrosdaia_7fUt20ytjUA.jpg;" + Y + "maestrosdaia_t7tNh8saAiE.jpg;" + Y + "maestrosdaia_qj19tA1_bQI.jpg"]),
+("Só depois do primeiro mês eu pensaria em máquina na nuvem e em pagar alguma coisa.", ["choice:pagar no dia 1|pagar depois do mês 1"]),
+("Porque o erro de quem começa é comprar ferramenta antes de ter processo.", ["sticker:cartao-de-credito.png|ferramenta antes de processo"]),
+("Ferramenta muda todo mês. Processo guardado no cofre fica com você pra sempre.", ["nodes:Processo;Cofre;Pra sempre"]),
+# ===== CAP 19: por dentro do meu setup =====
+("Capítulo dezenove. Por dentro do meu setup, de verdade.", ["step:19|Por dentro do meu setup"]),
+("Eu não estou te ensinando teoria. É assim que o meu canal funciona hoje.", ["folder:skills-do-manel|roteiro-diario/;capa-youtube/;videos-na-vps/;clonar-estilo-de-video/"]),
+("Cada tarefa que se repete virou uma skill. Roteiro, capa, corte, publicação.", ["slots:VIROU SKILL|roteiro;capa;corte;publicação"]),
+("Todas ficam salvas no GitHub, com o histórico de cada mudança.", ["term:git log --oneline;b9df092 fundo gelo xadrez;e014298 logo legível no escuro;regra nova de capa · salva"]),
+("Quando eu mudo uma regra e piora, eu volto. Já aconteceu várias vezes.", ["chat:A capa nova ficou pior. Volta a regra de ontem|Voltei. A regra de capa está igual à versão de ontem."]),
+("E o vídeo longo, esse aqui, roda na máquina alugada enquanto eu estou gravando outra coisa.", ["prod2:real/nvidia-t4.png|placa alugada|real/google-datacenter-iowa.jpg|data center"]),
+("O roteiro sai, a voz é gerada, os quadros são montados e o vídeo volta pronto.", ["nodes:Roteiro;Voz;Quadros;Vídeo pronto"]),
+("Cada cena que você viu foi escolhida pra mostrar exatamente o que eu estava falando.", ["strip:" + CL]),
+("Isso não é mágica. É um processo guardado num cofre, rodando numa máquina que liga e desliga.", ["cut:clawd-pulando.png|processo, não mágica"]),
+("E começou com uma skill só, igual a que eu estou te dando de graça.", ["artifact:clonar-estilo-de-video|instalar e testar"]),
+# ===== CAP 20: créditos =====
+("Antes de fechar, quero dar o crédito pra quem inspirou esse vídeo.", ["fan:" + CF + ";" + CM + ";" + CL]),
+("O LABS, que mostrou o estúdio de motion grátis.", ["photo:labs.jpg|Canal LABS|estúdio de motion grátis"]),
+("O Fabiano Carvalho, que mostrou o combustível grátis.", ["photo:fabiano.jpg|Fabiano Carvalho Jr|combustível grátis"]),
+("E o Maestros da IA, que mostrou o cofre e a máquina na nuvem.", ["photo:maestros.jpg|Maestros da IA|cofre e máquina na nuvem"]),
+("Vale assistir os três. O link de cada um está na descrição.", ["grid:" + LABS.replace(Y + "canal-labs_XAy4qR8msG0.jpg;", "") + "|Canal LABS|ref"]),
+("Eu juntei as três ideias num setup só, e testei no meu próprio canal antes de te mostrar.", ["check:3|estúdio do LABS;combustível do Fabiano;cofre do Maestros"]),
+# ===== CAP 21: novidades =====
+("Capítulo vinte e um. As novidades que ajudam você nessa etapa.", ["step:21|Novidades"]),
+("O Google está brigando forte pelo criador. O Antigravity veio pra competir com o Claude.", ["duo:google/google-g.png|Google|claude.png|Anthropic"]),
+("E isso é ótimo pra você. Concorrência entre gigantes vira recurso grátis pra quem cria.", ["sticker:google/gemini-mascote-acenando.png|concorrência = grátis pra você"]),
+("A Anthropic também transformou as skills num padrão aberto.", ["icon:anthropic.png|skills em padrão aberto|"]),
+("Ou seja, a mesma pasta de skill funciona em mais de uma ferramenta.", ["nodes:Claude;Claude Code;Outros agentes"]),
+("Mais um motivo pra guardar no cofre. A sua skill vale em qualquer lugar.", ["icon:github.png|sua skill vale em qualquer lugar|guarde no cofre"]),
+# ===== CAP 13: checklist e erros =====
+("Agora o checklist completo, pra você salvar.", ["check:8|3 referências;quadro a quadro;vira skill;prova lado a lado;plano de edição;combustível grátis;commit antes de mexer;máquina desligada"]),
+("E os quatro erros que eu mais vejo.", ["sticker:frigideira.png|os 4 erros"]),
+("Erro um: pedir estilo com palavras em vez de mostrar referência.", ["chat:Faz no estilo moderno e bonito|Ok! Fundo azul, texto centralizado e ícone no meio."]),
+("Erro dois: pular a prova e se frustrar no primeiro vídeo.", ["layers:" + Y + "canal-labs_LzURZXJQhrM.jpg"]),
+("Erro três: deixar a skill só no computador. Esse é o erro número um que eu falei no começo.", ["stamp:ERRO Nº 1|red"]),
+("Erro quatro: colar chave em print, em grupo ou em código público.", ["dialog:aviso|Chave exposta: revogue e crie uma nova agora"]),
+("Se você evitar esses quatro, você já está na frente de quase todo mundo.", ["big:na frente|de quase todo mundo"]),
+# ===== FECHAMENTO =====
+("Recapitulando o setup inteiro em uma frase.", ["cut:clawd-pulando.png|em uma frase"]),
+("Estúdio grátis pra criar, combustível grátis pra rodar, cofre pra nunca perder, e máquina na nuvem quando precisar.", ["slots:O SETUP QUE NÃO MORRE|estúdio;combustível;cofre;máquina"]),
+("A skill grátis está no comentário fixado. Baixa hoje, antes de esquecer.", ["artifact:clonar-estilo-de-video|teste"]),
+("E me conta nos comentários: qual das quatro peças você vai montar primeiro?", ["like:"]),
+("Se esse vídeo te ajudou, se inscreve. Amanhã tem mais um tutorial, todo dia.", ["dock:Claude|instala"]),
+]
+if __name__ == "__main__":
+    falas = [f for f, _ in R]
+    beats = [b for _, b in R]
+    out = sys.argv[1]
+    json.dump(falas, open(f"{out}/falas_tela.json", "w"), ensure_ascii=False, indent=0)
+    voz = [re.sub(r"\bskills\b", "shkills", re.sub(r"\bskill\b", "shkill", f, flags=re.I), flags=re.I) for f in falas]
+    json.dump(voz, open(f"{out}/falas.json", "w"), ensure_ascii=False, indent=0)
+    json.dump(beats, open(f"{out}/beats.json", "w"), ensure_ascii=False, indent=0)
+    w = sum(len(f.split()) for f in falas)
+    print(len(falas), "falas", w, "palavras", f"~{w/2.95/60:.1f} min")
+    # trava anti-repetição (Manel, 08/12): avisa beat repetido, tipo igual em sequência e excesso de texto
+    from collections import Counter
+    flat = [b for bs in beats for b in bs]
+    rep = [b for b, n in Counter(flat).items() if n > 1 and not b.startswith(("sub:", "pin:", "like:"))]
+    seq = [i for i in range(1, len(beats)) if beats[i] and beats[i-1] and beats[i][0].split(":")[0] == beats[i-1][-1].split(":")[0]]
+    texto = sum(1 for b in flat if b.split(":")[0] in ("big", "stamp"))
+    telas = sum(1 for b in flat if b.split(":")[0] in ("chat", "prompt", "model", "download", "dialog", "term", "folder", "menu", "toggle", "pin", "catalog", "grid", "icon"))
+    print(f"TRAVA: {len(rep)} beats repetidos, {len(seq)} tipos iguais em sequência, texto puro {texto} ({texto/len(flat):.0%}), telas reais {telas} ({telas/len(flat):.0%})")
+    for b in rep[:15]: print("  repetido:", b)
+    for i in seq[:15]: print("  em sequência:", i, beats[i][0][:50])
+    if texto / len(flat) > 0.25: print("  ALERTA: mais de 25% dos beats são só texto (big/stamp). Troque por tela real ou ilustração.")
+    # PADRÃO DO CLIPE (Manel, 08/12): a qualidade do clipe "08.12.2026 - CLIPE TESTE 15s - motor v2" vale nos 20 min, minuto a minuto
+    RICOS = {"chat", "prompt", "model", "download", "dialog", "term", "folder", "menu", "toggle", "pin", "catalog", "grid", "icon",
+             "circle", "film", "maze", "plans", "fan", "phones", "layers", "docassets", "nodes", "choice", "slots", "pic", "photo",
+             "duo", "cut", "sticker", "strip", "sub", "like", "prod", "prod2", "check", "curve", "palette", "num", "table", "bars", "flip", "buy", "artifact", "dock", "perms"}
+    t, mins = 0.0, {}
+    for f, bs in zip(falas, beats):
+        m = int(t // 60); mins.setdefault(m, []).extend(b.split(":")[0] for b in bs); t += len(f.split()) / 2.95 + 0.12
+    ruins = []
+    for m, ts in sorted(mins.items()):
+        ricos = [x for x in ts if x in RICOS]; big = ts.count("big"); stamp = ts.count("stamp")
+        ok = len(ricos) / len(ts) >= 0.7 and big <= 1 and stamp <= 1 and len(set(ricos)) >= 4
+        if not ok: ruins.append(m)
+        print(f"  min {m:02d}: {len(ts)} beats, ricos {len(ricos)/len(ts):.0%}, tipos {len(set(ricos))}, big {big}, stamp {stamp} {'ok' if ok else 'REPROVADO'}")
+    print("PADRÃO DO CLIPE:", "APROVADO" if not ruins else f"REPROVADO nos minutos {ruins} (reescreva esses beats antes da voz)")

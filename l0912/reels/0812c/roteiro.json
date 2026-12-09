@@ -1,0 +1,146 @@
+{
+ "falas": [
+  [
+   "O modelo de imagem mais avançado do Google acabou de chegar: o Nano Banana 3.",
+   [
+    "glayers:Nano Banana 3",
+    "icon:google/google-logo.png|Google|lançou hoje"
+   ],
+   "Nano Banana 3|chegou"
+  ],
+  [
+   "E ele faz uma coisa que nenhum gerador de imagem fazia até agora.",
+   [
+    "choice:outros geradores: imagem chapada|Nano Banana 3: imagem em camadas"
+   ],
+   "O que ele faz|de diferente?"
+  ],
+  [
+   "Ele entende cada pedaço da cena: objeto, profundidade, luz e texto, cada um separado.",
+   [
+    "slots:ELE ENTENDE|objeto;profundidade;luz;texto"
+   ],
+   "Entende cada|pedaço da cena"
+  ],
+  [
+   "E divide a imagem em camadas transparentes, preenchendo o que estava escondido atrás.",
+   [
+    "glayers:Camadas",
+    "pic:real/nb3-pics.png|camadas transparentes"
+   ],
+   "Divide a imagem|em camadas"
+  ],
+  [
+   "Na prática: no Gemini, você seleciona um objeto e edita só ele.",
+   [
+    "pic:real/nb3-flow.png|seleciona e edita só ele",
+    "gedit:sel"
+   ],
+   "Seleciona e|edita só ele"
+  ],
+  [
+   "Muda a cor, muda o tamanho ou apaga, e o resto da imagem fica intacto.",
+   [
+    "choice:refazer a imagem inteira|mexer só no objeto"
+   ],
+   "O resto|fica intacto"
+  ],
+  [
+   "Moveu a luminária de lugar? A luz, a sombra e o reflexo se ajustam sozinhos.",
+   [
+    "gedit:mover"
+   ],
+   "A cena inteira|se ajusta"
+  ],
+  [
+   "Quer a cor exata da sua marca? Ele aceita o código HEX.",
+   [
+    "gedit:cor"
+   ],
+   "Cor exata|em HEX"
+  ],
+  [
+   "E faz fundo transparente direto, pra sticker, ícone e logo.",
+   [
+    "gedit:fundo"
+   ],
+   "Fundo|transparente"
+  ],
+  [
+   "Você salva suas cores, fontes e referências num estilo, e chama ele com arroba.",
+   [
+    "prompt:PEDIDO AO GEMINI · ESTILO|@minhamarca cria o post de lançamento com as minhas cores e a minha fonte"
+   ],
+   "Seu estilo|com @"
+  ],
+  [
+   "E ele mantém o mesmo personagem, edição depois de edição.",
+   [
+    "pic:real/nb3-gemini.png|mesma pessoa, várias edições"
+   ],
+   "Personagem|consistente"
+  ],
+  [
+   "Gera até quatro imagens por pedido, ou até dez no Pro e no Ultra.",
+   [
+    "gedit:varias"
+   ],
+   "4 por pedido|10 no Pro"
+  ],
+  [
+   "Já está liberado no Gemini pra todo mundo com mais de dezoito anos, com limite conforme o plano.",
+   [
+    "icon:real/gemini_icon.png|liberado no Gemini|18+"
+   ],
+   "Liberado|no Gemini"
+  ],
+  [
+   "E na API do Google, o preço é o mesmo do Nano Banana 2.1: três vírgula quatro centavos de dólar por imagem.",
+   [
+    "icon:google/google-g.png|US$ 0,034|por imagem em 1K"
+   ],
+   "Mesmo preço|na API"
+  ],
+  [
+   "Toda imagem sai com uma marca d'água invisível do Google, o SynthID.",
+   [
+    "sticker:google/google-g.png|marca invisível"
+   ],
+   "Marca d'água|invisível"
+  ],
+  [
+   "Testa hoje: abre o Gemini e entra na área de imagens.",
+   [
+    "icon:real/gemini_icon.png|abre o Gemini|área de imagens"
+   ],
+   "Testa|hoje"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ]
+ ],
+ "mascotes": [
+  "real/gemini_icon.png",
+  "google/google-g.png",
+  "google/banana.png"
+ ],
+ "chars": [
+  "real/gemini_icon.png",
+  "google/google-g.png",
+  "google/banana.png"
+ ],
+ "voz": {
+  "Gemini": "Djémini",
+  "HEX": "Réx",
+  "SynthID": "Sint-ai-di",
+  "API": "A P I",
+  "2.1": "dois ponto um",
+  "Pro": "Pró",
+  "Ultra": "Últra"
+ }
+}

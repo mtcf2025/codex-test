@@ -1,0 +1,71 @@
+[
+[
+"dock:Triagem de e-mails|abre"
+],
+[
+"cut:clawd-pulando.png|sem código"
+],
+[
+"nodes:Claude;QuickBooks;Seu trabalho",
+"icon:claude.png|central de apps|"
+],
+[
+"num:5|min|pro seu primeiro app|"
+],
+[
+"download:"
+],
+[
+"prompt:PEDIDO AO CLAUDE · APP|Cria um app que lê meus e-mails, separa por urgência e escreve o rascunho da resposta"
+],
+[
+"slots:O APP FAZ|lê os e-mails;separa por urgência;escreve o rascunho"
+],
+[
+"icon:anthropic.png|o exemplo oficial|"
+],
+[
+"artifact:Triagem de e-mails|teste"
+],
+[
+"chat:Deixa o botão maior e acrescenta um filtro por cliente|Pronto. Atualizei o app com o filtro ✓"
+],
+[
+"artifact:Triagem de e-mails|instalar"
+],
+[
+"dock:Triagem de e-mails|instala"
+],
+[
+"perms:Notificações;Barra de menu;Atalho de teclado"
+],
+[
+"perms:Acesso aos seus arquivos|Pede de novo a cada atualização"
+],
+[
+"nodes:Artefato;Atualiza;App",
+"chat:Muda a cor do botão pra laranja|Atualizei o artefato ✓ O app instalado já mudou"
+],
+[
+"stamp:3 DETALHES|lime"
+],
+[
+"plans:todos"
+],
+[
+"choice:celular e Linux|Mac e Windows"
+],
+[
+"sticker:moedas.png|conta no limite",
+"model:Opus 5.5"
+],
+[
+"slots:4 PASSOS|descreve;testa;ajusta;instala"
+],
+[
+"chat:Vou criar um app que…|Comenta aqui embaixo 👇"
+],
+[
+"sub:"
+]
+]
