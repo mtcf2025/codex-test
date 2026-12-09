@@ -32,7 +32,7 @@
   [
    "E abre essa pasta numa sessão do Claude, no seu computador.",
    [
-    "dialog:Claude|Abrir a pasta Editor de Vídeo nesta sessão?"
+    "cut:clawd-pulando.png|abre no Claude"
    ],
    "Abre a pasta|no Claude"
   ],
@@ -53,7 +53,7 @@
   [
    "Whisper, da OpenAI, escreve as legendas sozinho.",
    [
-    "icon:real/openai_icon.png|Whisper|legenda sozinho"
+    "prod:real/openai-logo.png|Whisper, da OpenAI|legenda sozinho"
    ],
    "Whisper|faz a legenda"
   ],
@@ -67,7 +67,7 @@
   [
    "Cola os links no Claude e pede pra ele instalar tudo. Ele resolve sozinho.",
    [
-    "term:$ npx skills add heygen-com/hyperframes;$ brew install ffmpeg;$ pip install openai-whisper yt-dlp;✓ 4 ferramentas instaladas"
+    "chat:Instala o HyperFrames, o FFmpeg, o Whisper e o yt-dlp pra mim|Pronto ✓ As 4 ferramentas estão instaladas"
    ],
    "Ele instala|tudo sozinho"
   ],
@@ -117,7 +117,7 @@
  "chars": [
   "claude.png",
   "real/ffmpeg.png",
-  "real/heygen.png"
+  "clawd-notebook.png"
  ],
  "voz": {
   "HyperFrames": "Ráiper Freimes",
