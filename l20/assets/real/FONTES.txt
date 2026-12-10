@@ -10,3 +10,11 @@ openai_icon.png / openai-logo.png: Wikimedia Commons ChatGPT-Logo.svg / OpenAI_L
 heygen.png: avatar oficial github.com/heygen-com
 hyperframes.svg: github.com/heygen-com/hyperframes docs/logo/light.svg
 ytdlp.svg: github.com/yt-dlp/yt-dlp .github/banner.svg
+
+Fotos e logos reais (10/12/2026)
+harness2-wordmark.png, harness2-pipeline.png, harness2-components.png: github.com/google-research/harness2 (assets/ do repositório oficial, Apache 2.0)
+github-cat.png: Wikimedia Commons GitHub_Invertocat_Logo.svg
+google-vids.png: Wikimedia Commons Google_Vids_Logo_05.2026.svg
+notebooklm.png / gemini-notebook.png: Wikimedia Commons NotebookLM_logo.svg / Gemini_Notebook_logo.svg
+pomelli-blog.jpg: blog.google/technology/google-labs/pomelli (imagem oficial do post)
+gemini-files-blog.png: blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini (imagem oficial do post)

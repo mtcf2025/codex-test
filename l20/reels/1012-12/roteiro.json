@@ -1,0 +1,135 @@
+{
+ "falas": [
+  [
+   "O Google tem cinco ferramentas de inteligência artificial que são completamente de graça.",
+   [
+    "icon:google/google-logo.png|5 ferramentas|de graça"
+   ],
+   "5 IAs do Google|de graça"
+  ],
+  [
+   "Antes de pagar mais um aplicativo esse mês, vê se o Google já não faz isso.",
+   [
+    "choice:pagar mais um app|ver se o Google já faz"
+   ],
+   "Antes de pagar|mais um app"
+  ],
+  [
+   "Primeira: SynthID Detector. Ficou na dúvida se uma foto ou vídeo é IA? Sobe ali que o Google te diz.",
+   [
+    "slots:SYNTHID DETECTOR|foto;vídeo;áudio"
+   ],
+   "1. É IA|ou não é?"
+  ],
+  [
+   "Segunda: arquivos no Gemini. Pede um PDF, uma planilha ou uma apresentação, e ele cria ali no chat.",
+   [
+    "pic:real/gemini-files-blog.png|arquivos direto no chat"
+   ],
+   "2. Gemini|cria o arquivo"
+  ],
+  [
+   "Quer mudar alguma coisa? É só pedir.",
+   [
+    "chat:Faz uma planilha com meus posts da semana|Pronto ✓ Planilha criada. Quer mudar alguma coluna?"
+   ],
+   "Mudou?|É só pedir"
+  ],
+  [
+   "Terceira: Google Vids. Escreve a ideia ou sobe uma foto, e ele monta um vídeo curto pra você.",
+   [
+    "prod:real/google-vids.png|Google Vids|grátis na conta pessoal"
+   ],
+   "3. Ideia|vira vídeo"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Quarta: o Gemini Notebook, que é o NotebookLM dentro do Gemini.",
+   [
+    "prod2:real/gemini-notebook.png|Gemini Notebook|real/notebooklm.png|NotebookLM"
+   ],
+   "4. Gemini|Notebook"
+  ],
+  [
+   "Sobe suas anotações ou um PDF, e ele transforma em podcast, vídeo, quiz e flashcards.",
+   [
+    "nodes:PDF;Podcast;Quiz;Flashcards"
+   ],
+   "PDF vira|podcast"
+  ],
+  [
+   "Quinta: o Pomelli, do Google Labs. Cola o link do site da sua empresa.",
+   [
+    "pic:real/pomelli-blog.jpg|Pomelli, do Google Labs"
+   ],
+   "5. Pomelli|do Google Labs"
+  ],
+  [
+   "E ele cria posts pras redes com as cores e o estilo da sua marca.",
+   [
+    "list:O POMELLI CRIA|post do feed;anúncio;imagem do site"
+   ],
+   "Post com|a sua marca"
+  ],
+  [
+   "Alerta honesto: o Pomelli ainda não chegou em todo país, e o vídeo com IA do Vids grátis tem limite por mês.",
+   [
+    "sticker:calendario.png|tem limite"
+   ],
+   "Alerta|honesto"
+  ],
+  [
+   "E o SynthID só reconhece o que foi feito com IA do Google.",
+   [
+    "vs:outra IA? pode não pegar|IA do Google: ele reconhece"
+   ],
+   "SynthID|tem limite"
+  ],
+  [
+   "Mesmo assim, são cinco assinaturas a menos no seu cartão.",
+   [
+    "stamp:5 A MENOS|lime"
+   ],
+   "5 assinaturas|a menos"
+  ],
+  [
+   "Salva pra não perder, e manda pra quem paga aplicativo demais.",
+   [
+    "like:"
+   ],
+   "Salva|e manda"
+  ]
+ ],
+ "mascotes": [
+  "google/google-g.png",
+  "real/google-vids.png",
+  "real/gemini_icon.png"
+ ],
+ "chars": [
+  "real/gemini_icon.png",
+  "real/google-vids.png",
+  "google/google-g.png"
+ ],
+ "voz": {
+  "SynthID Detector": "Sínti Ai Di Detéctor",
+  "SynthID": "Sínti Ai Di",
+  "Gemini Notebook": "Gêmini Nôutbuk",
+  "NotebookLM": "Nôutbuk L M",
+  "Gemini": "Gêmini",
+  "Google Vids": "Gúgou Vids",
+  "Vids": "Vids",
+  "Pomelli": "Pomélli",
+  "Google Labs": "Gúgou Labs",
+  "PDF": "P D F",
+  "flashcards": "fléchi cards",
+  "podcast": "pódcast",
+  "IA": "I A"
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "falas": [
+  [
+   "Olha como usar de graça o agente de IA que o Google colocou dentro do Gemini.",
+   [
+    "prod:real/gemini_logo.png|Agente do Gemini|modo Tarefa",
+    "icon:real/gemini_icon.png|Gemini|faz por você"
+   ],
+   "Agente do Google|de graça"
+  ],
+  [
+   "Quem cria conteúdo perde uma hora por dia só caçando pauta.",
+   [
+    "vs:1 hora caçando pauta|pauta pronta às 9h"
+   ],
+   "1 hora|todo dia"
+  ],
+  [
+   "Passo um: abre o Gemini no computador, com a sua conta pessoal do Google.",
+   [
+    "icon:google/google-g.png|Conta pessoal|do Google"
+   ],
+   "1. Abre|o Gemini"
+  ],
+  [
+   "Passo dois: embaixo da caixa de texto, clica em Tarefa. É o modo que entrega o trabalho pro agente.",
+   [
+    "slots:CHAT OU TAREFA|Chat · conversa;Tarefa · o agente trabalha"
+   ],
+   "2. Clica|em Tarefa"
+  ],
+  [
+   "Passo três: escreve o pedido. Pesquisa o que tá bombando de IA hoje, escolhe as três melhores pautas e escreve um roteiro.",
+   [
+    "prompt:PEDIDO AO GEMINI · TAREFA|Pesquisa o que está bombando de IA hoje, escolhe as 3 melhores pautas e escreve um roteiro de 60 segundos"
+   ],
+   "3. Escreve|o pedido"
+  ],
+  [
+   "E ele não sai fazendo: primeiro monta um plano em etapas e te faz as perguntas certas.",
+   [
+    "nodes:Pesquisa;Triagem;Roteiro;Mensagem"
+   ],
+   "Primeiro|o plano"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Passo quatro: pede pra ele repetir isso todo dia, às nove da manhã.",
+   [
+    "week:7"
+   ],
+   "4. Todo dia|às 9h"
+  ],
+  [
+   "Ele cria o agendamento e já roda um teste na hora.",
+   [
+    "chat:Repete isso todo dia às 9h|Pronto ✓ Agendado. Rodando o primeiro teste agora"
+   ],
+   "Agendou|e testou"
+  ],
+  [
+   "E ainda puxa coisa do seu Drive, do Gmail, da Agenda e do YouTube.",
+   [
+    "list:ELE PUXA DO|Drive;Gmail;Agenda;YouTube"
+   ],
+   "Puxa do|Drive e Gmail"
+  ],
+  [
+   "No outro dia, você só abre, revisa e grava.",
+   [
+    "stamp:PAUTA PRONTA|lime"
+   ],
+   "Abre|e grava"
+  ],
+  [
+   "Alerta honesto: o plano grátis tem limite de uso, e tarefa grande gasta mais.",
+   [
+    "sticker:moedas.png|tem limite"
+   ],
+   "Alerta|honesto"
+  ],
+  [
+   "E por enquanto só vale em conta pessoal, de maior de dezoito anos.",
+   [
+    "check:1-3|Conta pessoal;Maior de 18 anos;Histórico ligado"
+   ],
+   "Só conta|pessoal"
+  ],
+  [
+   "Salva pra montar o seu amanhã, e me conta: qual tarefa você daria pro agente?",
+   [
+    "like:"
+   ],
+   "Salva|e testa amanhã"
+  ]
+ ],
+ "mascotes": [
+  "real/gemini_icon.png",
+  "google/google-g.png",
+  "real/gemini_logo.png"
+ ],
+ "chars": [
+  "real/gemini_icon.png",
+  "google/google-g.png",
+  "real/gemini_logo.png"
+ ],
+ "voz": {
+  "Gemini": "Gêmini",
+  "Gmail": "Gi meil",
+  "Drive": "Dráive",
+  "YouTube": "Iutúbi",
+  "IA": "I A"
+ }
+}
