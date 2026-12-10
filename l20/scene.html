@@ -519,13 +519,22 @@ function mk(i){const tk=TAKES[i];const d=document.createElement('div');d.classNa
  if(tk.chap&&!window.VERT){const c=document.createElement('div');c.style.cssText='position:absolute;left:46px;bottom:36px;z-index:30;font-weight:800;font-size:18px;letter-spacing:3px;text-transform:uppercase;color:'+(tk.th=='light'?'#1d1b17':'rgba(243,234,216,.75)');c.innerHTML='<span style="color:'+(tk.th=='light'?'#e8462a':LIME)+'">●</span> PASSO '+esc(tk.chap);d.appendChild(c);}
  if(tk.screen&&!tk.cont&&!window.VERT){const MAS=window.MASCOTS||['clawd-detetive.png','clawd-notebook.png','clawd-pulando.png'];const p=document.createElement('div');p.className='el';p.innerHTML=pip(MAS[i%3]);Object.assign(p.dataset,{x:1760,y:900,from:'r',del:.35,j:9});cam.appendChild(p);
   if(!window.VERT){const c=document.createElement('div');c.className='el';c.innerHTML=caption(tk.capt||'');Object.assign(c.dataset,{x:960,y:1010,from:'d',del:.5,j:8});cam.appendChild(c);}}
- stage.appendChild(d);d.querySelectorAll('.el').forEach(e=>{const r=e.getBoundingClientRect();e.dataset.w=r.width;e.dataset.h=r.height;});
+ stage.appendChild(d);const M=(window.MEAS||{})[i];d.querySelectorAll('.el').forEach((e,q)=>{let w,h;if(M&&M[q]){[w,h]=M[q];}else{const r=e.getBoundingClientRect();w=r.width;h=r.height;}e.dataset.w=w;e.dataset.h=h;});
  if(window.VERT){let hw=200,hh=150;d.querySelectorAll('.el').forEach(e=>{hw=Math.max(hw,Math.abs(+e.dataset.x-960)+(+e.dataset.w)/2);hh=Math.max(hh,Math.abs(+e.dataset.y-540)+(+e.dataset.h)/2);});d._vs=Math.min(1.0,500/hw,560/hh);}
  d.querySelectorAll('[data-type]').forEach(c=>{c.dataset.full=c.textContent;});return d;}
 const TR=.36;
 window.NTAKES=()=>{if(!built)build();return TAKES.length;};
 window.TAKELIST=()=>{if(!built)build();return TAKES.map(t=>[+t.start.toFixed(2),t.type,t.bg,t.cont?1:0]);};
 function curPos(path,t){const P=path.split(';').map(p=>p.split(',').map(Number));if(t<=P[0][2])return P[0];for(let i=1;i<P.length;i++){if(t<=P[i][2]){const a=P[i-1],b=P[i];const k=easeIO((t-a[2])/(b[2]-a[2]));return [a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k];}}return P[P.length-1];}
+// 10/12/2026 (Manel: logo 'saltitando'): o tamanho de cada elemento era medido na hora em que a cena nascia; se a imagem ainda não
+// tinha carregado naquele worker, media 0 e o logo pulava de lugar 1 quadro a cada 12. preload() carrega e mede tudo ANTES do 1º quadro.
+window.preload=async function(){if(!built)build();window.MEAS={};
+ for(let i=0;i<TAKES.length;i++){const d=mk(i);const ims=[...d.querySelectorAll('img')];
+  await Promise.all(ims.map(im=>im.complete&&im.naturalWidth?0:new Promise(r=>{im.onload=im.onerror=r;setTimeout(r,8000);})));
+  await Promise.all(ims.map(im=>im.decode?im.decode().catch(()=>0):0));
+  await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+  window.MEAS[i]=[...d.querySelectorAll('.el')].map(e=>{const r=e.getBoundingClientRect();return [r.width,r.height];});d.remove();}
+ return TAKES.length;};
 window.frame=function(t){
  if(!built)build();
  let cur=0;for(let i=0;i<starts.length;i++)if(t>=starts[i])cur=i;

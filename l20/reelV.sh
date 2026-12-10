@@ -18,5 +18,6 @@ N=1; [ -f /workspace/musicas/0$N.mp3 ] || bash $V/musicas.sh  # trilha única ap
 ffmpeg -loglevel error -y -i $W/voz/narracao.wav -stream_loop -1 -i /workspace/musicas/0$N.mp3 -filter_complex "[1:a]loudnorm=I=-16:TP=-1.5,aresample=48000,aformat=channel_layouts=mono,volume=0.22[m];[0:a]aresample=48000,aformat=channel_layouts=mono,asplit[v][sc];[m][sc]sidechaincompress=threshold=0.03:ratio=3:attack=40:release=600[md];[v][md]amix=inputs=2:duration=first:normalize=0,afade=t=out:st=$(python3 -c "print(round(max(0,$DUR-2.2),2))"):d=2,loudnorm=I=-14:TP=-1.5:LRA=11[a]" -map "[a]" -ar 48000 $W/mix.wav
 echo "musica $N"
 ffmpeg -loglevel error -y -framerate 30 -i $W/f/%05d.jpg -i $W/mix.wav -c:v libx264 -preset slow -crf 25 -maxrate 900k -bufsize 1800k -pix_fmt yuv420p -c:a aac -b:a 96k -shortest -movflags +faststart $W/reel.mp4
+$PY $V/check_pulo.py $W/reel.mp4 || true
 ffmpeg -loglevel error -y -i $W/reel.mp4 -vf "fps=1/2.5,scale=216:-1,tile=10x4" -frames:v 1 $W/folha.jpg
 T3=$(date +%s); echo "mux $((T3-T2)) s · total $((T3-T0)) s"; ls -la $W/reel.mp4; echo REEL-OK

@@ -27,6 +27,7 @@ def work(k):
         if os.environ.get("INJ_JS"):
             inj = open(os.environ["INJ_JS"]).read() + inj
         pg.evaluate(inj)
+        pg.evaluate("window.preload ? window.preload() : 0")  # mede tudo antes do 1º quadro (10/12: fim do logo pulando)
         for i in range(k, N, W):
             pg.evaluate(f"frame({i / FPS})")
             pg.screenshot(path=f"{OUT}/{i:05d}.jpg", type="jpeg", quality=88)
