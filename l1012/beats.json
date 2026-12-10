@@ -1,0 +1,617 @@
+[
+[
+"duo:barry.jpg|Barry Zhang|mahesh.jpg|Mahesh Murag"
+],
+[
+"num:1,6|MI|views na palestra da Anthropic|talk.jpg"
+],
+[
+"circle:real/yt/big_7fUt20ytjUA.jpg|a frase que assustou todo mundo"
+],
+[
+"folder:minha-primeira-skill|SKILL.md;exemplos/;modelos/"
+],
+[
+"fan:real/yt/big_7fUt20ytjUA.jpg;real/yt/big_iiojiWZukN0.jpg;real/yt/big_rqsNCMo_R_Q.jpg"
+],
+[
+"pic:real/yt/big_iiojiWZukN0.jpg|Fabiano Carvalho · 25 casos reais"
+],
+[
+"grid:real/yt/canal-labs_rqsNCMo_R_Q.jpg;real/yt/canal-labs_XAy4qR8msG0.jpg;real/yt/canal-labs_tmgwfcIcD0w.jpg;real/yt/canal-labs_LzURZXJQhrM.jpg;real/yt/canal-labs_jva-WNYcHHc.jpg;real/yt/canal-labs_bZG4ggXvdvE.jpg;real/yt/canal-labs_3tViOaG8NV8.jpg;real/yt/canal-labs_ih2e18DR7BM.jpg|Canal LABS|novo"
+],
+[
+"slots:O QUE VOCÊ LEVA HOJE|o que é skill;como criar;como testar;quando usar agente"
+],
+[
+"check:3|entender a pasta;criar a primeira skill;testar lado a lado"
+],
+[
+"perms:Sem código;Sem programador;Sem API paga|Skill do Claude"
+],
+[
+"artifact:criar-skill|baixar grátis"
+],
+[
+"sticker:frigideira.png|o erro que quebra a skill"
+],
+[
+"sub:"
+],
+[
+"week:"
+],
+[
+"step:1|A frase que assustou"
+],
+[
+"photo:talk.jpg|Don't Build Agents, Build Skills Instead|palestra da Anthropic"
+],
+[
+"icon:anthropic.png|Anthropic|a empresa do Claude"
+],
+[
+"grid:real/yt/maestrosdaia_7fUt20ytjUA.jpg;real/yt/maestrosdaia_Ech1vDJjWAE.jpg;real/yt/maestrosdaia_t7tNh8saAiE.jpg;real/yt/maestrosdaia_guk52GYzEqI.jpg;real/yt/maestrosdaia_qj19tA1_bQI.jpg;real/yt/maestrosdaia_1Pi1Gcqwuuc.jpg;real/yt/maestrosdaia_9jwWtIxL0Kk.jpg;real/yt/maestrosdaia_cjZiO-R8mp0.jpg|Maestros da IA|5x"
+],
+[
+"maze:clawd-pulando.png"
+],
+[
+"cut:clawd-detetive.png|o que ninguém viu"
+],
+[
+"nodes:Pesquisa;Finanças;Marketing"
+],
+[
+"icon:claude-code.png|Claude Code|o agente que programa"
+],
+[
+"sticker:clawd-notebook.png|serve pra tudo"
+],
+[
+"docassets:O MESMO AGENTE|relatório;planilha;vídeo;pesquisa|lupa.png;calendario.png;clawd-notebook.png"
+],
+[
+"big:faltava|experiência"
+],
+[
+"chat:Quem você quer fazendo o seu imposto de renda?|Um gênio de QI 300 ou um contador experiente?"
+],
+[
+"choice:gênio de QI 300|contador experiente"
+],
+[
+"layers:clawd-detetive.png"
+],
+[
+"curve:"
+],
+[
+"step:2|O que é uma skill"
+],
+[
+"dialog:pasta|minha-skill · SKILL.md dentro"
+],
+[
+"prompt:SKILL.md|1. Lê o pedido. 2. Segue o modelo. 3. Confere antes de entregar."
+],
+[
+"folder:capa-do-youtube|SKILL.md;exemplos/;modelos/;fontes/"
+],
+[
+"term:---;name: capa-do-youtube;description: Faz a capa do vídeo quando eu pedir capa;---"
+],
+[
+"menu:nome;descrição;abre só quando precisa"
+],
+[
+"catalog:skills"
+],
+[
+"sticker:cadeado-e-chave.png|a placa na porta"
+],
+[
+"stamp:ESSE É O ERRO|red"
+],
+[
+"chat:Faz a capa do vídeo de amanhã|(a skill de capa nem foi aberta)"
+],
+[
+"vs:ajuda com marketing|use quando eu pedir capa, thumb ou thumbnail"
+],
+[
+"step:3|Processador, sistema, aplicativos"
+],
+[
+"prod:real/google-datacenter-placa.jpg|a IA como um computador|processador, sistema, aplicativos"
+],
+[
+"model:Opus 5.5"
+],
+[
+"dock:Claude|abre"
+],
+[
+"phones:real/yt/big_7fUt20ytjUA.jpg;real/yt/big_iiojiWZukN0.jpg;real/yt/big_rqsNCMo_R_Q.jpg|skill de vídeo;skill de capa;skill de relatório"
+],
+[
+"num:1|pasta|é tudo que você precisa|claude.png"
+],
+[
+"icon:claude.png|Claude|aprende com uma pasta"
+],
+[
+"toggle:Padrão aberto de skills"
+],
+[
+"num:40|+|ferramentas aceitam skills|anthropic.png"
+],
+[
+"film:anthropic.png|UMA SKILL, VÁRIAS FERRAMENTAS"
+],
+[
+"step:4|Sua primeira skill"
+],
+[
+"list:TAREFAS QUE SE REPETEM|legenda de post;resumo de reunião;capa de vídeo;relatório semanal"
+],
+[
+"chat:De novo: o tom é coloquial, sem travessão...|Entendi! Vou usar tom coloquial."
+],
+[
+"circle:real/yt/big_Ech1vDJjWAE.jpg|toda capa, a mesma explicação"
+],
+[
+"download:"
+],
+[
+"menu:Configurações;Capacidades;Skills"
+],
+[
+"plans:Pro"
+],
+[
+"toggle:skill-creator"
+],
+[
+"prompt:PEDIDO AO CLAUDE|Quero criar uma skill que faz a capa do meu vídeo do YouTube do jeito que eu gosto"
+],
+[
+"chat:Qual é o resultado perfeito pra você?|Rosto grande, 3 palavras, logo real da ferramenta"
+],
+[
+"pic:clawd-notebook.png|explica como pra um funcionário novo"
+],
+[
+"vs:exemplo que deu certo|exemplo que deu errado"
+],
+[
+"fan:real/yt/maestrosdaia_7fUt20ytjUA.jpg;real/yt/maestrosdaia_Ech1vDJjWAE.jpg;real/yt/maestrosdaia_t7tNh8saAiE.jpg;real/yt/maestrosdaia_guk52GYzEqI.jpg;real/yt/maestrosdaia_qj19tA1_bQI.jpg;real/yt/maestrosdaia_1Pi1Gcqwuuc.jpg;real/yt/maestrosdaia_9jwWtIxL0Kk.jpg;real/yt/maestrosdaia_cjZiO-R8mp0.jpg"
+],
+[
+"artifact:capa-do-youtube|baixar skill"
+],
+[
+"dialog:enviar|capa-do-youtube.zip"
+],
+[
+"icon:claude-code.png|Claude Code|pasta skills no seu computador"
+],
+[
+"folder:.claude/skills|capa-do-youtube/;roteiro-diario/;corte-viral/;resumo-reuniao/"
+],
+[
+"chat:Faz a capa do vídeo de amanhã sobre skills|Usando a skill capa-do-youtube..."
+],
+[
+"sticker:clawd-pulando.png|abriu sozinho"
+],
+[
+"icon:github.png|GitHub|cópia da sua skill"
+],
+[
+"photo:github.png|seu patrimônio|guardado fora do computador"
+],
+[
+"step:5|O teste lado a lado"
+],
+[
+"cut:clawd-detetive.png|achar não é testar"
+],
+[
+"icon:anthropic.png|o teste da Anthropic|com e sem skill"
+],
+[
+"nodes:Tarefa;Agente com skill;Agente sem skill"
+],
+[
+"choice:com a skill|sem a skill"
+],
+[
+"check:3|mesma tarefa;com e sem skill;comparar lado a lado"
+],
+[
+"phones:real/yt/fabianocarvalhojr_iiojiWZukN0.jpg;real/yt/fabianocarvalhojr_LhGhP1vxA8w.jpg;real/yt/fabianocarvalhojr_66eVqpoA1Bs.jpg|conversa A;conversa B;comparação"
+],
+[
+"toggle:capa-do-youtube ligada"
+],
+[
+"strip:"
+],
+[
+"term:teste 1 · igual sem skill;acrescentei 2 exemplos;teste 2 · muito melhor;skill aprovada"
+],
+[
+"prompt:CORRIGIR A SKILL|Acrescenta na skill: nunca usar ícone genérico, sempre logo real"
+],
+[
+"big:corrige a skill|não a conversa"
+],
+[
+"docassets:REGRAS QUE NASCERAM DE ERRO|logo real;número do roteiro;rosto sem cortar|lupa.png;calendario.png;clawd-notebook.png"
+],
+[
+"step:6|Agente ou skill?"
+],
+[
+"film:talk.jpg|O ÚLTIMO MINUTO"
+],
+[
+"stamp:REFAZER|lime"
+],
+[
+"vs:montar agente do zero|um agente com várias skills"
+],
+[
+"layers:anthropic.png"
+],
+[
+"prod:real/google-datacenter-iowa.jpg|times de agentes|estudo da Anthropic"
+],
+[
+"num:90|%|melhor que um agente sozinho|anthropic.png"
+],
+[
+"num:15|x|mais gasto que uma conversa|moedas.png"
+],
+[
+"curve:skill-agente"
+],
+[
+"pic:real/yt/big_7fUt20ytjUA.jpg|Maestros da IA · as três regras"
+],
+[
+"slots:REGRA 1|se repete;vira skill;usa sempre;melhora sempre"
+],
+[
+"nodes:Contexto próprio;Trabalho em paralelo;Um dono"
+],
+[
+"duo:clawd-notebook.png|a skill ensina|clawd-pulando.png|o agente trabalha"
+],
+[
+"list:É SKILL|mandar mensagem;converter PDF;montar legenda;formatar relatório"
+],
+[
+"sticker:clawd-detetive.png|isso pede um agente"
+],
+[
+"step:7|Casos reais"
+],
+[
+"grid:real/yt/fabianocarvalhojr_iiojiWZukN0.jpg;real/yt/fabianocarvalhojr_LhGhP1vxA8w.jpg;real/yt/fabianocarvalhojr_66eVqpoA1Bs.jpg;real/yt/fabianocarvalhojr_3DvGmZH7x4s.jpg;real/yt/fabianocarvalhojr_eKGoxccxEOs.jpg;real/yt/fabianocarvalhojr__8kyKG-42GM.jpg;real/yt/fabianocarvalhojr__wBsJiQANbw.jpg;real/yt/fabianocarvalhojr_3xEPyTmdq_c.jpg|Fabiano Carvalho Jr|3x"
+],
+[
+"fan:real/yt/fabianocarvalhojr_iiojiWZukN0.jpg;real/yt/fabianocarvalhojr_LhGhP1vxA8w.jpg;real/yt/fabianocarvalhojr_66eVqpoA1Bs.jpg;real/yt/fabianocarvalhojr_3DvGmZH7x4s.jpg;real/yt/fabianocarvalhojr_eKGoxccxEOs.jpg;real/yt/fabianocarvalhojr__8kyKG-42GM.jpg;real/yt/fabianocarvalhojr__wBsJiQANbw.jpg;real/yt/fabianocarvalhojr_3xEPyTmdq_c.jpg"
+],
+[
+"prod:real/chrome.png|celular perdido no escritório|rastreador bloqueado"
+],
+[
+"num:30|min|procurando antes do Claude|lupa.png"
+],
+[
+"chat:Minha internet está lenta, olha esse roteador|Achei 6 configurações deixando tudo lento"
+],
+[
+"num:12→90|MB|velocidade depois do ajuste|real/cloudflare.png"
+],
+[
+"cut:clawd-notebook.png|uma skill feita com carinho"
+],
+[
+"docassets:SKILL DO PETER YANG|lê o laudo;explica simples;próximos passos|lupa.png;calendario.png;clawd-notebook.png"
+],
+[
+"folder:ajuda-com-laudos|SKILL.md;exemplos/;glossario.md"
+],
+[
+"prod2:real/nvidia-t4.png|uma placa de vídeo|real/nvidia-p100.jpg|outra por dentro"
+],
+[
+"num:2|dias|pro buraco ser consertado|calendario.png"
+],
+[
+"big:explicar bem|é o novo programar"
+],
+[
+"check:3|explicou uma vez;virou skill;nunca mais explica"
+],
+[
+"step:8|A skill de vídeo"
+],
+[
+"pic:real/yt/big_rqsNCMo_R_Q.jpg|LABS · skill grátis de vídeo"
+],
+[
+"photo:labs.jpg|Canal LABS|o passo a passo"
+],
+[
+"dialog:nova|meus-videos"
+],
+[
+"dialog:confiar|~/meus-videos"
+],
+[
+"circle:real/yt/canal-labs_tmgwfcIcD0w.jpg|a referência, não a cópia"
+],
+[
+"chat:Faz um vídeo igual a esse|Claro! Aqui está um vídeo genérico."
+],
+[
+"prompt:ANALISA O ESTILO|Analisa personagens, texturas, iluminação, câmera e como as cenas são construídas"
+],
+[
+"catalog:personagens"
+],
+[
+"film:real/yt/big_rqsNCMo_R_Q.jpg|CENA POR CENA"
+],
+[
+"palette:"
+],
+[
+"chat:Vamos fazer esse vídeo aqui, no mesmo estilo|Já sei o processo. Começando pelos personagens."
+],
+[
+"sticker:clawd-pulando.png|sabe o caminho sozinho"
+],
+[
+"pic:clawd-detetive.png|o contador experiente"
+],
+[
+"step:9|Minha biblioteca"
+],
+[
+"folder:minhas-skills|roteiro-diario/;capa-youtube/;corte-viral/;carrossel/"
+],
+[
+"photo:claude-code.png|este vídeo|feito por uma skill"
+],
+[
+"grid:real/yt/Orafavoss_yxl8YzE3rLM.jpg;real/yt/Orafavoss_rbn3a8WwZIY.jpg;real/yt/Orafavoss_jcmdrJtaf-U.jpg;real/yt/Orafavoss_LVq0yrhbUy0.jpg;real/yt/Orafavoss_B2YavPCPJsY.jpg;real/yt/Orafavoss_YBDj164W5Fw.jpg;real/yt/Orafavoss_oID1PzQGwI4.jpg;real/yt/Orafavoss_gNSnCDo55pg.jpg|Rafa Voss|1x"
+],
+[
+"nodes:Tema;Roteiro;Voz e cena"
+],
+[
+"term:dia 1 · capa genérica;regra: logo real;dia 2 · capa melhor;regra: número real"
+],
+[
+"vs:uma skill gigante|várias skills pequenas"
+],
+[
+"check:3|fácil de testar;fácil de corrigir;fácil de achar"
+],
+[
+"layers:claude.png"
+],
+[
+"sticker:frigideira.png|cada um no seu posto"
+],
+[
+"step:10|Uma skill por dentro"
+],
+[
+"dialog:pasta|capa-do-youtube · o nome da skill"
+],
+[
+"prompt:DESCRIÇÃO REAL|Use sempre que eu pedir capa, thumb ou thumbnail, mesmo que o pedido venha solto por voz"
+],
+[
+"phones:real/yt/big_LhGhP1vxA8w.jpg;real/yt/big_XAy4qR8msG0.jpg;real/yt/big_Ech1vDJjWAE.jpg|pedido por voz;skill abre;capa pronta"
+],
+[
+"sticker:lupa.png|o objetivo em uma frase"
+],
+[
+"num:7,4|BI|o número que vira capa|real/yt/big_iiojiWZukN0.jpg"
+],
+[
+"prod2:real/gemini_logo.png|logo real|real/huggingface.png|marca real"
+],
+[
+"vs:título promete|capa provoca"
+],
+[
+"fan:real/yt/big_LhGhP1vxA8w.jpg;real/yt/big_XAy4qR8msG0.jpg;real/yt/big_Ech1vDJjWAE.jpg"
+],
+[
+"check:4|rosto inteiro;texto letra por letra;logo oficial;número real"
+],
+[
+"term:erro · logo genérica;regra nova no fiscal;erro · rosto cortado;regra nova no fiscal"
+],
+[
+"folder:capa-do-youtube|SKILL.md;exemplos/campeas/;exemplos/reprovadas/"
+],
+[
+"choice:pasta de campeãs|pasta de reprovadas"
+],
+[
+"photo:claude.png|nenhuma linha de código|só experiência organizada"
+],
+[
+"step:11|O presente grátis"
+],
+[
+"pin:"
+],
+[
+"chat:Quero transformar minha legenda de post numa skill|Ótimo. Me mostra 1 exemplo bom e 1 ruim."
+],
+[
+"term:---;name: legenda-do-post;description: Use quando eu pedir legenda, texto do post ou caption;---"
+],
+[
+"nodes:Entrevista;Escreve a skill;Teste lado a lado"
+],
+[
+"dialog:enviar|criar-skill.zip"
+],
+[
+"dock:Finder|abre"
+],
+[
+"step:12|Os cinco erros"
+],
+[
+"cut:cadeado-e-chave.png|erro 1: placa errada"
+],
+[
+"vs:só instrução|instrução com exemplo"
+],
+[
+"sticker:clawd-detetive.png|erro 3: faz tudo"
+],
+[
+"choice:achar que funciona|testar lado a lado"
+],
+[
+"perms:Sem senha;Sem chave de API;Sem dado pessoal|dentro da skill"
+],
+[
+"cut:cadeado-e-chave.png|segredo fica fora da pasta"
+],
+[
+"icon:github.png|só de fonte confiável|leia antes de instalar"
+],
+[
+"step:13|Três skills pra copiar"
+],
+[
+"phones:real/yt/Orafavoss_yxl8YzE3rLM.jpg;real/yt/canal-labs_XAy4qR8msG0.jpg;real/yt/maestrosdaia_guk52GYzEqI.jpg|post 1;post 2;post 3"
+],
+[
+"term:---;name: legenda-do-post;description: Use quando eu pedir legenda ou caption;---;"
+],
+[
+"slots:A LEGENDA|frase que prende;três linhas curtas;uma pergunta;três hashtags"
+],
+[
+"docassets:EXEMPLOS DA LEGENDA|as 5 que mais deram certo;o seu tom;as suas palavras|lupa.png;clawd-notebook.png;calendario.png"
+],
+[
+"vs:tom de robô|o seu tom"
+],
+[
+"prod:real/google-datacenter-iowa.jpg|resumo de reunião|pra quem trabalha em empresa"
+],
+[
+"prompt:DESCRIÇÃO DA SKILL|Use quando eu colar uma transcrição ou anotações de reunião"
+],
+[
+"check:3|o que foi decidido;quem faz o quê e quando;o que ficou em aberto"
+],
+[
+"sticker:calendario.png|nunca inventar prazo"
+],
+[
+"catalog:relatorios"
+],
+[
+"curve:relatorio"
+],
+[
+"folder:relatorio-semanal|SKILL.md;modelo.md;exemplo-elogiado.md"
+],
+[
+"layers:clawd-notebook.png"
+],
+[
+"nodes:Jurídico;Vendas;Atendimento"
+],
+[
+"step:14|Perguntas frequentes"
+],
+[
+"plans:Pro skills"
+],
+[
+"download:app"
+],
+[
+"choice:projeto guarda arquivos|skill ensina o jeito"
+],
+[
+"vs:instrução vale sempre|skill entra quando precisa"
+],
+[
+"num:100|+|skills sem pesar o Claude|claude.png"
+],
+[
+"grid:real/yt/canal-labs_rqsNCMo_R_Q.jpg;real/yt/canal-labs_XAy4qR8msG0.jpg;real/yt/canal-labs_tmgwfcIcD0w.jpg;real/yt/canal-labs_LzURZXJQhrM.jpg;real/yt/canal-labs_jva-WNYcHHc.jpg;real/yt/canal-labs_bZG4ggXvdvE.jpg;real/yt/canal-labs_3tViOaG8NV8.jpg;real/yt/canal-labs_ih2e18DR7BM.jpg|Canal LABS|skill grátis"
+],
+[
+"chat:Por que a skill de capa não abriu?|A descrição não citava a palavra thumb. Vou corrigir."
+],
+[
+"pic:clawd-pulando.png|a experiência é sua"
+],
+[
+"step:15|Plano de 7 dias"
+],
+[
+"list:DIA 1|5 tarefas repetidas;anota quanto tempo leva;escolhe a mais chata"
+],
+[
+"artifact:skill-numero-1|criar"
+],
+[
+"film:github.png|DIA TRÊS: O TESTE"
+],
+[
+"icon:real/git.png|Git|o histórico da sua skill"
+],
+[
+"check:3|skill 1;skill 2;skill 3"
+],
+[
+"num:3|skills|em sete dias|calendario.png"
+],
+[
+"photo:anthropic.png|o recado da Anthropic|experiência vence inteligência"
+],
+[
+"maze:clawd-notebook.png"
+],
+[
+"slots:RECAPITULANDO|uma pasta;um passo a passo;descrição clara;teste lado a lado"
+],
+[
+"duo:claude.png|skill ensina|claude-code.png|agente trabalha"
+],
+[
+"fan:real/yt/big_7fUt20ytjUA.jpg;real/yt/big_iiojiWZukN0.jpg;real/yt/big_rqsNCMo_R_Q.jpg;real/yt/maestrosdaia_Ech1vDJjWAE.jpg"
+],
+[
+"sticker:maco-de-dinheiro.png|o presente"
+],
+[
+"like:"
+],
+[
+"sub:fim"
+]
+]

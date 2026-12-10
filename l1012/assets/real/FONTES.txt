@@ -1,0 +1,10 @@
+Fotos e logos reais (08/12/2026)
+nvidia-t4*.png: PNY (fabricante NVIDIA) d2vfia6k6wrouk.cloudfront.net/productimages/.../tesla_t4_3qtr.png e tesla_t4_front.png
+nvidia-p100.jpg: NVIDIA Newsroom (press) iprsoftwaremedia.com/219/files/20165/97392_tesla1.jpg
+google-datacenter-iowa.jpg: Wikimedia Commons "Google Data Center, Council Bluffs Iowa (49062863796).jpg"
+google-datacenter-placa.jpg: Wikimedia Commons "Google data center.jpg"
+huggingface, qwen, chrome, chromestore, elevenlabs, gemini_logo, gemini_icon: Wikimedia Commons (SVG oficiais renderizados)
+nb3-gemini.png, nb3-flow.png, nb3-pics.png: blog.google (posts oficiais do Nano Banana 3, 08/12/2026)
+09/12/2026 (longo setup de IA)
+pinterest.png, cloudflare.png, nvidia.png, archive.png, git.png: Wikimedia Commons (Special:FilePath Pinterest-logo.png, Cloudflare_Logo.svg, Nvidia_logo.svg, Internet_Archive_logo_and_wordmark.svg, Git-logo.svg)
+yt/*.jpg: miniaturas oficiais i.ytimg.com dos vídeos citados dos canais LABS, Fabiano Carvalho Jr, Maestros da IA e Rafa Voss
