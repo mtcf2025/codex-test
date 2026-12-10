@@ -3,7 +3,7 @@
   [
    "O Google acabou de liberar, de graça, uma ferramenta que faz o seu agente de IA ficar mais inteligente sozinho.",
    [
-    "prod:real/harness2-wordmark.png|Harness²|Google Research · grátis",
+    "prod:real/harness2-wordmark.png|Harness²|27 mil estrelas · grátis",
     "icon:google/google-g.png|Google Research|código aberto"
    ],
    "Google liberou|IA que melhora sozinha"
@@ -11,7 +11,7 @@
   [
    "O nome é Harness dois, e já passou de vinte e sete mil estrelas no GitHub.",
    [
-    "num:27 mil|estrelas|no GitHub|real/github-cat.png"
+    "num:27|mil estrelas|no GitHub|real/github-cat.png"
    ],
    "Harness²|27 mil estrelas"
   ],
@@ -54,7 +54,7 @@
   [
    "Nos testes do próprio Google, o mesmo modelo ganhou até onze pontos e meio, sem treinar nada.",
    [
-    "num:11,5|pontos|a mais, sem treinar|google/google-logo.png"
+    "slots:TESTE DO GOOGLE|até +11,5 pontos;sem treinar o modelo;a mesma IA"
    ],
    "Até 11,5 pontos|sem treinar"
   ],
@@ -103,7 +103,7 @@
   [
    "Salva esse vídeo pra não perder, e me conta: qual tarefa você daria pro seu agente?",
    [
-    "like:"
+    "icon:real/harness2-wordmark.png|Salva|pra não perder"
    ],
    "Salva|pra não perder"
   ]

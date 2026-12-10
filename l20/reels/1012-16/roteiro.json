@@ -96,7 +96,7 @@
   [
    "Salva pra montar o seu amanhã, e me conta: qual tarefa você daria pro agente?",
    [
-    "like:"
+    "icon:real/gemini_logo.png|Salva|e testa amanhã"
    ],
    "Salva|e testa amanhã"
   ]
