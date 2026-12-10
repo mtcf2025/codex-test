@@ -454,7 +454,7 @@ const SCREEN_TYPES=new Set(['chat','pin','sub','like','term','folder','toggle','
 let fillN=0;
 function filler(txt){const t=txt.toLowerCase();const k=keyword(txt);const o=[];
  if(/claude|prompt|pede|pedir|pergunt|escrev|manda/.test(t)) o.push(['app',()=>({screen:1,dark:1,fx:960,fy:600,els:[[960,540,claudeApp(txt.length>90?txt.slice(0,88)+'…':txt),'u',0]]})]);
- if(/pasta|skill|arquivo|biblioteca|instal/.test(t)) o.push(['finder',()=>({screen:1,dark:1,fx:700,fy:330,els:[[960,540,finder('.claude/skills',['clonar-estilo-de-video/ · agora','SKILL.md','referencias/','biblioteca/']),'u',0]]})]);
+ if(/pasta|skill|arquivo|biblioteca|instal/.test(t)) o.push(['finder',()=>({screen:1,dark:1,fx:700,fy:330,els:[[960,540,finder('.claude/skills',['capa-do-youtube/ · agora','SKILL.md','exemplos/','modelos/']),'u',0]]})]);
  if(/vídeo|viral|views|canal|youtube|refer|outlier/.test(t)) o.push(['channel',()=>({screen:1,dark:1,fx:700,fy:560,els:[[960,540,channel('Canal LABS',['labs.jpg']),'u',0]]})]);
  if(/quadro|frame|imagem|imagens/.test(t)) o.push(['frames',()=>({els:[[960,560,framesGrid('labs.jpg'),'u',0]]})]);
  if(/curso|pag|caro|cartão|real|reais|dinheiro/.test(t)) o.push(['buy',()=>({els:[[960,540,buy('Curso de Animação com IA','R$ 1.997'),'z',0]]})]);
