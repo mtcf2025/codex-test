@@ -67,7 +67,7 @@
   [
    "E pede assim: mantém todos os rostos iguais, só troca o fundo e a roupa.",
    [
-    "chat:Mantém todos os rostos iguais. Só troca o fundo e a roupa|Pronto ✓ Rostos mantidos. Fundo e roupa novos"
+    "prompt:PEDIDO NO CHATGPT · FOTO|Mantém todos os rostos iguais. Só troca o fundo e a roupa"
    ],
    "Só troca|fundo e roupa"
   ],

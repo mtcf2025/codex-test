@@ -31,7 +31,7 @@
   [
    "Quer mudar alguma coisa? É só pedir.",
    [
-    "chat:Faz uma planilha com meus posts da semana|Pronto ✓ Planilha criada. Quer mudar alguma coluna?"
+    "prompt:PEDIDO AO GEMINI · ARQUIVO|Faz uma planilha com meus posts da semana. Depois troca a coluna de data por dia da semana"
    ],
    "Mudou?|É só pedir"
   ],

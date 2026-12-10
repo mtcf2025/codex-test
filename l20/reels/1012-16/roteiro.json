@@ -61,7 +61,7 @@
   [
    "Ele cria o agendamento e já roda um teste na hora.",
    [
-    "chat:Repete isso todo dia às 9h|Pronto ✓ Agendado. Rodando o primeiro teste agora"
+    "slots:AGENDADO NO GEMINI|todo dia · 9h;primeiro teste · agora"
    ],
    "Agendou|e testou"
   ],
