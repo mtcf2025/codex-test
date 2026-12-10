@@ -10,7 +10,7 @@ TRES = ";".join([CM, CF, CL])
 R = [
 # ===== GANCHO 0:00-0:45 =====
 ("Os engenheiros da Anthropic, a empresa do Claude, subiram num palco e disseram: parem de construir agentes.", ["duo:barry.jpg|Barry Zhang|mahesh.jpg|Mahesh Murag"]),
-("A palestra passou de um milhão e seiscentas mil visualizações. E muita gente entendeu tudo errado.", ["num:1,6|MI|views na palestra da Anthropic|talk.jpg"]),
+("A palestra passou de um milhão e seiscentas mil visualizações. E muita gente entendeu tudo errado.", ["num:1.6|MI|views na palestra da Anthropic|talk.jpg"]),
 ("Porque eles não mandaram ninguém largar a IA. Mandaram colocar a energia em outra coisa.", ["circle:" + CM + "|a frase que assustou todo mundo"]),
 ("Uma pasta. Com um arquivo de texto dentro. É isso que eles chamam de skill.", ["folder:minha-primeira-skill|SKILL.md;exemplos/;modelos/"]),
 ("E essa pasta está fazendo gente comum resolver problema que antes custava um programador.", ["fan:" + TRES]),
@@ -122,7 +122,7 @@ R = [
 ("Um cara perdeu o celular no escritório, e o rastreador do iPhone estava bloqueado pela empresa.", ["prod:real/chrome.png|celular perdido no escritório|rastreador bloqueado"]),
 ("Ele pediu pro Claude um app que mostrava a força do sinal Bluetooth. Foi andando até o número subir.", ["num:30|min|procurando antes do Claude|lupa.png"]),
 ("Outro tinha a internet lenta. Mandou a foto do roteador pro Claude e pediu ajuda.", ["chat:Minha internet está lenta, olha esse roteador|Achei 6 configurações deixando tudo lento"]),
-("Segundo o post dele, a velocidade saiu de doze pra noventa megas.", ["num:12→90|MB|velocidade depois do ajuste|real/cloudflare.png"]),
+("Segundo o post dele, a velocidade saiu de doze pra noventa megas.", ["num:90|MB|era 12 antes do ajuste|real/cloudflare.png"]),
 ("Teve um criador chamado Peter Yang, que tem a mãe com câncer.", ["cut:clawd-notebook.png|uma skill feita com carinho"]),
 ("Ele criou uma skill que lê os laudos e explica em linguagem simples, com os próximos passos, pra família acompanhar.", ["docassets:SKILL DO PETER YANG|lê o laudo;explica simples;próximos passos|lupa.png;calendario.png;clawd-notebook.png"]),
 ("Isso é uma skill. Uma pasta, um passo a passo, e uma família inteira ajudada.", ["folder:ajuda-com-laudos|SKILL.md;exemplos/;glossario.md"]),
@@ -162,7 +162,7 @@ R = [
 ("Depois a descrição. Repara que ela cita as palavras que eu falo: capa, thumb, thumbnail.", ["prompt:DESCRIÇÃO REAL|Use sempre que eu pedir capa, thumb ou thumbnail, mesmo que o pedido venha solto por voz"]),
 ("Esse mesmo que o pedido venha solto por voz é ouro. Porque eu peço tudo falando, correndo, no celular.", ["phones:" + Y + "big_LhGhP1vxA8w.jpg;" + Y + "big_XAy4qR8msG0.jpg;" + Y + "big_Ech1vDJjWAE.jpg|pedido por voz;skill abre;capa pronta"]),
 ("Logo depois vem o objetivo em uma frase: capa que gera clique sem mentir.", ["sticker:lupa.png|o objetivo em uma frase"]),
-("Aí vem o passo a passo numerado. Primeiro, ler o roteiro e achar o número mais forte.", ["num:7,4|BI|o número que vira capa|" + CF]),
+("Aí vem o passo a passo numerado. Primeiro, ler o roteiro e achar o número mais forte.", ["num:7.4|BI|o número que vira capa|" + CF]),
 ("Segundo, escolher a logo real de cada ferramenta citada. Nada de ícone genérico de nuvem ou cérebro.", ["prod2:real/gemini_logo.png|logo real|real/huggingface.png|marca real"]),
 ("Terceiro, escrever no máximo três palavras gigantes. Título promete, capa provoca.", ["vs:título promete|capa provoca"]),
 ("Quarto, gerar três versões diferentes pro teste A B do YouTube.", ["fan:" + Y + "big_LhGhP1vxA8w.jpg;" + Y + "big_XAy4qR8msG0.jpg;" + Y + "big_Ech1vDJjWAE.jpg"]),
