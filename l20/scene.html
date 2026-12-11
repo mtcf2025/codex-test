@@ -381,6 +381,7 @@ const pip=(src)=>`<div style="width:230px;height:230px;border-radius:50%;backgro
 const R={
  num:([v,u,l,img],th)=>{const dec=v.includes('.')?1:0;const n=`<span data-count="${v}" data-dec="${dec}">0</span>`;const tx=(u=='R$'?'R$ '+n:n+' '+u);
    if(+v>=100&&!dec&&u.length<=8&&th!='light') return {els:[[960,520,flip(v,u+(l?' '+l:'')),'z',0]]};
+   if(img&&window.VERT) return {els:[[960,330,big(tx,fit(v+u,960,300)),'z',0],[960,520,th=='light'?`<div style="font-weight:800;font-size:54px"><span class="mark">${l}</span></div>`:pill(l,54),'u',.2],[960,760,`<div style="width:300px;height:300px;border-radius:40px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 24px 70px rgba(0,0,0,.55)"><img src="${A+img}" style="width:72%;height:72%;object-fit:contain"></div>`,'d',.35]]}; /* 11/12 (Manel): no Reel o número fica GIGANTE em cima, régua embaixo, imagem num cartão branco */
    if(img) return th=='light'?{els:[[640,500,polar(img,620,349,'',-3),'l',0],[1380,460,big(tx,fit(v+u,560,180)),'r',.12],[1380,620,`<div style="font-weight:800;font-size:40px"><span class="mark">${l}</span></div>`,'r',.3]]}
      :{els:[[640,520,pic(img,820,461),'l',0],[1400,470,big(tx,fit(v+u,560,190)),'r',.12],[1400,640,`<div style="font-weight:800;font-size:44px">${l}</div>`,'r',.3]]};
    return {els:[[960,440,big(tx,fit(v+u,1500,260)),'z',0],[960,660,th=='light'?`<div style="font-weight:800;font-size:46px"><span class="mark">${l}</span></div>`:pill(l,46),'u',.25]]};},
