@@ -1,0 +1,142 @@
+{
+ "falas": [
+  [
+   "Quinze coisas que o Muse faz por você, e que provavelmente você ainda faz na mão.",
+   [
+    "cut:muse/muse-apontando.png|na mão?",
+    "icon:muse/meta-3d.png|Muse|agente da Meta"
+   ],
+   "Você ainda|faz na mão?"
+  ],
+  [
+   "O Muse é o agente de inteligência artificial da Meta, e chegou ao Brasil agora em dezembro.",
+   [
+    "muse:gratis|muse/muse-acenando.png"
+   ],
+   "O agente de IA|da Meta chegou"
+  ],
+  [
+   "E a diferença pra um chat comum é que ele não fica só respondendo. Ele faz a tarefa.",
+   [
+    "choice:só responde|faz a tarefa"
+   ],
+   "Ele não só responde.|Ele faz."
+  ],
+  [
+   "Um e dois: responder o WhatsApp e responder o direct.",
+   [
+    "check:1-2|WhatsApp;Direct;Narrar com sua voz;E-mail;Postar no Instagram;Analisar perfil;Achar viral;Roteiro e carrossel;Agendar reunião;Criar site;Orçamentos;Comprar online;Tráfego pago;Viagem;Resumir o Drive",
+    "muse:dm"
+   ],
+   "1 e 2. WhatsApp|e direct"
+  ],
+  [
+   "Três: narrar vídeo com a sua voz. Quatro: organizar e responder e-mail.",
+   [
+    "check:3-4|WhatsApp;Direct;Narrar com sua voz;E-mail;Postar no Instagram;Analisar perfil;Achar viral;Roteiro e carrossel;Agendar reunião;Criar site;Orçamentos;Comprar online;Tráfego pago;Viagem;Resumir o Drive",
+    "nodes:Caixa de entrada;Muse;Resposta pronta"
+   ],
+   "3 e 4. Sua voz|e seu e-mail"
+  ],
+  [
+   "Cinco: postar no Instagram. Seis: analisar o seu perfil e mostrar onde você está travando.",
+   [
+    "check:5-6|WhatsApp;Direct;Narrar com sua voz;E-mail;Postar no Instagram;Analisar perfil;Achar viral;Roteiro e carrossel;Agendar reunião;Criar site;Orçamentos;Comprar online;Tráfego pago;Viagem;Resumir o Drive",
+    "muse:resposta|muse/muse-detetive.png"
+   ],
+   "5 e 6. Posta e|analisa seu perfil"
+  ],
+  [
+   "Sete: achar o que está viralizando no seu nicho. Oito: criar roteiro, carrossel e legenda pronta pra postar.",
+   [
+    "check:7-8|WhatsApp;Direct;Narrar com sua voz;E-mail;Postar no Instagram;Analisar perfil;Achar viral;Roteiro e carrossel;Agendar reunião;Criar site;Orçamentos;Comprar online;Tráfego pago;Viagem;Resumir o Drive",
+    "muse:roteiro|muse/muse-lendo.png"
+   ],
+   "7 e 8. Viral|e roteiro pronto"
+  ],
+  [
+   "Nove: agendar e remarcar reunião. Dez: criar um site.",
+   [
+    "check:9-10|WhatsApp;Direct;Narrar com sua voz;E-mail;Postar no Instagram;Analisar perfil;Achar viral;Roteiro e carrossel;Agendar reunião;Criar site;Orçamentos;Comprar online;Tráfego pago;Viagem;Resumir o Drive",
+    "week:5"
+   ],
+   "9 e 10. Agenda|e site"
+  ],
+  [
+   "Onze: pedir orçamentos e comparar os preços. Doze: comprar na internet.",
+   [
+    "check:11-12|WhatsApp;Direct;Narrar com sua voz;E-mail;Postar no Instagram;Analisar perfil;Achar viral;Roteiro e carrossel;Agendar reunião;Criar site;Orçamentos;Comprar online;Tráfego pago;Viagem;Resumir o Drive",
+    "slots:VOCÊ APROVA ANTES|comprar;postar;mandar mensagem"
+   ],
+   "11 e 12. Orçamento|e compra"
+  ],
+  [
+   "Mas atenção: compra, post e mensagem só saem depois que você aprova.",
+   [
+    "cut:muse/muse-pensando.png|você aprova"
+   ],
+   "Só sai com|o seu sim"
+  ],
+  [
+   "Treze: planejar campanha de tráfego. Quatorze: organizar a viagem inteira, com voo, hotel e carro.",
+   [
+    "check:13-14|WhatsApp;Direct;Narrar com sua voz;E-mail;Postar no Instagram;Analisar perfil;Achar viral;Roteiro e carrossel;Agendar reunião;Criar site;Orçamentos;Comprar online;Tráfego pago;Viagem;Resumir o Drive",
+    "slots:A VIAGEM INTEIRA|voo;hotel;carro"
+   ],
+   "13 e 14. Tráfego|e viagem"
+  ],
+  [
+   "E quinze: ler os documentos do seu Google Drive, fazer um resumo e organizar nas pastas.",
+   [
+    "check:15-15|WhatsApp;Direct;Narrar com sua voz;E-mail;Postar no Instagram;Analisar perfil;Achar viral;Roteiro e carrossel;Agendar reunião;Criar site;Orçamentos;Comprar online;Tráfego pago;Viagem;Resumir o Drive",
+    "cut:muse/muse-notebook.png|resumo pronto"
+   ],
+   "15. Resume|o seu Drive"
+  ],
+  [
+   "Resumindo: você pede, ele faz, você aprova.",
+   [
+    "stamp:VOCÊ PEDE. ELE FAZ.|lime"
+   ],
+   "Você pede.|Ele faz."
+  ],
+  [
+   "Só um detalhe: pra WhatsApp, e-mail, Drive e Instagram, você precisa conectar a conta primeiro.",
+   [
+    "slots:CONECTA ANTES|WhatsApp;e-mail;Drive;Instagram"
+   ],
+   "Conecta a conta|primeiro"
+  ],
+  [
+   "Escolhe hoje uma tarefa chata que você faz na mão e passa pro Muse.",
+   [
+    "muse:edita|muse/muse-foguete.png"
+   ],
+   "Testa hoje|com uma tarefa"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "cut:muse/muse-dormindo.png|comenta DORME",
+    "muse:dorme|muse/muse-trofeu.png"
+   ],
+   "Comenta|DORME"
+  ]
+ ],
+ "mascotes": [
+  "muse/muse-acenando.png",
+  "muse/muse-pensando.png",
+  "muse/muse-comemorando.png"
+ ],
+ "chars": [
+  "muse/muse-apontando.png",
+  "muse/muse-foguete.png",
+  "muse/muse-comemorando.png"
+ ],
+ "voz": {
+  "Muse": "Miúz",
+  "WhatsApp": "Uótsap",
+  "Google Drive": "Gúgou Dráive",
+  "Drive": "Dráive"
+ }
+}

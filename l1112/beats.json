@@ -1,0 +1,797 @@
+[
+[
+"num:200|MIL|reais em duas semanas, segundo o Maestros da IA|real/hotmart.svg"
+],
+[
+"circle:real/yt/big_3UM2lFZklQQ.jpg|o agente que trabalhou sozinho"
+],
+[
+"duo:muse/meta-3d.png|Meta Muse|real/grok.svg|Grokbot"
+],
+[
+"grid:real/yt/canal-labs_Iyrh_hOa1TM.jpg;real/yt/canal-labs_XAy4qR8msG0.jpg;real/yt/canal-labs_tmgwfcIcD0w.jpg;real/yt/canal-labs_rqsNCMo_R_Q.jpg;real/yt/canal-labs_LzURZXJQhrM.jpg;real/yt/canal-labs_jva-WNYcHHc.jpg;real/yt/canal-labs_bZG4ggXvdvE.jpg;real/yt/canal-labs_3tViOaG8NV8.jpg|Canal LABS|sessenta vídeos"
+],
+[
+"chat:me dá uma ideia de post|Claro! Aqui vão dez ideias..."
+],
+[
+"layers:clawd-detetive.png"
+],
+[
+"fan:real/yt/big_3UM2lFZklQQ.jpg;real/yt/big_Iyrh_hOa1TM.jpg;real/yt/big_LVq0yrhbUy0.jpg"
+],
+[
+"slots:O SEU FUNCIONÁRIO|cargo;meta;prazo;rotina"
+],
+[
+"sticker:muse/muse-dormindo.png|ele trabalha, você dorme"
+],
+[
+"perms:Sem código;Sem contratar;Começa grátis|Funcionário de IA"
+],
+[
+"artifact:funcionario-de-ia|baixar grátis"
+],
+[
+"maze:clawd-pulando.png"
+],
+[
+"sub:"
+],
+[
+"phones:real/yt/manoel_capaA.jpg;real/yt/manoel_capaB.jpg;real/yt/big_Iyrh_hOa1TM.jpg|passo a passo;custo real;print de verdade"
+],
+[
+"dock:Claude|trabalhando às 6h"
+],
+[
+"step:1|Assistente ou funcionário"
+],
+[
+"pic:real/yt/big_LVq0yrhbUy0.jpg|Rafa Voss · Muse x Grokbot"
+],
+[
+"nodes:ChatGPT;Claude;Gemini"
+],
+[
+"prompt:COWORK|A IA explica. Você faz. Volta, pergunta de novo. Faz de novo."
+],
+[
+"choice:trabalha com você|trabalha pra você"
+],
+[
+"prod:muse/muse-notebook.png|o computador dele|não é o seu"
+],
+[
+"catalog:conectores"
+],
+[
+"docassets:O QUE ELE FAZ POR VOCÊ|relatório;e-mail;agenda;cobrança|calendario.png;cartao-de-credito.png;lupa.png"
+],
+[
+"icon:anthropic.png|Claude|assistente ou funcionário, depende de como você usa"
+],
+[
+"cut:clawd-detetive.png|a mesma ferramenta, outro jeito de montar"
+],
+[
+"toggle:Tarefa agendada ligada"
+],
+[
+"film:anthropic.png|NÃO É O APP. É A CONTRATAÇÃO."
+],
+[
+"step:2|O agente dos 200 mil"
+],
+[
+"grid:real/yt/maestrosdaia_3UM2lFZklQQ.jpg;real/yt/maestrosdaia_7fUt20ytjUA.jpg;real/yt/maestrosdaia_Ech1vDJjWAE.jpg;real/yt/maestrosdaia_t7tNh8saAiE.jpg;real/yt/maestrosdaia_guk52GYzEqI.jpg;real/yt/maestrosdaia_qj19tA1_bQI.jpg;real/yt/maestrosdaia_1Pi1Gcqwuuc.jpg;real/yt/maestrosdaia_9jwWtIxL0Kk.jpg|Maestros da IA|ontem"
+],
+[
+"num:100|MIL|reais na primeira semana, segundo eles|real/hotmart.svg"
+],
+[
+"curve:"
+],
+[
+"photo:real/yt/big_3UM2lFZklQQ.jpg|O print da Hotmart|o que eles mostraram como prova"
+],
+[
+"sticker:lupa.png|olhar o como, não só o quanto"
+],
+[
+"dialog:cargo|agente de marketing · escopo definido"
+],
+[
+"check:2|um escopo claro;uma meta em número"
+],
+[
+"week:"
+],
+[
+"folder:empresa|agentes/;campanhas/;leads/;videos/"
+],
+[
+"model:Agente infinito"
+],
+[
+"slots:O QUE ELE TINHA|cargo;meta;prazo;acesso"
+],
+[
+"phones:real/yt/maestrosdaia_3UM2lFZklQQ.jpg;real/yt/maestrosdaia_t7tNh8saAiE.jpg;real/yt/maestrosdaia_guk52GYzEqI.jpg|lead antigo;mensagem;venda"
+],
+[
+"pin:"
+],
+[
+"stamp:NÃO É MÁGICA|red"
+],
+[
+"strip:"
+],
+[
+"plans:Fable 5.2"
+],
+[
+"prod2:anthropic.png|o modelo|clawd-notebook.png|a estrutura"
+],
+[
+"toggle:Copiar a estrutura"
+],
+[
+"step:3|Os candidatos à vaga"
+],
+[
+"icon:muse/meta-vidro.png|Meta Muse|o agente pessoal da Meta"
+],
+[
+"sticker:muse/muse-megafone.png|chegou no Brasil"
+],
+[
+"pic:real/grok.svg|Grokbot · ferramenta do Elon Musk"
+],
+[
+"layers:muse/muse-pensando.png"
+],
+[
+"dock:Claude Code|agendar tarefa"
+],
+[
+"term:tarefa: youtube-longo;roda: 06:00 todo dia;status: concluída"
+],
+[
+"circle:real/yt/big_Iyrh_hOa1TM.jpg|sessenta vídeos sem abrir editor"
+],
+[
+"model:Neon"
+],
+[
+"vs:Neon do Google|Opus da Anthropic"
+],
+[
+"menu:Plugins;Gmail;Drive;Skills da comunidade"
+],
+[
+"plans:Google AI Premium"
+],
+[
+"choice:qual é o melhor|qual cabe no seu trabalho"
+],
+[
+"prod2:muse/muse-joinha.png|vida pessoal|real/grok.svg|agenda e compras"
+],
+[
+"nodes:Roteiro;Vídeo;Post"
+],
+[
+"fan:real/yt/big_LVq0yrhbUy0.jpg;real/yt/big_Iyrh_hOa1TM.jpg;real/yt/big_3UM2lFZklQQ.jpg;real/yt/big_7fUt20ytjUA.jpg"
+],
+[
+"step:4|Muse x Grokbot"
+],
+[
+"prod:muse/muse-logo-na-mao.png|Meta Muse|grátis, segundo o Rafa"
+],
+[
+"num:30|DÓLARES|pra usar o Grokbot, segundo o Rafa|real/grok.svg"
+],
+[
+"sticker:muse/muse-apontando.png|um agente pra tudo"
+],
+[
+"nodes:Financeiro;Marketing;Redes sociais"
+],
+[
+"folder:grokbot|financeiro/;marketing/;redes/"
+],
+[
+"grid:muse/meta-3d.png;instagram.png;muse/muse-megafone.png;muse/meta-vidro.png|ecossistema Meta|em casa"
+],
+[
+"dialog:contato|Muse · adicionado ao WhatsApp"
+],
+[
+"dock:Loja do celular|baixar o Muse"
+],
+[
+"chat:pede uma pizza pra seis pessoas|Pedido feito!"
+],
+[
+"photo:real/grok.svg|Grokbot|rápido e certo"
+],
+[
+"layers:muse/muse-surpreso.png"
+],
+[
+"choice:dentro da Meta|fora da Meta"
+],
+[
+"prod2:muse/muse-joinha.png|Muse · redes|real/xai.svg|Grokbot · trabalho"
+],
+[
+"cut:cartao-de-credito.png|ninguém conferiu antes de pagar"
+],
+[
+"sticker:lupa.png|guarda a lição da pizza"
+],
+[
+"step:5|A ficha do funcionário"
+],
+[
+"dialog:vaga|cargo · meta · prazo · ferramentas"
+],
+[
+"prompt:FICHA DO FUNCIONÁRIO|1. Cargo. 2. Meta. 3. Prazo. 4. Ferramentas. 5. O que ele nunca pode fazer."
+],
+[
+"term:cargo: editor de cortes;canal: meu YouTube;formato: vertical"
+],
+[
+"num:3|CORTES|por dia, prontos pra postar|youtube.png"
+],
+[
+"toggle:Entregar até 07:00"
+],
+[
+"folder:cortes|brutos/;prontos/;referencias/"
+],
+[
+"sticker:cadeado-e-chave.png|a cerca do funcionário"
+],
+[
+"perms:Dinheiro;Senha;Cliente novo|Sempre com você"
+],
+[
+"chat:faz uns cortes pra mim|Claro! Qual vídeo?"
+],
+[
+"prompt:PEDIDO DE FUNCIONÁRIO|Você é o editor. Meta: 3 por dia. Prazo: 07:00. Nunca posta sem legenda conferida."
+],
+[
+"prod2:clawd-detetive.png|gera conversa|clawd-notebook.png|gera trabalho"
+],
+[
+"cut:frigideira.png|o erro dos noventa por cento"
+],
+[
+"maze:muse/muse-surpreso.png"
+],
+[
+"dock:Tokens|gastando sem parar"
+],
+[
+"big:meta|prazo"
+],
+[
+"artifact:ficha-do-funcionario|abrir no GitHub"
+],
+[
+"step:6|Antigravity passo a passo"
+],
+[
+"prod:google/google-logo.png|antigravity.google/download|baixar e instalar"
+],
+[
+"dialog:login|conta Google · a mesma do plano"
+],
+[
+"model:Neon do Google"
+],
+[
+"pic:google/gemini-mascote-pulando.png|Hidrogênio · parecido com o Sonnet"
+],
+[
+"perms:Gmail;Drive;Só o necessário|Plugins"
+],
+[
+"sticker:google/gemini-mascote-acenando.png|ativa o orquestrador"
+],
+[
+"step:7|Ensinar com referência"
+],
+[
+"sticker:clawd-notebook.png|ele aprende vendo exemplo"
+],
+[
+"pic:real/yt/big_Iyrh_hOa1TM.jpg|LABS · edição com Antigravity"
+],
+[
+"icon:real/pinterest.png|Pinterest|pesquise o estilo que você quer"
+],
+[
+"menu:Compartilhar;Copiar link;Colar no chat"
+],
+[
+"dialog:pasta|referencia · dentro do projeto"
+],
+[
+"prompt:PEDIDO DO LABS|Analise esses vídeos quadro a quadro: movimentos, cores, texturas, fundo e legenda."
+],
+[
+"palette:"
+],
+[
+"folder:specs|movimento.md;cores.md;legenda.md"
+],
+[
+"docassets:MANUAL DE ESTILO|movimento;cores;legenda;fundo|lupa.png;calendario.png;clawd-notebook.png"
+],
+[
+"catalog:referências"
+],
+[
+"phones:real/yt/Orafavoss_yxl8YzE3rLM.jpg;real/yt/canal-labs_XAy4qR8msG0.jpg;real/yt/maestrosdaia_guk52GYzEqI.jpg|legenda 1;legenda 2;legenda 3"
+],
+[
+"prod:clawd-notebook.png|os seus 3 melhores relatórios|vira o padrão"
+],
+[
+"fan:real/yt/big_XAy4qR8msG0.jpg;real/yt/big_iiojiWZukN0.jpg;real/yt/big_LhGhP1vxA8w.jpg"
+],
+[
+"film:clawd-pulando.png|REFERÊNCIA É O ATALHO"
+],
+[
+"layers:google/gemini-mascote-pensando.png"
+],
+[
+"term:pedido: transforme em plugin;entenda cada etapa;aplique sempre igual"
+],
+[
+"nodes:Skill;Plugin;Memória"
+],
+[
+"check:3|estudou a referência;escreveu as specs;virou procedimento"
+],
+[
+"step:8|O teste da recriação"
+],
+[
+"sticker:lupa.png|o pulo do gato"
+],
+[
+"stamp:AINDA NÃO|red"
+],
+[
+"prompt:TESTE|Recrie o vídeo de referência número 1, igual, seguindo cada detalhe."
+],
+[
+"prod2:real/yt/big_XAy4qR8msG0.jpg|o original|real/yt/big_Iyrh_hOa1TM.jpg|a recriação"
+],
+[
+"maze:google/gemini-mascote-notebook.png"
+],
+[
+"dialog:experiência|primeiro teste · depois a vaga"
+],
+[
+"chat:escreve o post sobre o tema X no meu estilo|Aqui está o post..."
+],
+[
+"choice:post original|post do funcionário"
+],
+[
+"cut:clawd-detetive.png|achou a diferença? ajusta"
+],
+[
+"num:1|DIA|pra achar o erro, não trinta|calendario.png"
+],
+[
+"step:9|Imagens e vozes"
+],
+[
+"prod:real/nb3-gemini.png|Nano Banana|modelo de imagem do Google"
+],
+[
+"docassets:ASSETS|imagens;vozes;ícones;fundos|real/nb3-pics.png;real/nb3-flow.png;lupa.png"
+],
+[
+"icon:real/archive.png|archive.org|um banco enorme de imagens"
+],
+[
+"pic:real/archive.png|busca antes de gerar"
+],
+[
+"photo:real/google-datacenter-placa.jpg|Foto real, sempre|regra do canal"
+],
+[
+"grid:real/grok.svg;real/meta.svg;real/hotmart.svg;real/pinterest.png;real/archive.png;real/huggingface.png;real/cloudflare.png;real/elevenlabs.png|logos oficiais|real"
+],
+[
+"prompt:REGRA NAS SPECS|Produto citado = foto real. Marca = logo oficial. Nunca ícone genérico."
+],
+[
+"step:10|A mesa de trabalho"
+],
+[
+"chat:lembra do que a gente fez ontem?|Desculpe, não tenho acesso a conversas anteriores."
+],
+[
+"dialog:novo projeto|projeto-60-videos · pasta local"
+],
+[
+"menu:New conversation;New project;Escolher pasta;Next"
+],
+[
+"folder:projeto-60-videos|referencia/;specs/;assets/;videos/"
+],
+[
+"term:minha-empresa/;  editor/  skills, specs;  social/  legendas, agenda"
+],
+[
+"sticker:calendario.png|o arquivo de estado"
+],
+[
+"prompt:ESTADO.md|Feito: roteiro e capas. Falta: render e upload. Próximo passo: subir às 08:30."
+],
+[
+"layers:clawd-notebook.png"
+],
+[
+"check:3|caiu;leu o estado;continuou de onde parou"
+],
+[
+"step:11|Quanta liberdade dar"
+],
+[
+"toggle:Permissões do agente"
+],
+[
+"dialog:revisão|posso continuar? · aprovar · recusar"
+],
+[
+"plans:Turbo"
+],
+[
+"model:Automático"
+],
+[
+"circle:real/yt/big_3UM2lFZklQQ.jpg|a era da supervisão acabou?"
+],
+[
+"choice:concordo|discordo"
+],
+[
+"slots:PODE SOLTAR|edição;legenda;relatório;organização"
+],
+[
+"prod:cartao-de-credito.png|dinheiro, senha e documento|sempre com você"
+],
+[
+"pic:real/yt/Orafavoss_LVq0yrhbUy0.jpg|Rafa Voss · o alerta do cartão"
+],
+[
+"big:dentro|da cerca"
+],
+[
+"sticker:muse/muse-joinha.png|a linha cinco da ficha"
+],
+[
+"step:12|A rotina da madrugada"
+],
+[
+"dock:Tarefas agendadas|nova tarefa"
+],
+[
+"term:nome: editor de cortes;roda: todo dia 05:00;pedido: leia a ficha e entregue 3 cortes"
+],
+[
+"prompt:PADRÃO DE NOME|YOUTUBE · PRODUZ o longo · roda 06:00"
+],
+[
+"catalog:tarefas"
+],
+[
+"sticker:frigideira.png|uma tarefa pesada por vez"
+],
+[
+"nodes:Render 1;Render 2;Render 3"
+],
+[
+"film:clawd-detetive.png|O PORTEIRO DA MADRUGADA"
+],
+[
+"prod:real/nvidia-t4.png|servidor na nuvem|voz e render deste vídeo"
+],
+[
+"num:20|MIN|de vídeo montados na nuvem|real/nvidia.png"
+],
+[
+"layers:clawd-pulando.png"
+],
+[
+"step:13|Ao vivo no Claude"
+],
+[
+"dock:Claude|Código"
+],
+[
+"dialog:abrir pasta|editor-de-cortes · a mesa do funcionário"
+],
+[
+"prompt:COLE A FICHA|Cargo: editor de cortes. Meta: 3 por dia. Prazo: 07:00. Ferramentas: pasta e YouTube. Nunca: postar sem conferir."
+],
+[
+"chat:transforma essa ficha numa skill|Criei a skill editor-de-cortes. Quer ver o SKILL.md?"
+],
+[
+"folder:editor-de-cortes|SKILL.md;referencias/;specs/"
+],
+[
+"term:---;name: editor-de-cortes;description: Use quando eu pedir cortes ou clipes;---"
+],
+[
+"vs:faz vídeos|use quando eu pedir corte ou clipe"
+],
+[
+"prompt:PASSO A PASSO|1. Lê o vídeo novo. 2. Acha os 3 melhores trechos. 3. Corta vertical. 4. Confere a legenda."
+],
+[
+"download:"
+],
+[
+"choice:cortes na mão|cortes do funcionário"
+],
+[
+"chat:o corte 2 começou no meio da frase|Anotei na skill: sempre começar no início da frase."
+],
+[
+"check:3|primeiro teste;segundo ajuste;terceiro no padrão"
+],
+[
+"menu:Tarefas agendadas;Nova tarefa;Horário;Salvar"
+],
+[
+"toggle:Todo dia às 05:00"
+],
+[
+"sticker:muse/muse-foguete.png|os cortes te esperando"
+],
+[
+"catalog:cargos"
+],
+[
+"step:14|Três pra copiar"
+],
+[
+"icon:youtube.png|Caçador de pauta|acha o que está bombando"
+],
+[
+"grid:real/yt/fabianocarvalhojr_iiojiWZukN0.jpg;real/yt/fabianocarvalhojr_LhGhP1vxA8w.jpg;real/yt/fabianocarvalhojr_66eVqpoA1Bs.jpg;real/yt/fabianocarvalhojr_3DvGmZH7x4s.jpg;real/yt/fabianocarvalhojr_eKGoxccxEOs.jpg;real/yt/fabianocarvalhojr__8kyKG-42GM.jpg;real/yt/fabianocarvalhojr__wBsJiQANbw.jpg;real/yt/fabianocarvalhojr_3xEPyTmdq_c.jpg|Fabiano Carvalho|caçador de pauta"
+],
+[
+"slots:A PAUTA DO DIA|link;motivo;ângulo"
+],
+[
+"photo:real/yt/big_Iyrh_hOa1TM.jpg|Pauta de hoje|achada pelo agente"
+],
+[
+"nodes:Vídeo longo;Legenda;Carrossel"
+],
+[
+"phones:real/yt/big_Iyrh_hOa1TM.jpg;real/yt/big_LVq0yrhbUy0.jpg;real/yt/big_3UM2lFZklQQ.jpg|post 1;post 2;post 3"
+],
+[
+"perms:Rascunho;Revisão;Publica depois|Social media"
+],
+[
+"prod:lupa.png|assistente de inbox|separa o que importa"
+],
+[
+"prod2:muse/muse-lendo.png|Muse lendo|real/xai.svg|Grokbot"
+],
+[
+"stamp:LÊ TUDO, RESPONDE NADA|red"
+],
+[
+"film:clawd-pulando.png|ESCOLHE UM E COMEÇA HOJE"
+],
+[
+"step:15|O chefe e o estagiário"
+],
+[
+"menu:Configurações;Modelos;Orquestrador"
+],
+[
+"nodes:Planeja;Divide;Executa"
+],
+[
+"sticker:moedas.png|menos token, mais tempo"
+],
+[
+"prod2:clawd-notebook.png|o forte decide|clawd-pulando.png|o leve busca"
+],
+[
+"docassets:QUEM FAZ O QUÊ|buscar;ler;listar;decidir|lupa.png;calendario.png;clawd-detetive.png"
+],
+[
+"choice:o estagiário busca|o diretor assina"
+],
+[
+"icon:claude.png|Claude|a cota rende o mês inteiro"
+],
+[
+"step:16|O relatório"
+],
+[
+"pic:real/yt/maestrosdaia_3UM2lFZklQQ.jpg|as decisões que o agente tomou"
+],
+[
+"term:decisão 1: reativar leads antigos;decisão 2: vídeo curto às 18h;decisão 3: mensagem no WhatsApp"
+],
+[
+"folder:relatorios|segunda.md;terça.md;quarta.md"
+],
+[
+"prompt:RELATÓRIO|O que fiz. O que deu certo. O que travou. O que faço amanhã."
+],
+[
+"check:4|o que fez;o que deu certo;o que travou;o que vem amanhã"
+],
+[
+"phones:real/yt/manoel_capaB.jpg;real/yt/big_3UM2lFZklQQ.jpg;real/yt/big_Iyrh_hOa1TM.jpg|relatório;tabela;número"
+],
+[
+"chat:isso aqui ficou errado|Anotado. Não repito mais."
+],
+[
+"cut:clawd-detetive.png|a correção tem que estar escrita"
+],
+[
+"step:17|Pronto pra soltar?"
+],
+[
+"circle:real/yt/big_XAy4qR8msG0.jpg|qual é o original?"
+],
+[
+"check:3|rodada um;rodada dois;rodada três"
+],
+[
+"chat:travei no upload|Deixei o ESTADO.md. Amanhã continuo daqui."
+],
+[
+"term:relatório: 3 cortes prontos;pasta: 3 arquivos novos;confere: sim"
+],
+[
+"plans:Automático"
+],
+[
+"nodes:Rascunho;Aprovação;Só avisa"
+],
+[
+"film:muse/muse-trofeu.png|CONFIANÇA EM DEGRAUS"
+],
+[
+"sticker:google/gemini-mascote-cafe.png|volta um degrau, sem drama"
+],
+[
+"pic:real/yt/maestrosdaia_7fUt20ytjUA.jpg|Maestros da IA · anos de estrutura"
+],
+[
+"dock:Degrau 1|rascunho"
+],
+[
+"icon:calendario.png|Seu dia|cada degrau devolve um pedaço"
+],
+[
+"step:18|Os 5 erros"
+],
+[
+"maze:muse/muse-detetive.png"
+],
+[
+"choice:gosto médio da internet|o seu gosto"
+],
+[
+"sticker:cartao-de-credito.png|cartão sem cerca"
+],
+[
+"cut:google/gemini-mascote-pensando.png|sem período de experiência"
+],
+[
+"nodes:Agente 1;Agente 2;Agente 10"
+],
+[
+"big:um|só"
+],
+[
+"check:2|o primeiro redondo;depois o segundo"
+],
+[
+"step:19|Plano de 7 dias"
+],
+[
+"prompt:DIA 1|Escolha a tarefa. Escreva cargo, meta, prazo, ferramentas e a cerca."
+],
+[
+"fan:real/yt/big_7fUt20ytjUA.jpg;real/yt/big_Ech1vDJjWAE.jpg;real/yt/big_rqsNCMo_R_Q.jpg"
+],
+[
+"folder:specs-do-dia-3|estilo.md;regras.md;exemplos.md"
+],
+[
+"prod2:real/yt/big_LhGhP1vxA8w.jpg|o seu original|real/yt/big_iiojiWZukN0.jpg|a versão dele"
+],
+[
+"dialog:arquivo|ESTADO.md · o bilhete do turno"
+],
+[
+"toggle:Rodar todo dia às 05:00"
+],
+[
+"chat:lê o relatório de hoje|Fiz 3 cortes. Travei no upload. Amanhã subo às 7h."
+],
+[
+"sticker:muse/muse-comemorando.png|o oitavo dia"
+],
+[
+"num:5|HORAS|por semana de volta, numa tarefa só|calendario.png"
+],
+[
+"layers:muse/muse-trofeu.png"
+],
+[
+"step:20|O que muda"
+],
+[
+"circle:real/yt/maestrosdaia_3UM2lFZklQQ.jpg|a pergunta do final"
+],
+[
+"model:Daqui a 6 meses"
+],
+[
+"layers:google/gemini-mascote-trofeu.png"
+],
+[
+"slots:QUEM COLHE PRIMEIRO|ficha;referências;pasta;rotina"
+],
+[
+"prod2:anthropic.png|troca o modelo|clawd-notebook.png|a empresa continua"
+],
+[
+"dock:Chat novo|começar do zero"
+],
+[
+"pin:"
+],
+[
+"menu:Configurações;Capacidades;Skills;Enviar pasta"
+],
+[
+"check:4|entrevista;ficha;teste;rotina"
+],
+[
+"chat:qual tarefa você vai delegar primeiro?|Escreve aqui embaixo 👇"
+],
+[
+"grid:real/yt/Orafavoss_LVq0yrhbUy0.jpg;real/yt/Orafavoss_yxl8YzE3rLM.jpg;real/yt/Orafavoss_rbn3a8WwZIY.jpg;real/yt/Orafavoss_jcmdrJtaf-U.jpg;real/yt/Orafavoss_B2YavPCPJsY.jpg;real/yt/Orafavoss_YBDj164W5Fw.jpg;real/yt/Orafavoss_oID1PzQGwI4.jpg;real/yt/Orafavoss_gNSnCDo55pg.jpg|Comentários viram vídeo|próximo"
+],
+[
+"like:"
+],
+[
+"sub:"
+],
+[
+"sticker:muse/muse-acenando.png|até amanhã"
+]
+]
