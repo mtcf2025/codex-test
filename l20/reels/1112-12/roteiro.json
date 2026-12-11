@@ -1,0 +1,133 @@
+{
+ "falas": [
+  [
+   "A Microsoft liberou de graça um programa que roda inteligência artificial gigante sem placa de vídeo.",
+   [
+    "prod:real/microsoft-logo.png|bitnet.cpp|grátis · código aberto"
+   ],
+   "Microsoft liberou|IA sem placa de vídeo"
+  ],
+  [
+   "O nome é BitNet, e quarenta e dois mil programadores já deram estrela pra ele no GitHub. É meio Maracanã lotado.",
+   [
+    "num:42|mil estrelas|meio Maracanã de programador|real/github-cat.png"
+   ],
+   "42 mil estrelas|meio Maracanã"
+  ],
+  [
+   "Só que o detalhe é outro: ele roda só no processador, aquele chip que já está no seu computador.",
+   [
+    "vs:placa de vídeo cara|só o processador"
+   ],
+   "Não é a placa|é o processador"
+  ],
+  [
+   "Normalmente, um modelo grande pede uma placa de vídeo que custa mais que um carro.",
+   [
+    "sticker:maco-de-dinheiro.png|placa de IA custa um carro"
+   ],
+   "IA grande|pede placa cara"
+  ],
+  [
+   "O truque da Microsoft: cada número do modelo vira só menos um, zero ou um. Fica levinho.",
+   [
+    "pic:real/bitnet-header.png|modelos de 1 bit da Microsoft"
+   ],
+   "O truque|só -1, 0 e 1"
+  ],
+  [
+   "Resultado: até seis vezes mais rápido e até oitenta e dois por cento menos energia.",
+   [
+    "pic:real/bitnet-performance.png|até 6x mais rápido · até 82% menos energia"
+   ],
+   "6x mais rápido|82% menos energia"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Passo um: entra no GitHub da Microsoft e abre o BitNet.",
+   [
+    "icon:real/github-cat.png|microsoft/BitNet|no GitHub"
+   ],
+   "1. Abre|no GitHub"
+  ],
+  [
+   "Passo dois: pede pro Claude Code instalar pra você. Ele baixa tudo e prepara o modelo oficial.",
+   [
+    "chat:Instala o BitNet da Microsoft no meu computador e baixa o modelo oficial|Pronto ✓ BitNet instalado e modelo pronto pra rodar"
+   ],
+   "2. O Claude|instala"
+  ],
+  [
+   "Passo três: roda o comando e conversa com a IA direto no terminal, sem internet.",
+   [
+    "term:$ python run_inference.py -m models/BitNet-b1.58-2B-4T/ggml-model-i2_s.gguf -cnv;> Me explica o que é IA local;✓ respondendo só na CPU"
+   ],
+   "3. Conversa|no terminal"
+  ],
+  [
+   "Nos testes da Microsoft, um modelo de cem bilhões rodou num processador só, na velocidade em que você lê.",
+   [
+    "prod:real/cpu-intel-i7.jpg|um processador só|100 bilhões de parâmetros"
+   ],
+   "100 bilhões|numa CPU só"
+  ],
+  [
+   "Agora o alerta honesto: o modelo oficial que você baixa hoje tem dois bilhões e meio de parâmetros. O de cem bilhões foi teste.",
+   [
+    "sticker:lupa.png|alerta honesto"
+   ],
+   "Alerta|honesto"
+  ],
+  [
+   "Pra resumo, tradução e texto do dia a dia ele resolve. Pra tarefa pesada, o Claude ainda ganha.",
+   [
+    "choice:texto do dia a dia: BitNet grátis|tarefa pesada: Claude"
+   ],
+   "Pra que|serve"
+  ],
+  [
+   "E roda no Windows, no Mac e no Linux, sem pagar nada por mês.",
+   [
+    "list:RODA NO|Windows;Mac;Linux"
+   ],
+   "Roda|em tudo"
+  ],
+  [
+   "Salva esse vídeo pra não perder, e me conta: qual IA você rodaria no seu computador?",
+   [
+    "icon:real/microsoft-logo.png|Salva|pra não perder"
+   ],
+   "Salva|pra não perder"
+  ]
+ ],
+ "mascotes": [
+  "real/microsoft-logo.png",
+  "real/github-cat.png",
+  "real/cpu-intel-i7.jpg"
+ ],
+ "chars": [
+  "real/microsoft-logo.png",
+  "real/github-cat.png"
+ ],
+ "voz": {
+  "GitHub": "Guít Râb",
+  "Claude Code": "Clóde Côude",
+  "Claude": "Clóde",
+  "Windows": "Uíndous",
+  "Linux": "Línux",
+  "Codex": "Códex",
+  "IA": "I A",
+  "SSD": "S S D",
+  "CPU": "C P U",
+  "Cline": "Cláin",
+  "BitNet": "Bít Nét",
+  "bitnet.cpp": "Bít Nét"
+ }
+}

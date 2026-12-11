@@ -1,0 +1,128 @@
+{
+ "falas": [
+  [
+   "O Magnitude é um programa grátis que roda inteligência artificial gigante no notebook que você já tem.",
+   [
+    "prod:real/magnitude-app.png|Magnitude|grátis · código aberto"
+   ],
+   "IA gigante|no seu notebook"
+  ],
+  [
+   "Ele roda um Qwen de trinta e cinco bilhões de parâmetros com dezesseis giga de memória, a mesma de um notebook de trabalho.",
+   [
+    "num:35|bilhões de parâmetros|num notebook de 16 GB|real/notebook-schenker.jpg"
+   ],
+   "35 bilhões|em 16 GB"
+  ],
+  [
+   "Mas o segredo não é comprar máquina nova: ele divide o modelo pelo computador que você já tem.",
+   [
+    "vs:comprar máquina nova|usar a que você já tem"
+   ],
+   "Não é máquina nova|é divisão"
+  ],
+  [
+   "Já são dezessete mil estrelas no GitHub, e o código é aberto.",
+   [
+    "icon:real/github-cat.png|magnitudedev/magnitude|17 mil estrelas"
+   ],
+   "17 mil|estrelas"
+  ],
+  [
+   "Funciona assim: a parte mais usada fica na placa de vídeo, a próxima na memória e o resto no SSD.",
+   [
+    "slots:ONDE O MODELO FICA|placa de vídeo: o mais usado;memória: o próximo;SSD: o resto"
+   ],
+   "Placa, memória|e SSD"
+  ],
+  [
+   "E não trava o computador, porque a cada palavra ele só usa uns cinco por cento do modelo.",
+   [
+    "stamp:SÓ 5% POR PALAVRA|lime"
+   ],
+   "Só 5%|por palavra"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Passo um: baixa o instalador no site magnitude ponto dev. Tem pra Mac, Windows e Linux.",
+   [
+    "download:"
+   ],
+   "1. Baixa|o instalador"
+  ],
+  [
+   "Passo dois: ele testa o seu computador e mostra os melhores modelos pra sua máquina.",
+   [
+    "pic:real/magnitude-machines.svg|velocidade em cada máquina"
+   ],
+   "2. Ele mede|sua máquina"
+  ],
+  [
+   "Passo três: um clique liga o modelo no Claude Code, no Codex ou no Cline.",
+   [
+    "list:UM CLIQUE LIGA NO|Claude Code;Codex;Cline;OpenCode"
+   ],
+   "3. Um clique|no seu agente"
+  ],
+  [
+   "Aí o seu agente de programação trabalha com IA local, sem pagar por uso.",
+   [
+    "term:$ curl -fsSL https://magnitude.dev/install.sh | sh;✓ Magnitude instalado;✓ modelo rodando no seu computador"
+   ],
+   "Sem pagar|por uso"
+  ],
+  [
+   "Alerta honesto: quanto mais lento o seu SSD, mais lenta a resposta. E não chega no nível do Claude.",
+   [
+    "sticker:lupa.png|alerta honesto"
+   ],
+   "Alerta|honesto"
+  ],
+  [
+   "Mas pra rascunho, código simples e tarefa privada, é IA de graça, e nada sai do seu computador.",
+   [
+    "prod:real/ssd-samsung-980pro.jpg|nada sai daqui|privado e grátis"
+   ],
+   "Privado|e grátis"
+  ],
+  [
+   "Salva esse vídeo pra não perder, e me conta: qual modelo você rodaria primeiro?",
+   [
+    "icon:real/magnitude-app.png|Salva|pra não perder"
+   ],
+   "Salva|pra não perder"
+  ]
+ ],
+ "mascotes": [
+  "real/magnitude-app.png",
+  "real/github-cat.png",
+  "real/notebook-schenker.jpg"
+ ],
+ "chars": [
+  "real/magnitude-app.png",
+  "real/github-cat.png"
+ ],
+ "voz": {
+  "GitHub": "Guít Râb",
+  "Claude Code": "Clóde Côude",
+  "Claude": "Clóde",
+  "Windows": "Uíndous",
+  "Linux": "Línux",
+  "Codex": "Códex",
+  "IA": "I A",
+  "SSD": "S S D",
+  "CPU": "C P U",
+  "Cline": "Cláin",
+  "Magnitude": "Méguinitud",
+  "magnitude ponto dev": "méguinitud ponto dev",
+  "Qwen": "Quén",
+  "OpenCode": "Ôupen Côude"
+ }
+}

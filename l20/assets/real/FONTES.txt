@@ -18,3 +18,10 @@ google-vids.png: Wikimedia Commons Google_Vids_Logo_05.2026.svg
 notebooklm.png / gemini-notebook.png: Wikimedia Commons NotebookLM_logo.svg / Gemini_Notebook_logo.svg
 pomelli-blog.jpg: blog.google/technology/google-labs/pomelli (imagem oficial do post)
 gemini-files-blog.png: blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini (imagem oficial do post)
+11/12/2026 (Reels VPS 12h, 16h, 20h)
+microsoft-logo.png: Wikimedia Commons File:Microsoft_logo.svg
+bitnet-performance.png, bitnet-header.png: github.com/microsoft/BitNet/assets (MIT)
+magnitude-icon.svg, magnitude-app.png, magnitude-machines.svg: github.com/magnitudedev/magnitude/assets (Apache 2.0)
+cpu-intel-i7.jpg: Wikimedia Commons File:2023 Intel Core i7 12700KF (3).jpg
+ssd-samsung-980pro.jpg: Wikimedia Commons File:Samsung 980 PRO PCIe 4.0 NVMe SSD 1TB-top PNr°0915.jpg
+notebook-schenker.jpg: Wikimedia Commons File:Schenker VIA14 Laptop asv2021-01.jpg

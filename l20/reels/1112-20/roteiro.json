@@ -1,0 +1,129 @@
+{
+ "falas": [
+  [
+   "O criador do Claude Code disse que não escreve mais prompt. Ele escreve loops.",
+   [
+    "icon:claude-code.png|Boris Cherny|criador do Claude Code"
+   ],
+   "Prompt morreu|agora é loop"
+  ],
+  [
+   "Um prompt te dá uma resposta só. Um loop dá vinte voltas sozinho, enquanto você toma um café.",
+   [
+    "num:20|voltas sozinho|enquanto você toma um café|claude.png"
+   ],
+   "1 prompt|vs 20 voltas"
+  ],
+  [
+   "Só que loop não é coisa de programador: é só uma meta e um jeito de conferir.",
+   [
+    "vs:prompt: responde e para|loop: para quando bate a meta"
+   ],
+   "Não é código|é meta"
+  ],
+  [
+   "Quando você manda um prompt, a IA responde uma vez e para, boa ou ruim.",
+   [
+    "chat:Faz o site da minha empresa|Pronto ✓ Fiz a página inicial"
+   ],
+   "Prompt|responde e para"
+  ],
+  [
+   "Aí você confere, acha erro, pede de novo, e repete isso dez vezes.",
+   [
+    "check:1-2|Abre rápido?;Funciona no celular?;Tem nome e telefone?;Formulário envia?;Fica bonito no tablet?"
+   ],
+   "Você confere|tudo na mão"
+  ],
+  [
+   "No loop, você dá a meta uma vez, e a própria IA confere o trabalho dela.",
+   [
+    "nodes:Meta;Faz;Confere;Corrige"
+   ],
+   "Loop|confere sozinho"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Passo um: escreve a lista do que precisa estar certo. Exemplo: o site da sua empresa.",
+   [
+    "list:O SITE SÓ ACABA QUANDO|abre rápido;funciona no celular;tem nome e telefone;formulário envia"
+   ],
+   "1. A lista|do que é pronto"
+  ],
+  [
+   "Passo dois: manda o Claude Code fazer, testar cada item e só parar quando tudo passar.",
+   [
+    "prompt:PEDIDO AO CLAUDE CODE|Faz o site. Depois testa cada item da lista. Se um falhar, corrige e testa de novo. Só para quando todos passarem"
+   ],
+   "2. Só para|quando passar"
+  ],
+  [
+   "Passo três: você vai tomar café, e ele vai marcando a lista sozinho.",
+   [
+    "check:3-5|Abre rápido?;Funciona no celular?;Tem nome e telefone?;Formulário envia?;Fica bonito no tablet?"
+   ],
+   "3. Ele marca|sozinho"
+  ],
+  [
+   "O pulo do gato é a conferência: sem um teste claro, o loop roda pra sempre.",
+   [
+    "stamp:SEM TESTE, NÃO PARA|red"
+   ],
+   "Sem teste|roda pra sempre"
+  ],
+  [
+   "Alerta honesto: cada volta gasta crédito, então coloca um limite, tipo no máximo dez tentativas.",
+   [
+    "sticker:moedas.png|cada volta gasta crédito"
+   ],
+   "Alerta|põe limite"
+  ],
+  [
+   "Se você ainda vive mandando prompt atrás de prompt, tá na hora de escrever o seu primeiro loop.",
+   [
+    "choice:prompt atrás de prompt|um loop com meta"
+   ],
+   "Hora do|primeiro loop"
+  ],
+  [
+   "Salva esse vídeo pra não perder, e me conta: qual tarefa você colocaria num loop?",
+   [
+    "icon:anthropic.png|Salva|pra não perder"
+   ],
+   "Salva|pra não perder"
+  ]
+ ],
+ "mascotes": [
+  "claude-code.png",
+  "anthropic.png",
+  "claude.png"
+ ],
+ "chars": [
+  "claude-code.png",
+  "anthropic.png",
+  "claude.png"
+ ],
+ "voz": {
+  "GitHub": "Guít Râb",
+  "Claude Code": "Clóde Côude",
+  "Claude": "Clóde",
+  "Windows": "Uíndous",
+  "Linux": "Línux",
+  "Codex": "Códex",
+  "IA": "I A",
+  "SSD": "S S D",
+  "CPU": "C P U",
+  "Cline": "Cláin",
+  "Boris Cherny": "Bóris Tchérni",
+  "loops": "lúps",
+  "loop": "lúp",
+  "prompt": "prômpt"
+ }
+}
