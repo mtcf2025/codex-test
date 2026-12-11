@@ -521,6 +521,7 @@ function mk(i){const tk=TAKES[i];const d=document.createElement('div');d.classNa
   if(!window.VERT){const c=document.createElement('div');c.className='el';c.innerHTML=caption(tk.capt||'');Object.assign(c.dataset,{x:960,y:1010,from:'d',del:.5,j:8});cam.appendChild(c);}}
  stage.appendChild(d);const M=(window.MEAS||{})[i];d.querySelectorAll('.el').forEach((e,q)=>{let w,h;if(M&&M[q]){[w,h]=M[q];}else{const r=e.getBoundingClientRect();w=r.width;h=r.height;}e.dataset.w=w;e.dataset.h=h;});
  if(window.VERT){let hw=200,hh=150;d.querySelectorAll('.el').forEach(e=>{hw=Math.max(hw,Math.abs(+e.dataset.x-960)+(+e.dataset.w)/2);hh=Math.max(hh,Math.abs(+e.dataset.y-540)+(+e.dataset.h)/2);});d._vs=Math.min(1.0,500/hw,560/hh);}
+ if(window.REELCAM){const b={x0:1e9,x1:-1e9,y0:1e9,y1:-1e9};d.querySelectorAll('.el').forEach(e=>{const x=+e.dataset.x,y=+e.dataset.y,w=+e.dataset.w,h=+e.dataset.h;b.x0=Math.min(b.x0,x-w/2);b.x1=Math.max(b.x1,x+w/2);b.y0=Math.min(b.y0,y-h/2);b.y1=Math.max(b.y1,y+h/2);});if(b.x1>b.x0)d._bb=b;}
  d.querySelectorAll('[data-type]').forEach(c=>{c.dataset.full=c.textContent;});return d;}
 const TR=.36;
 window.NTAKES=()=>{if(!built)build();return TAKES.length;};
@@ -554,9 +555,13 @@ window.frame=function(t){
   const push=1.04+0.05*Math.min(1,loc0/Math.max(dur,1));
   const V=window.VERT?(d._vs||VS):1;
   if(tk.cont){d._cam.style.transformOrigin=`${tk.fx}px ${tk.fy}px`;d._cam.style.transform=`scale(${V*(1.55+0.06*Math.min(1,loc0/dur))})`;}
-  else if(window.REELCAM&&!tk.screen&&tk.els&&tk.els.length){ // câmera nova (11/12, só Reels): punch-in no elemento principal na metade do take
-   const m=tk.els[0],ox=(m[0]+960)/2,oy=(m[1]+540)/2,k2=ease((loc0-Math.max(.9,dur*.5))/0.22);
-   d._cam.style.transformOrigin=`${ox}px ${oy}px`;d._cam.style.transform=`scale(${V*push*(1+0.12*k2)})`;}
+  else if(window.REELCAM&&!tk.screen&&tk.els&&tk.els.length&&d._bb){ // câmera nova (11/12, só Reels): punch-in no elemento principal na metade do take,
+   // com zoom limitado para NENHUM elemento sair da tela (calculado com o empurrão máximo do take, para não variar quadro a quadro)
+   const A=V*push,Ae=V*1.09,O=[tk.els[0][0],tk.els[0][1]],b=d._bb;
+   const ok=p=>[b.x0,b.x1].every(e=>Math.abs(Ae*(p*(e-960)+(1-p)*(O[0]-960)))<=515)&&[b.y0,b.y1].every(e=>Math.abs(Ae*(p*(e-540)+(1-p)*(O[1]-540)))<=560);
+   if(d._pm===undefined){d._pm=1;for(let p=1.14;p>1.02;p-=0.01){if(ok(p)){d._pm=p;break;}}}
+   const k2=ease((loc0-Math.max(.9,dur*.5))/0.22),p=1+(d._pm-1)*k2;
+   d._cam.style.transformOrigin='50% 50%';d._cam.style.transform=`scale(${A}) translate(${((1-p)*(O[0]-960)).toFixed(2)}px,${((1-p)*(O[1]-540)).toFixed(2)}px) scale(${p})`;}
   else{d._cam.style.transformOrigin='50% 50%';d._cam.style.transform=`scale(${V*push})`;}
   d.querySelectorAll('[data-wall]').forEach(w=>{w.style.transform=`translateX(${(+w.dataset.wall)*(loc*40)-200}px)`;});
   d.querySelectorAll('.el').forEach(e=>{const x=+e.dataset.x,y=+e.dataset.y,w=+e.dataset.w,h=+e.dataset.h,del=+e.dataset.del,j=+e.dataset.j;
