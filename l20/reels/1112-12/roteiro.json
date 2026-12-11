@@ -31,7 +31,7 @@
   [
    "O truque da Microsoft: cada número do modelo vira só menos um, zero ou um. Fica levinho.",
    [
-    "pic:real/bitnet-header.png|modelos de 1 bit da Microsoft"
+    "slots:CADA NÚMERO DO MODELO VIRA|menos um;zero;um"
    ],
    "O truque|só -1, 0 e 1"
   ],
