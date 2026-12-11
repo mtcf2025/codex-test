@@ -16,7 +16,9 @@ json.dump(beats, open(f"{d}/beats.json", "w"), ensure_ascii=False)
 js = ("window.VERT=true;window.TITLES=" + json.dumps(tit, ensure_ascii=False) +
       ";window.MASCOTS=" + json.dumps(R.get("mascotes", ["clawd-pulando.png"])) +
       ";window.CHARS=" + json.dumps(R.get("chars", ["clawd-detetive.png", "clawd-notebook.png"])) +
-      ";window.FILL=['char','dashed'];window.NOWALL=true;")
+      ";window.FILL=['char','dashed'];window.NOWALL=true;"
+      # 11/12/2026 (Manel, teste): J-cut de 0,25 s e câmera nova (punch-in na metade de cada take) só nos Reels
+      "window.JCUT=0.25;window.REELCAM=true;")
 open(f"{d}/inj.js", "w").write(js)
 w = sum(len(f.split()) for f in falas); s = w / 3.36 + 0.22 * len(falas)
 flat = [b for bs in beats for b in bs]; ts = [b.split(":")[0] for b in flat]
