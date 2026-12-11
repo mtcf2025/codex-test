@@ -493,7 +493,7 @@ function plan(S){TAKES=[];let chap='';const recent=[];let prevType='',prevBg='',
    if(!tk.cont){const probe=tk.gen('dark');const bg=pickBg(probe.screen,probe.dark||SCREEN_TYPES.has(tk.type),probe.bg);const th=bg=='ice'?'light':'dark';const T=th=='dark'?probe:tk.gen('light');
      Object.assign(tk,T,{bg,th,glow:GLOWS[(gi++)%GLOWS.length],t0:0});prevBg=bg;}
    if(/^step:/.test(tk.key||''))chap=tk.key.slice(5).replace('|',' · ');tk.chap=chap;tk.capt=keyword(FALAS[f]);tk.title=(window.TITLES||[])[f]||'';
-   tk.start=f==0&&i==0?0:st+len*i/N+(i==0?(window.JCUT||0):0);  // J-cut (11/12, só Reels): a voz da fala nova entra antes da imagemout.push(tk);recent.push(tk.key);prevType=tk.type;}
+   tk.start=f==0&&i==0?0:st+len*i/N+(i==0?(window.JCUT||0):0);/* J-cut (11/12, só Reels): a voz da fala nova entra antes da imagem */out.push(tk);recent.push(tk.key);prevType=tk.type;}
   TAKES.push(...out);});}
 const ease=x=>1-Math.pow(1-Math.max(0,Math.min(1,x)),4);
 const easeIO=x=>{x=Math.max(0,Math.min(1,x));return x<.5?8*x*x*x*x:1-Math.pow(-2*x+2,4)/2};
