@@ -31,7 +31,7 @@
   [
    "Passo dois: no chat de IA, digita a palavra Free entre colchetes e envia.",
    [
-    "chat:[Free]|Achei vários modelos grátis ✓"
+    "prompt:NO CHAT DO AI LAB|[Free]"
    ],
    "2. Digita|Free"
   ],

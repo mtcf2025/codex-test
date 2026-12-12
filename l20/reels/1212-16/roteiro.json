@@ -31,7 +31,7 @@
   [
    "Passo dois: em fontes, cola o link da aula do YouTube e clica em inserir.",
    [
-    "chat:youtube.com/watch?v=aula-completa|Fonte adicionada ✓ Aula de 25 minutos"
+    "prompt:COLA O LINK EM FONTES|youtube.com/watch?v=aula-de-25-minutos"
    ],
    "2. Cola|o link"
   ],
@@ -60,7 +60,7 @@
   [
    "No infográfico, ele pega a aula inteira e resume numa arte só, pronta pra salvar.",
    [
-    "artifact:Infográfico da aula|a aula inteira numa página"
+    "slots:O INFOGRÁFICO DA AULA|a ideia central;os pontos-chave;os exemplos"
    ],
    "A aula|numa arte"
   ],

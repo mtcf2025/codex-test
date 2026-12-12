@@ -81,7 +81,7 @@
   [
    "Passo quatro: manda o seu áudio ou só o tema, num prompt só.",
    [
-    "chat:Faz um Reel com esse áudio no meu estilo|Pronto ✓ Prévia ao vivo liberada"
+    "prompt:PEDIDO DO REEL|Faz um Reel com esse áudio, seguindo a folha de estilo"
    ],
    "4. Um prompt|só"
   ],
@@ -121,7 +121,7 @@
  ],
  "chars": [
   "real/antigravity-logo.png",
-  "real/ffmpeg-logo.png"
+  "real/edge-logo.png"
  ],
  "voz": {
   "IA": "I A",
