@@ -1,0 +1,132 @@
+{
+ "falas": [
+  [
+   "O Claude Code transforma a foto de uma planta baixa numa casa em 3D que dá pra andar por dentro.",
+   [
+    "prod:real/planta-baixa.jpg|planta baixa|vira casa em 3D"
+   ],
+   "Planta baixa|vira casa 3D"
+  ],
+  [
+   "Corretor paga milhares de dólares por um passeio virtual desses, e aqui sai de uma foto só.",
+   [
+    "num:1|foto só|no lugar de um passeio de milhares de dólares|real/blender-tela.png"
+   ],
+   "De 1 foto|ao passeio"
+  ],
+  [
+   "Mas quem desenha a casa não é o Claude: é o Blender, que é grátis, e o Claude só pilota.",
+   [
+    "vs:Claude desenhando|Claude pilotando o Blender"
+   ],
+   "Quem desenha|é o Blender"
+  ],
+  [
+   "Passo um: manda a foto da planta pro Claude Code.",
+   [
+    "chat:Aqui a planta do apê. Monta em 3D no Blender|Lendo a planta ✓ quartos, sala e cozinha"
+   ],
+   "1. Manda|a planta"
+  ],
+  [
+   "E pede pra ele usar o Blender pra levantar a casa inteira, com móveis, cor de parede e luz em cada cômodo.",
+   [
+    "prompt:PEDIDO AO CLAUDE CODE|Usa o Blender e levanta a casa em 3D com móveis, cor de parede e luz em cada cômodo"
+   ],
+   "Móveis, cor|e luz"
+  ],
+  [
+   "Ele conversa com o Blender por um conector MCP e monta tudo sozinho, cômodo por cômodo.",
+   [
+    "nodes:Claude Code;MCP;Blender;Casa 3D"
+   ],
+   "Claude, MCP|e Blender"
+  ],
+  [
+   "Passo dois: risca uma linha em cima da planta. Essa linha vira o caminho da câmera.",
+   [
+    "list:O CAMINHO DA CÂMERA|entra pela porta;passa pela sala;vai pra cozinha;termina nos quartos"
+   ],
+   "2. Uma linha|vira câmera"
+  ],
+  [
+   "Passo três: o Claude gera uma imagem realista de cada cômodo, pra IA saber como cada um tem que ficar.",
+   [
+    "slots:UMA IMAGEM POR CÔMODO|sala: sofá e luz quente;cozinha: bancada clara;quarto: madeira e cama"
+   ],
+   "3. Uma imagem|por cômodo"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Passo quatro: ele manda tudo pro Seedance dois ponto cinco, o modelo de vídeo da ByteDance, pelo MCP do Higgsfield.",
+   [
+    "prod2:real/bytedance-logo.png|Seedance 2.5|real/higgsfield-og.jpg|Higgsfield MCP"
+   ],
+   "4. Seedance|pelo Higgsfield"
+  ],
+  [
+   "E sai um vídeo realista andando pela casa inteira, no seu caminho, com a mesma planta, a mesma luz e os mesmos materiais.",
+   [
+    "film:real/blender-tela.png|a cena do Blender vira o passeio"
+   ],
+   "O passeio|pronto"
+  ],
+  [
+   "Alerta honesto: o Blender é grátis, mas o vídeo no Higgsfield gasta crédito pago.",
+   [
+    "stamp:BLENDER GRÁTIS, VÍDEO PAGO|red"
+   ],
+   "Blender grátis|vídeo pago"
+  ],
+  [
+   "E planta complicada ainda pede ajuste na mão. Confere cada cômodo antes de gerar o vídeo.",
+   [
+    "sticker:lupa.png|confere antes de gerar"
+   ],
+   "Confere|antes"
+  ],
+  [
+   "Mesmo assim, uma tarde de teste entrega um passeio que corretor hoje paga caro pra fazer.",
+   [
+    "choice:pagar o passeio virtual|fazer com Claude e Blender"
+   ],
+   "Uma tarde|de teste"
+  ],
+  [
+   "Salva pra testar, e me conta: qual cômodo você montaria primeiro?",
+   [
+    "icon:real/blender-logo.png|Salva|pra testar"
+   ],
+   "Salva|pra testar"
+  ]
+ ],
+ "mascotes": [
+  "real/blender-logo.png",
+  "claude-code.png",
+  "real/bytedance-logo.png"
+ ],
+ "chars": [
+  "real/blender-logo.png",
+  "claude.png"
+ ],
+ "voz": {
+  "IA": "I A",
+  "Reels": "Ríls",
+  "Reel": "Ríl",
+  "Claude Code": "Clóde Côude",
+  "Claude": "Clóde",
+  "Blender": "Blênder",
+  "MCP": "Ême Cê Pê",
+  "Seedance": "Cídens",
+  "ByteDance": "Báitdens",
+  "Higgsfield": "Rígsfild",
+  "3D": "três dê"
+ }
+}

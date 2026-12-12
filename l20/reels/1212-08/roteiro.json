@@ -1,0 +1,138 @@
+{
+ "falas": [
+  [
+   "O Google Antigravity monta os seus Reels sozinho, e você paga zero real por isso.",
+   [
+    "prod:real/antigravity-logo.png|Google Antigravity|plano grátis"
+   ],
+   "Reels de graça|com o Google"
+  ],
+  [
+   "São quatro ferramentas grátis e um prompt só, no lugar de horas de edição na linha do tempo.",
+   [
+    "num:4|ferramentas grátis|no lugar de horas de edição|real/antigravity-og.png"
+   ],
+   "4 ferramentas|e 1 prompt"
+  ],
+  [
+   "Mas o segredo não é a ferramenta: é copiar o estilo dos Reels que você já ama.",
+   [
+    "vs:editar tudo na mão|copiar o estilo que já viraliza"
+   ],
+   "O segredo|é o estilo"
+  ],
+  [
+   "Passo um: abre o Antigravity. O plano grátis serve, só que tem limite por semana, então começa com Reel curto.",
+   [
+    "step:1|Abre o Antigravity"
+   ],
+   "1. Abre|o Antigravity"
+  ],
+  [
+   "Cria uma pasta Estúdio de Reels com três pastas dentro: brutos, referência de estilo e exportação.",
+   [
+    "folder:Estudio-de-Reels|brutos/;referencia-de-estilo/;exportacao/"
+   ],
+   "Uma pasta|três gavetas"
+  ],
+  [
+   "Passo dois: instala as quatro ferramentas. HyperFrames pra animação, FFmpeg pros cortes, Whisper pra legenda e Edge TTS pra voz.",
+   [
+    "slots:AS 4 FERRAMENTAS GRÁTIS|HyperFrames: animação;FFmpeg: cortes;Whisper: legenda;Edge TTS: voz"
+   ],
+   "2. Quatro|ferramentas"
+  ],
+  [
+   "É só escrever: monta meu motor de vídeo com essas quatro. Ele instala tudo e você só aprova.",
+   [
+    "prompt:PEDIDO AO ANTIGRAVITY|Monta meu motor de vídeo com HyperFrames, FFmpeg, Whisper e Edge TTS"
+   ],
+   "Ele instala|você aprova"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Só que, do jeito que está, o seu Reel ainda sai igual ao de todo mundo.",
+   [
+    "stamp:IGUAL A TODO MUNDO|red"
+   ],
+   "Igual|a todo mundo?"
+  ],
+  [
+   "Passo três: joga dois ou três Reels virais que você admira na pasta de referência de estilo.",
+   [
+    "step:3|Clona o estilo"
+   ],
+   "3. Clona|o estilo"
+  ],
+  [
+   "Ele estuda transição, animação e som, e escreve uma folha de estilo que vira regra pra todo Reel novo.",
+   [
+    "list:A FOLHA DE ESTILO|transições;animações;efeitos de som;fontes"
+   ],
+   "Vira regra|pra todo Reel"
+  ],
+  [
+   "Passo quatro: manda o seu áudio ou só o tema, num prompt só.",
+   [
+    "chat:Faz um Reel com esse áudio no meu estilo|Pronto ✓ Prévia ao vivo liberada"
+   ],
+   "4. Um prompt|só"
+  ],
+  [
+   "Você vê a prévia ao vivo, ajusta a fonte ou o efeito, e manda renderizar.",
+   [
+    "term:$ render reel_01;✓ legenda pelo Whisper;✓ cortes pelo FFmpeg;✓ reel_01.mp4 pronto"
+   ],
+   "Prévia|e render"
+  ],
+  [
+   "Alerta honesto: no plano grátis, o limite da semana acaba rápido em projeto grande, e a voz do Edge TTS ainda soa robótica.",
+   [
+    "sticker:lupa.png|alerta honesto"
+   ],
+   "Alerta|honesto"
+  ],
+  [
+   "Mesmo assim: sem linha do tempo e sem edição manual, é um prompt e o Reel pronto.",
+   [
+    "prod2:real/antigravity-logo.png|Antigravity|real/edge-logo.png|Edge TTS"
+   ],
+   "Sem linha|do tempo"
+  ],
+  [
+   "Salva pra não perder, e me conta: qual Reel você faria primeiro?",
+   [
+    "icon:real/antigravity-og.png|Salva|pra não perder"
+   ],
+   "Salva|pra não perder"
+  ]
+ ],
+ "mascotes": [
+  "real/antigravity-logo.png",
+  "google/google-g.png",
+  "real/edge-logo.png"
+ ],
+ "chars": [
+  "real/antigravity-logo.png",
+  "real/ffmpeg-logo.png"
+ ],
+ "voz": {
+  "IA": "I A",
+  "Reels": "Ríls",
+  "Reel": "Ríl",
+  "Antigravity": "Ântigrávity",
+  "HyperFrames": "Ráiper Frêims",
+  "FFmpeg": "Éfe Éfe Émpeg",
+  "Whisper": "Uísper",
+  "Edge TTS": "Édge Tê Tê Ésse",
+  "Google": "Gúgol",
+  "prompt": "prômpt"
+ }
+}

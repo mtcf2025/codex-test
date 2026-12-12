@@ -1,0 +1,132 @@
+{
+ "falas": [
+  [
+   "O NotebookLM do Google transforma qualquer aula do YouTube em material de estudo completo, de graça.",
+   [
+    "prod:real/notebooklm.png|NotebookLM|grátis do Google"
+   ],
+   "Aula vira|material grátis"
+  ],
+  [
+   "Uma aula de vinte e cinco minutos, quase um episódio de série, vira infográfico, mapa mental, flashcards e apresentação.",
+   [
+    "num:25|minutos de aula|viram material de estudo completo|real/notebooklm-social.png"
+   ],
+   "25 minutos|viram 4 materiais"
+  ],
+  [
+   "Mas o mais forte não é o resumo: é a apresentação pronta, que encosta no Canva e no PowerPoint.",
+   [
+    "vs:montar slide na mão|apresentação pronta em PDF"
+   ],
+   "Não é o resumo|é a apresentação"
+  ],
+  [
+   "Passo um: pesquisa NotebookLM no Google, entra com a sua conta e clica em criar novo.",
+   [
+    "step:1|Cria um caderno novo"
+   ],
+   "1. Cria|um caderno"
+  ],
+  [
+   "Passo dois: em fontes, cola o link da aula do YouTube e clica em inserir.",
+   [
+    "chat:youtube.com/watch?v=aula-completa|Fonte adicionada ✓ Aula de 25 minutos"
+   ],
+   "2. Cola|o link"
+  ],
+  [
+   "Ele também aceita PDF, texto colado e arquivo do Google Drive.",
+   [
+    "list:FONTES QUE ELE ACEITA|link do YouTube;PDF;texto colado;Google Drive"
+   ],
+   "Aceita|quase tudo"
+  ],
+  [
+   "Passo três: no painel do lado, escolhe o que você quer que ele gere.",
+   [
+    "menu:Resumo em áudio;Mapa mental;Flashcards;Infográfico;Apresentação"
+   ],
+   "3. Escolhe|o formato"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "No infográfico, ele pega a aula inteira e resume numa arte só, pronta pra salvar.",
+   [
+    "artifact:Infográfico da aula|a aula inteira numa página"
+   ],
+   "A aula|numa arte"
+  ],
+  [
+   "Os flashcards fazem a pergunta, você toca e aparece a resposta, pra testar o que aprendeu.",
+   [
+    "check:1-2|Pergunta 1;Pergunta 2;Pergunta 3;Pergunta 4"
+   ],
+   "Pergunta|e resposta"
+  ],
+  [
+   "E o mapa mental organiza o conteúdo todo em galhos que você abre um por um.",
+   [
+    "nodes:Aula;Tema 1;Tema 2;Tema 3"
+   ],
+   "Mapa|mental"
+  ],
+  [
+   "O melhor fica pro fim: a apresentação completa e ilustrada, que você baixa em PDF ou em PowerPoint.",
+   [
+    "pic:real/notebooklm-learning.png|o NotebookLM montando o material"
+   ],
+   "Baixa em PDF|ou PowerPoint"
+  ],
+  [
+   "Alerta honesto: no plano grátis tem limite por dia de infográfico e apresentação, e vale conferir tudo, porque IA também erra.",
+   [
+    "sticker:lupa.png|alerta honesto"
+   ],
+   "Alerta|honesto"
+  ],
+  [
+   "Pra estudar, dar aula ou montar um treinamento no trabalho, é hoje a ferramenta de estudo mais completa de graça.",
+   [
+    "stamp:DE GRAÇA|lime"
+   ],
+   "Completa|e grátis"
+  ],
+  [
+   "Salva pra não perder, e me conta: qual aula você jogaria lá primeiro?",
+   [
+    "icon:real/notebooklm.png|Salva|pra não perder"
+   ],
+   "Salva|pra não perder"
+  ]
+ ],
+ "mascotes": [
+  "real/notebooklm.png",
+  "google/google-g.png",
+  "youtube.png"
+ ],
+ "chars": [
+  "real/notebooklm.png",
+  "google/google-g.png"
+ ],
+ "voz": {
+  "IA": "I A",
+  "Reels": "Ríls",
+  "Reel": "Ríl",
+  "NotebookLM": "Nôutbuk Éle Ême",
+  "YouTube": "Iutúbi",
+  "Google Drive": "Gúgol Dráiv",
+  "Google": "Gúgol",
+  "PowerPoint": "Páuer Póint",
+  "Canva": "Cânva",
+  "flashcards": "fléchcards",
+  "PDF": "Pê Dê Éfe"
+ }
+}

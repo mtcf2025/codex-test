@@ -1,0 +1,128 @@
+{
+ "falas": [
+  [
+   "O CapCut liberou modelos de trend com inteligência artificial de graça, e uma foto sua vira vídeo de trend.",
+   [
+    "prod:real/capcut-logo.png|CapCut|modelos de IA grátis"
+   ],
+   "Trend viral|de graça"
+  ],
+  [
+   "São três toques e uma foto, menos trabalho do que escolher um filtro no Instagram.",
+   [
+    "num:3|toques e uma foto|menos trabalho que escolher um filtro|real/capcut-og.jpg"
+   ],
+   "3 toques|e 1 foto"
+  ],
+  [
+   "Mas o pulo do gato não é o efeito: é a palavra que faz aparecer só os modelos grátis.",
+   [
+    "vs:caçar modelo pago|digitar a palavra Free"
+   ],
+   "O segredo|é uma palavra"
+  ],
+  [
+   "Passo um: abre o CapCut no celular e entra no AI Lab, o laboratório de inteligência artificial do app.",
+   [
+    "menu:Editar;Modelos;AI Lab"
+   ],
+   "1. Abre|o AI Lab"
+  ],
+  [
+   "Passo dois: no chat de IA, digita a palavra Free entre colchetes e envia.",
+   [
+    "chat:[Free]|Achei vários modelos grátis ✓"
+   ],
+   "2. Digita|Free"
+  ],
+  [
+   "Aparecem vários modelos de trend, todos gratuitos. Escolhe o que mais combina com você.",
+   [
+    "list:O QUE APARECE|vários modelos de trend;todos gratuitos;você escolhe um"
+   ],
+   "Escolhe|um modelo"
+  ],
+  [
+   "Passo três: seleciona a sua foto e espera a inteligência artificial criar o vídeo.",
+   [
+    "step:3|Foto e espera"
+   ],
+   "3. Escolhe|a foto"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Passo quatro: continua editando. Dá pra pedir pra IA melhorar a imagem e trocar a música, tudo no mesmo app.",
+   [
+    "prompt:PEDIDO À IA DO CAPCUT|Melhora a qualidade da imagem e troca a música por uma mais animada"
+   ],
+   "4. Ajusta|com IA"
+  ],
+  [
+   "Aí é só exportar e postar enquanto a trend ainda está quente.",
+   [
+    "term:✓ vídeo criado;✓ imagem melhorada;✓ música trocada;✓ pronto pra postar"
+   ],
+   "Exporta|e posta"
+  ],
+  [
+   "Por que isso funciona? Trend tem prazo de validade, e quem posta cedo pega o pico de alcance.",
+   [
+    "stamp:TREND TEM PRAZO|red"
+   ],
+   "Trend|tem prazo"
+  ],
+  [
+   "Alerta honesto: os modelos mudam rápido, alguns somem, e o resultado depende muito da qualidade da foto.",
+   [
+    "sticker:lupa.png|alerta honesto"
+   ],
+   "Alerta|honesto"
+  ],
+  [
+   "Então usa foto nítida, com o rosto de frente e luz boa: é isso que deixa o efeito bonito.",
+   [
+    "check:1-3|foto nítida;rosto de frente;luz boa;fundo limpo"
+   ],
+   "Foto boa|efeito bonito"
+  ],
+  [
+   "E se a trend pedir música, usa a sugerida pelo próprio app, que já vem no tempo certo do efeito.",
+   [
+    "choice:música qualquer|música sugerida pela trend"
+   ],
+   "Música|da trend"
+  ],
+  [
+   "Salva pra não perder a trend, e me conta: qual foto você vai testar primeiro?",
+   [
+    "icon:real/capcut-logo.png|Salva|pra não perder"
+   ],
+   "Salva|pra não perder"
+  ]
+ ],
+ "mascotes": [
+  "real/capcut-logo.png",
+  "real/capcut-og.jpg",
+  "instagram.png"
+ ],
+ "chars": [
+  "real/capcut-logo.png",
+  "real/capcut-og.jpg"
+ ],
+ "voz": {
+  "IA": "I A",
+  "Reels": "Ríls",
+  "Reel": "Ríl",
+  "CapCut": "Quépcât",
+  "AI Lab": "Ei Ái Léb",
+  "Free": "Fríi",
+  "Instagram": "Instagrâm"
+ }
+}

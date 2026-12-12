@@ -25,3 +25,11 @@ magnitude-icon.svg, magnitude-app.png, magnitude-machines.svg: github.com/magnit
 cpu-intel-i7.jpg: Wikimedia Commons File:2023 Intel Core i7 12700KF (3).jpg
 ssd-samsung-980pro.jpg: Wikimedia Commons File:Samsung 980 PRO PCIe 4.0 NVMe SSD 1TB-top PNr°0915.jpg
 notebook-schenker.jpg: Wikimedia Commons File:Schenker VIA14 Laptop asv2021-01.jpg
+12/12/2026 (Reels VPS 08h, 12h, 16h, 20h)
+antigravity-logo.png: Wikimedia Commons File:Google Antigravity Logo.svg · antigravity-og.png: antigravity.google/og/index.png (imagem oficial)
+blender-logo.png: Wikimedia Commons File:Logo Blender.svg · blender-tela.png: Wikimedia Commons File:Blender 2.80.png
+edge-logo.png: Wikimedia Commons File:Microsoft Edge logo (2019).svg · bytedance-logo.png: Wikimedia Commons File:ByteDance logo English.svg
+planta-baixa.jpg: Wikimedia Commons File:Typical apartment floor plan FOCSA Building.jpeg
+higgsfield-og.jpg: higgsfield.ai (og:image oficial)
+notebooklm-social.png, notebooklm-learning.png: blog.google/technology/google-labs/notebooklm-student-features (imagens oficiais)
+capcut-og.jpg: capcut.com (og:image oficial) · capcut-logo.png: biblioteca (Wikimedia, logo oficial) · google-g.png: biblioteca (logo oficial do Google)
