@@ -102,7 +102,7 @@
   [
    "Salva pra não perder, e me conta: qual aula você jogaria lá primeiro?",
    [
-    "icon:real/notebooklm.png|Salva|pra não perder"
+    "icon:real/notebooklm-social.png|Salva|pra não perder"
    ],
    "Salva|pra não perder"
   ]
@@ -113,8 +113,8 @@
   "youtube.png"
  ],
  "chars": [
-  "real/notebooklm.png",
-  "google/google-g.png"
+  "google/google-g.png",
+  "real/notebooklm-social.png"
  ],
  "voz": {
   "IA": "I A",
