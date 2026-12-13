@@ -17,9 +17,9 @@ else:
 GAPS = float(os.environ.get("GAP", "0.22")); FADE = float(os.environ.get("FADE", "0"))
 def apara(a, sr):
     if not FADE: return a
-    x = a[0].abs(); thr = max(float(x.max()) * 0.02, 1e-4); idx = (x > thr).nonzero()
+    x = a[0].abs(); thr = max(float(x.max()) * 0.005, 1e-4); idx = (x > thr).nonzero()
     if len(idx):
-        i0 = max(0, int(idx[0]) - int(sr * 0.03)); i1 = min(a.shape[1], int(idx[-1]) + int(sr * 0.06)); a = a[:, i0:i1].clone()
+        i0 = max(0, int(idx[0]) - int(sr * 0.12)); i1 = min(a.shape[1], int(idx[-1]) + int(sr * 0.06)); a = a[:, i0:i1].clone()
     n = min(int(sr * FADE), a.shape[1] // 4)
     if n > 0:
         r = torch.linspace(0, 1, n); a[0, :n] *= r; a[0, -n:] *= r.flip(0)
