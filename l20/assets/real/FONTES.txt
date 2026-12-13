@@ -33,3 +33,7 @@ planta-baixa.jpg: Wikimedia Commons File:Typical apartment floor plan FOCSA Buil
 higgsfield-og.jpg: higgsfield.ai (og:image oficial)
 notebooklm-social.png, notebooklm-learning.png: blog.google/technology/google-labs/notebooklm-student-features (imagens oficiais)
 capcut-og.jpg: capcut.com (og:image oficial) · capcut-logo.png: biblioteca (Wikimedia, logo oficial) · google-g.png: biblioteca (logo oficial do Google)
+13/12/2026 terminal-mac-og.png: https://opengraph.githubassets.com/1/govijr/terminal-mac (GitHub govijr/terminal-mac, MIT)
+13/12/2026 apple-logo.png: Wikimedia Commons File:Apple_logo_black.svg
+13/12/2026 macbook-air.jpg: Wikimedia Commons File:MacBook Air (A2681) front.jpg
+13/12/2026 perplexity-logo.png: Wikimedia Commons File:Perplexity AI logo.svg

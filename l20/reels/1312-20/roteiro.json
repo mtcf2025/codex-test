@@ -1,0 +1,132 @@
+{
+ "falas": [
+  [
+   "A IA não é fraca: você é que está usando a ferramenta errada pra cada tarefa.",
+   [
+    "prod2:real/openai-logo.png|ChatGPT|claude.png|Claude"
+   ],
+   "IA fraca?|Ferramenta errada"
+  ],
+  [
+   "A mesma tarefa em três IAs diferentes dá três resultados completamente diferentes.",
+   [
+    "num:3|IAs, 3 resultados|a mesma tarefa, nota diferente|real/gemini_logo.png"
+   ],
+   "1 tarefa|3 resultados"
+  ],
+  [
+   "Só que quase todo mundo testa uma só, acha mediano e conclui que IA não presta.",
+   [
+    "vs:testar uma e desistir|escolher pela tarefa"
+   ],
+   "Testou uma|e desistiu"
+  ],
+  [
+   "Pra escolher certo, faz três perguntas antes de abrir qualquer IA.",
+   [
+    "check:1-3|O que eu vou entregar?;Preciso de fonte?;Quanto posso pagar?"
+   ],
+   "3 perguntas|antes"
+  ],
+  [
+   "Pergunta um: o que eu vou entregar? Texto, imagem, vídeo ou site, cada um tem a sua campeã.",
+   [
+    "slots:CADA ENTREGA TEM A SUA|Texto: Claude;Imagem: Gemini;Vídeo: CapCut;Site: Antigravity"
+   ],
+   "1. O que|vou entregar"
+  ],
+  [
+   "Texto com cara de gente? Claude. Imagem e capa? Nano Banana, dentro do Gemini.",
+   [
+    "prod:real/nb3-gemini.png|Nano Banana|imagem e capa"
+   ],
+   "Cada uma|no seu lugar"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Pergunta dois: preciso de fonte confiável? Então usa o NotebookLM, que só responde com o material que você deu.",
+   [
+    "prod:real/notebooklm.png|NotebookLM|só usa a sua fonte"
+   ],
+   "2. Preciso|de fonte?"
+  ],
+  [
+   "Pergunta três: quanto eu posso pagar? Começa sempre pelo plano grátis e só paga quando o limite travar o seu trabalho.",
+   [
+    "choice:assinar tudo de cara|começar no grátis"
+   ],
+   "3. Quanto|posso pagar?"
+  ],
+  [
+   "O erro clássico é pedir vídeo pro ChatGPT e texto pro gerador de imagem, e depois culpar a IA.",
+   [
+    "stamp:ERRO CLÁSSICO|red"
+   ],
+   "Erro|clássico"
+  ],
+  [
+   "Faz o teste hoje: pega a pior tarefa da sua semana e passa ela pelas três perguntas.",
+   [
+    "list:TESTE DE HOJE|pior tarefa da semana;as 3 perguntas;a IA certa"
+   ],
+   "Teste|de hoje"
+  ],
+  [
+   "Alerta honesto: ferramenta certa não salva pedido ruim. Explica o contexto, o público e o formato que você quer.",
+   [
+    "sticker:lupa.png|alerta honesto"
+   ],
+   "Alerta|honesto"
+  ],
+  [
+   "Mas, com a ferramenta certa, o mesmo pedido sai muito melhor já na primeira tentativa.",
+   [
+    "nodes:Tarefa;3 perguntas;IA certa;Resultado"
+   ],
+   "Primeira|tentativa"
+  ],
+  [
+   "Salva pra não perder, e me conta: qual IA você acha fraca hoje?",
+   [
+    "icon:real/notebooklm.png|Salva|pra não perder"
+   ],
+   "Salva|pra não perder"
+  ]
+ ],
+ "mascotes": [
+  "real/openai-logo.png",
+  "claude.png",
+  "real/gemini_logo.png"
+ ],
+ "chars": [
+  "claude.png",
+  "real/gemini_icon.png",
+  "real/notebooklm.png"
+ ],
+ "voz": {
+  "Claude Code": "Clóde Côude",
+  "Claude": "Clóde",
+  "ChatGPT": "Chat GPT",
+  "Gemini": "Gêmini",
+  "NotebookLM": "Nôutbuk L M",
+  "CapCut": "Quépcât",
+  "ElevenLabs": "Ilévem Labs",
+  "Antigravity": "Ântigrávity",
+  "Perplexity": "Perpléxity",
+  "Nano Banana": "Náno Banâna",
+  "Google": "Gúgol",
+  "Instagram": "Instagrâm",
+  "prompt": "prômpt",
+  "IAs": "I Ás",
+  "IA": "I A",
+  "Reels": "Ríls",
+  "Reel": "Ríl"
+ }
+}

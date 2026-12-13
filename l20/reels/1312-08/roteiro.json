@@ -1,0 +1,132 @@
+{
+ "falas": [
+  [
+   "As melhores IAs de graça de dezembro, separadas por tarefa de quem produz conteúdo.",
+   [
+    "prod2:claude.png|Claude|real/gemini_logo.png|Gemini"
+   ],
+   "IAs de graça|por tarefa"
+  ],
+  [
+   "São seis tarefas, e pra cada uma três opções de graça: a boa, a ótima e a que eu uso.",
+   [
+    "num:6|tarefas, 3 opções grátis|zero real na conta|real/openai-logo.png"
+   ],
+   "6 tarefas|3 opções"
+  ],
+  [
+   "Mas o erro não é escolher IA ruim: é usar a mesma IA pra tudo.",
+   [
+    "vs:uma IA pra tudo|a IA certa pra cada tarefa"
+   ],
+   "O erro|é outro"
+  ],
+  [
+   "Pra escrever roteiro e legenda: o ChatGPT é bom, o Gemini é ótimo, mas o Claude escreve mais parecido com gente.",
+   [
+    "slots:PRA ESCREVER|ChatGPT: bom;Gemini: ótimo;Claude: a que eu uso"
+   ],
+   "1. Pra|escrever"
+  ],
+  [
+   "Pra pesquisar um assunto: o Perplexity é bom, o Gemini é ótimo, e o NotebookLM é o melhor, porque só responde com a fonte que você deu.",
+   [
+    "list:PRA PESQUISAR|Perplexity: bom;Gemini: ótimo;NotebookLM: o melhor"
+   ],
+   "2. Pra|pesquisar"
+  ],
+  [
+   "Pra imagem e capa: o Nano Banana, dentro do Gemini, faz de graça o que antes custava um designer.",
+   [
+    "prod:real/nb3-gemini.png|Nano Banana|dentro do Gemini"
+   ],
+   "3. Imagem|e capa"
+  ],
+  [
+   "Pra editar vídeo: o CapCut, com cortes e modelos de IA no plano grátis.",
+   [
+    "pic:real/capcut-og.jpg|o CapCut no plano grátis"
+   ],
+   "4. Pra|editar vídeo"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Pra voz: o ElevenLabs tem plano grátis todo mês, e dá pra narrar um Reel inteiro sem gravar nada.",
+   [
+    "prod:real/elevenlabs.png|ElevenLabs|plano grátis mensal"
+   ],
+   "5. Pra|narrar"
+  ],
+  [
+   "Pra montar automação e site: o Antigravity do Google tem plano grátis e escreve o código por você.",
+   [
+    "prod:real/antigravity-logo.png|Antigravity|plano grátis"
+   ],
+   "6. Automação|e site"
+  ],
+  [
+   "Resumo da mesa: Claude escreve, NotebookLM pesquisa, Gemini faz a imagem, CapCut edita, ElevenLabs narra e Antigravity automatiza.",
+   [
+    "nodes:Claude;NotebookLM;Gemini;CapCut;ElevenLabs;Antigravity"
+   ],
+   "A mesa|completa"
+  ],
+  [
+   "Alerta honesto: todo plano grátis tem limite por dia, então usa cada uma só no que ela faz melhor.",
+   [
+    "sticker:lupa.png|alerta honesto"
+   ],
+   "Alerta|honesto"
+  ],
+  [
+   "E se o limite acabar no meio do trabalho, troca pela segunda opção da lista, que também é de graça.",
+   [
+    "choice:esperar o limite voltar|usar a segunda da lista"
+   ],
+   "Acabou|o limite?"
+  ],
+  [
+   "Salva pra não perder, e me conta: qual dessas você ainda não usa?",
+   [
+    "icon:claude.png|Salva|pra não perder"
+   ],
+   "Salva|pra não perder"
+  ]
+ ],
+ "mascotes": [
+  "claude.png",
+  "real/gemini_logo.png",
+  "real/openai-logo.png"
+ ],
+ "chars": [
+  "claude.png",
+  "real/gemini_icon.png",
+  "real/capcut-logo.png"
+ ],
+ "voz": {
+  "Claude Code": "Clóde Côude",
+  "Claude": "Clóde",
+  "ChatGPT": "Chat GPT",
+  "Gemini": "Gêmini",
+  "NotebookLM": "Nôutbuk L M",
+  "CapCut": "Quépcât",
+  "ElevenLabs": "Ilévem Labs",
+  "Antigravity": "Ântigrávity",
+  "Perplexity": "Perpléxity",
+  "Nano Banana": "Náno Banâna",
+  "Google": "Gúgol",
+  "Instagram": "Instagrâm",
+  "prompt": "prômpt",
+  "IAs": "I Ás",
+  "IA": "I A",
+  "Reels": "Ríls",
+  "Reel": "Ríl"
+ }
+}

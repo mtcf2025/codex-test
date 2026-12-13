@@ -1,0 +1,132 @@
+{
+ "falas": [
+  [
+   "O Instagram mostra o seu Reel pra mais de um milhão de pessoas quando você copia a estrutura certa.",
+   [
+    "prod:instagram.png|Instagram|método do viral"
+   ],
+   "1 milhão|de views"
+  ],
+  [
+   "Um milhão de views é mais gente do que doze Maracanãs lotados, e o método tem só quatro passos.",
+   [
+    "num:1 mi|de views|mais que 12 Maracanãs lotados|instagram.png"
+   ],
+   "12 Maracanãs|lotados"
+  ],
+  [
+   "Só que o segredo não é copiar o vídeo: é copiar a estrutura dele.",
+   [
+    "vs:copiar o vídeo|copiar a estrutura"
+   ],
+   "O segredo|é a estrutura"
+  ],
+  [
+   "Passo um: pesquisa no Instagram uma palavra do seu nicho ou uma dor do seu cliente.",
+   [
+    "step:1|Pesquisa o nicho"
+   ],
+   "1. Pesquisa|o nicho"
+  ],
+  [
+   "Passo dois: escolhe um Reel com mais de um milhão de views e baixa o vídeo.",
+   [
+    "check:1-3|mais de 1 milhão de views;postado há pouco tempo;assunto do seu nicho"
+   ],
+   "2. Escolhe|o viral"
+  ],
+  [
+   "Passo três: sobe o vídeo no Gemini, que assiste o Reel inteiro de graça e escreve tudo o que acontece na tela.",
+   [
+    "prod:real/gemini_logo.png|Gemini|assiste o vídeo de graça"
+   ],
+   "3. O Gemini|assiste"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Passo quatro: cola o prompt analisador no Claude, junto com o que o Gemini viu.",
+   [
+    "prompt:PROMPT ANALISADOR|Analisa esse Reel: gancho, promessa, passos, ritmo e CTA. Depois escreve um roteiro igual sobre o meu tema"
+   ],
+   "4. Prompt|analisador"
+  ],
+  [
+   "Ele separa o gancho, a promessa, os passos e a chamada final, segundo por segundo.",
+   [
+    "list:O QUE ELE SEPARA|gancho;promessa;passos;chamada final"
+   ],
+   "Segundo|por segundo"
+  ],
+  [
+   "E devolve um roteiro novo, com a mesma estrutura que já viralizou, só que sobre o seu assunto.",
+   [
+    "chat:Escreve um roteiro igual sobre o meu tema|Pronto ✓ gancho, 3 passos e CTA"
+   ],
+   "Roteiro|novo"
+  ],
+  [
+   "Alerta honesto: estrutura copiada não garante viral. Se o seu tema não interessa, nenhum gancho salva.",
+   [
+    "sticker:lupa.png|alerta honesto"
+   ],
+   "Alerta|honesto"
+  ],
+  [
+   "E nunca copia a fala nem o vídeo do outro criador: muda o assunto, o exemplo e põe a sua voz.",
+   [
+    "stamp:SÓ A ESTRUTURA|lime"
+   ],
+   "Só a|estrutura"
+  ],
+  [
+   "Faz isso com três virais por semana e você para de postar no escuro.",
+   [
+    "nodes:Viral;Gemini;Claude;Seu Reel"
+   ],
+   "3 virais|por semana"
+  ],
+  [
+   "Salva pra não perder, e me conta: qual é o seu nicho?",
+   [
+    "icon:real/gemini_logo.png|Salva|pra não perder"
+   ],
+   "Salva|pra não perder"
+  ]
+ ],
+ "mascotes": [
+  "instagram.png",
+  "real/gemini_logo.png",
+  "claude.png"
+ ],
+ "chars": [
+  "instagram.png",
+  "real/gemini_icon.png",
+  "claude.png"
+ ],
+ "voz": {
+  "Claude Code": "Clóde Côude",
+  "Claude": "Clóde",
+  "ChatGPT": "Chat GPT",
+  "Gemini": "Gêmini",
+  "NotebookLM": "Nôutbuk L M",
+  "CapCut": "Quépcât",
+  "ElevenLabs": "Ilévem Labs",
+  "Antigravity": "Ântigrávity",
+  "Perplexity": "Perpléxity",
+  "Nano Banana": "Náno Banâna",
+  "Google": "Gúgol",
+  "Instagram": "Instagrâm",
+  "prompt": "prômpt",
+  "IAs": "I Ás",
+  "IA": "I A",
+  "Reels": "Ríls",
+  "Reel": "Ríl"
+ }
+}
