@@ -7,7 +7,7 @@ mkdir -p $W; cd $W; rm -f $W/reel.mp4 $W/folha.jpg $W/log.txt; exec > >(tee -a $
 ( $PY -m playwright install-deps chromium > /tmp/deps.log 2>&1; echo deps-ok >> /tmp/deps.log ) &
 # 13/12/2026: voz do Manel, versão mais recente (regra 12/12): prompt voz-manel-bruta-curta.pt do volume voz-botafogo. VOZ=helio volta à antiga.
 RB=/workspace/piloto/ref-bruta
-if [ "${VOZ:-manel}" = manel ] && [ -f $RB/voz-manel-bruta-curta.pt ]; then cp $RB/ref-bruta-curta.wav $W/ref.wav; RT=$RB/ref-text-curta.txt; export VOZ_PT=$RB/voz-manel-bruta-curta.pt GAP=0.25 FADE=0.04; SP=${SPEED:-1.1}; echo "voz: manel bruta-curta"
+if [ "${VOZ:-manel}" = manel ] && [ -f $RB/voz-manel-bruta-curta.pt ]; then ffmpeg -loglevel error -y -i $RB/ref-bruta-curta.wav -af apad=pad_dur=0.4 -ac 1 $W/ref.wav; RT=$RB/ref-text-curta.txt; export GAP=0.25 FADE=0.04;  # 13/12: o .pt sem silêncio no fim fazia o modelo engolir o começo de cada fala; referência + 0,4 s de silêncio resolve SP=${SPEED:-1.1}; echo "voz: manel bruta-curta"
 else ffmpeg -loglevel error -y -i $R/vozes/helio-15s.mp3 -ac 1 -ar 24000 $W/ref.wav; RT=$R/vozes/helio-15s.txt; SP=${SPEED:-1.2}; echo "voz: helio"; fi
 [ -f $W/voz/segs.json ] || SPEED=$SP $PY $V/tts.py $W/ref.wav $RT $D/falas.json $W/voz
 T1=$(date +%s); echo "voz $((T1-T0)) s"
