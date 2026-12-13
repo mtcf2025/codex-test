@@ -10,7 +10,7 @@
   [
    "Um milhão de views é mais gente do que doze Maracanãs lotados, e o método tem só quatro passos.",
    [
-    "num:1 mi|de views|mais que 12 Maracanãs lotados|instagram.png"
+    "num:1|milhão de views|mais que 12 Maracanãs lotados|instagram.png"
    ],
    "12 Maracanãs|lotados"
   ],
@@ -31,7 +31,7 @@
   [
    "Passo dois: escolhe um Reel com mais de um milhão de views e baixa o vídeo.",
    [
-    "check:1-3|mais de 1 milhão de views;postado há pouco tempo;assunto do seu nicho"
+    "slots:O VIRAL CERTO|mais de 1 milhão de views;postado há pouco tempo;do seu nicho"
    ],
    "2. Escolhe|o viral"
   ],
