@@ -102,12 +102,12 @@
  ],
  "mascotes": [
   "claude.png",
-  "real/apple-logo.png",
+  "real/apple-logo-cinza.png",
   "github.png"
  ],
  "chars": [
   "claude.png",
-  "real/apple-logo.png"
+  "real/apple-logo-cinza.png"
  ],
  "voz": {
   "Terminal Mac": "Términal Méc",

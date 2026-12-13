@@ -37,3 +37,4 @@ capcut-og.jpg: capcut.com (og:image oficial) · capcut-logo.png: biblioteca (Wik
 13/12/2026 apple-logo.png: Wikimedia Commons File:Apple_logo_black.svg
 13/12/2026 macbook-air.jpg: Wikimedia Commons File:MacBook Air (A2681) front.jpg
 13/12/2026 perplexity-logo.png: Wikimedia Commons File:Perplexity AI logo.svg
+13/12/2026 apple-logo-cinza.png: apple-logo.png recolorido em cinza (visível no fundo escuro)
