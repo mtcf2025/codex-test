@@ -65,7 +65,7 @@
    "Segundo|por segundo"
   ],
   [
-   "E devolve um roteiro novo, com a mesma estrutura que já viralizou, só que sobre o seu assunto.",
+   "No fim, ele devolve um roteiro novo, com a mesma estrutura que já viralizou, só que sobre o seu assunto.",
    [
     "chat:Escreve um roteiro igual sobre o meu tema|Pronto ✓ gancho, 3 passos e CTA"
    ],
@@ -79,7 +79,7 @@
    "Alerta|honesto"
   ],
   [
-   "E nunca copia a fala nem o vídeo do outro criador: muda o assunto, o exemplo e põe a sua voz.",
+   "Nunca copia a fala nem o vídeo do outro criador: muda o assunto, o exemplo e põe a sua voz.",
    [
     "stamp:SÓ A ESTRUTURA|lime"
    ],

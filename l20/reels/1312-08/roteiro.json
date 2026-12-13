@@ -72,7 +72,7 @@
    "6. Automação|e site"
   ],
   [
-   "Resumo da mesa: Claude escreve, NotebookLM pesquisa, Gemini faz a imagem, CapCut edita, ElevenLabs narra e Antigravity automatiza.",
+   "Resumo: Claude escreve, NotebookLM pesquisa, Gemini desenha, CapCut edita, ElevenLabs narra e Antigravity automatiza.",
    [
     "nodes:Claude;NotebookLM;Gemini;CapCut;ElevenLabs;Antigravity"
    ],
@@ -86,7 +86,7 @@
    "Alerta|honesto"
   ],
   [
-   "E se o limite acabar no meio do trabalho, troca pela segunda opção da lista, que também é de graça.",
+   "Se o limite acabar no meio do trabalho, troca pela segunda opção da lista, que também é de graça.",
    [
     "choice:esperar o limite voltar|usar a segunda da lista"
    ],

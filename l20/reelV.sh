@@ -2,11 +2,14 @@
 # Reel vertical do motor v2 no pod: voz Helio 1.2 + render 1080x1920 + mux. Uso: bash reelV.sh reels/DDMM
 set -e
 T0=$(date +%s); V=$(cd "$(dirname "$0")" && pwd); R=$V/..; PY=/workspace/venv/bin/python
-D=$V/$1; W=/workspace/reel_$(basename $1)
+D=$V/$1; W=${OUT:-/workspace}/reel_$(basename $1)
 mkdir -p $W; cd $W; rm -f $W/reel.mp4 $W/folha.jpg $W/log.txt; exec > >(tee -a $W/log.txt) 2>&1
 ( $PY -m playwright install-deps chromium > /tmp/deps.log 2>&1; echo deps-ok >> /tmp/deps.log ) &
-ffmpeg -loglevel error -y -i $R/vozes/helio-15s.mp3 -ac 1 -ar 24000 $W/ref.wav
-[ -f $W/voz/segs.json ] || SPEED=1.2 $PY $V/tts.py $W/ref.wav $R/vozes/helio-15s.txt $D/falas.json $W/voz
+# 13/12/2026: voz do Manel, versão mais recente (regra 12/12): prompt voz-manel-bruta-curta.pt do volume voz-botafogo. VOZ=helio volta à antiga.
+RB=/workspace/piloto/ref-bruta
+if [ "${VOZ:-manel}" = manel ] && [ -f $RB/voz-manel-bruta-curta.pt ]; then cp $RB/ref-bruta-curta.wav $W/ref.wav; RT=$RB/ref-text-curta.txt; export VOZ_PT=$RB/voz-manel-bruta-curta.pt GAP=0.25 FADE=0.04; SP=${SPEED:-1.1}; echo "voz: manel bruta-curta"
+else ffmpeg -loglevel error -y -i $R/vozes/helio-15s.mp3 -ac 1 -ar 24000 $W/ref.wav; RT=$R/vozes/helio-15s.txt; SP=${SPEED:-1.2}; echo "voz: helio"; fi
+[ -f $W/voz/segs.json ] || SPEED=$SP $PY $V/tts.py $W/ref.wav $RT $D/falas.json $W/voz
 T1=$(date +%s); echo "voz $((T1-T0)) s"
 while ! grep -q deps-ok /tmp/deps.log; do sleep 2; done
 export PLAYWRIGHT_BROWSERS_PATH=/workspace/ms-playwright
