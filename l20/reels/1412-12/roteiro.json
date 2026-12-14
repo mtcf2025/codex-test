@@ -38,7 +38,7 @@
   [
    "Código dois: older_than:1y. Aparecem todos os e-mails com mais de um ano.",
    [
-    "prompt:NA BUSCA DO GMAIL|older_than:1y"
+    "term:$ older_than:1y;✓ só e-mail com mais de 1 ano"
    ],
    "Código 2|mais de 1 ano"
   ],
