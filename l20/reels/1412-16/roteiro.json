@@ -1,0 +1,142 @@
+{
+ "falas": [
+  [
+   "O Claude Code agora roda de graça no seu PC, sem assinatura, com um programa chamado Strata.",
+   [
+    "prod:real/strata-og.png|Strata|grátis e código aberto"
+   ],
+   "Claude Code|sem assinatura"
+  ],
+  [
+   "O Strata já passou de sessenta mil estrelas no GitHub, mais que muito app famoso que você usa todo dia.",
+   [
+    "num:63|mil estrelas|no GitHub|real/github-cat.png"
+   ],
+   "63 mil|estrelas"
+  ],
+  [
+   "Só que o cérebro não é o Claude: é um modelo gigante da Qwen, rodando numa placa de vídeo comum de doze gigas.",
+   [
+    "vs:Claude na nuvem, pago|Qwen no seu PC, grátis"
+   ],
+   "O cérebro|é outro"
+  ],
+  [
+   "O truque: esse modelo é feito de milhares de pequenos especialistas, e só alguns trabalham em cada palavra.",
+   [
+    "nodes:Sua pergunta;Especialista A;Especialista B;Especialista C"
+   ],
+   "Milhares de|especialistas"
+  ],
+  [
+   "Então o Strata deixa os mais usados na placa de vídeo, o resto na memória RAM, e os dois trabalham juntos.",
+   [
+    "slots:ONDE FICA CADA PARTE|mais usados: placa de vídeo;o resto: memória RAM;tabela: SSD"
+   ],
+   "Placa|+ RAM"
+  ],
+  [
+   "Passo um: instala com um comando só, no Windows, no Linux ou no Mac.",
+   [
+    "term:$ sh install.sh;✓ baixou o motor da sua placa;✓ pronto"
+   ],
+   "1. Um|comando"
+  ],
+  [
+   "Passo dois: escolhe o pacote do tamanho da sua placa. Pra doze gigas, é o Compact.",
+   [
+    "menu:Compact · 12 GB;Balanced · 24 GB;Ultra · 32 GB"
+   ],
+   "2. Escolhe|o pacote"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Passo três: roda strata launch, e ele abre o Claude Code ligado no modelo do seu PC.",
+   [
+    "prompt:NO TERMINAL|strata launch"
+   ],
+   "3. Liga no|Claude Code"
+  ],
+  [
+   "Pronto: você pede código no Claude Code, e quem responde é a sua máquina, sem conta e sem mensalidade.",
+   [
+    "chat:Cria uma página de vendas simples|Pronto ✓ feito no seu PC, sem assinatura"
+   ],
+   "Tudo|local"
+  ],
+  [
+   "Funciona em placa da NVIDIA, da AMD, da Intel e nos Macs da Apple.",
+   [
+    "list:FUNCIONA EM|NVIDIA;AMD;Intel;Mac com chip Apple"
+   ],
+   "Qualquer|placa"
+  ],
+  [
+   "Alerta honesto: precisa de bastante memória. Pra versão de programação, uns trinta e dois gigas de RAM.",
+   [
+    "sticker:lupa.png|alerta honesto"
+   ],
+   "32 GB|de RAM"
+  ],
+  [
+   "E não espera a mesma inteligência do Claude pago: é um bom modelo aberto, mas é outro cérebro.",
+   [
+    "stamp:NÃO É O CLAUDE|red"
+   ],
+   "Outro|cérebro"
+  ],
+  [
+   "Mesmo assim, pra estudar e programar sem gastar nada, o custo é o melhor que existe: zero.",
+   [
+    "choice:pagar assinatura todo mês|rodar grátis no seu PC"
+   ],
+   "Custo|zero"
+  ],
+  [
+   "Salva pra não perder, e me conta: a sua placa de vídeo tem quantos gigas?",
+   [
+    "icon:real/strata-og.png|Salva|pra não perder"
+   ],
+   "Salva|pra não perder"
+  ]
+ ],
+ "mascotes": [
+  "real/qwen.png",
+  "github.png",
+  "real/nvidia-logo.svg"
+ ],
+ "chars": [
+  "real/qwen.png",
+  "real/strata-lockup.svg"
+ ],
+ "voz": {
+  "strata launch": "strâta lóntch",
+  "Strata": "Strâta",
+  "Qwen": "Kuén",
+  "NVIDIA": "En Vídia",
+  "AMD": "A ême dê",
+  "Intel": "Íntel",
+  "Windows": "Uíndous",
+  "Linux": "Línux",
+  "Macs": "Mécs",
+  "Mac": "Méc",
+  "Apple": "Épou",
+  "Compact": "Cômpéct",
+  "RAM": "Râm",
+  "PC": "pê cê",
+  "Claude Code": "Clóde Côude",
+  "Claude": "Clóde",
+  "GitHub": "Guít Râb",
+  "Google": "Gúgol",
+  "ChatGPT": "Chat GPT",
+  "Gemini": "Gêmini",
+  "IA": "I A"
+ }
+}

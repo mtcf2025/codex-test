@@ -1,0 +1,128 @@
+{
+ "falas": [
+  [
+   "Se o seu Gmail está mostrando armazenamento lotado, esquece o Google One: são só três códigos.",
+   [
+    "prod:real/gmail-logo.svg|Gmail|armazenamento lotado"
+   ],
+   "Gmail|lotado?"
+  ],
+  [
+   "Toda conta do Google ganha quinze gigas de graça, umas três mil fotos de celular, divididos entre Gmail, Drive e Fotos.",
+   [
+    "num:15|GB grátis|Gmail + Drive + Fotos|real/gmail-logo.svg"
+   ],
+   "15 GB|pra tudo"
+  ],
+  [
+   "Só que quando lota, o problema não é só espaço: você para de receber e-mail.",
+   [
+    "vs:espaço cheio|e-mail parado"
+   ],
+   "Para de|receber"
+  ],
+  [
+   "E não precisa de aplicativo nenhum: é a própria barra de busca do Gmail.",
+   [
+    "icon:real/gmail-logo.svg|Barra de busca|do próprio Gmail"
+   ],
+   "Só a|busca"
+  ],
+  [
+   "Código um: digita unsubscribe na busca. Aparecem as newsletters e as promoções. Seleciona tudo e apaga.",
+   [
+    "step:1|unsubscribe"
+   ],
+   "Código 1|unsubscribe"
+  ],
+  [
+   "Código dois: older_than:1y. Aparecem todos os e-mails com mais de um ano.",
+   [
+    "prompt:NA BUSCA DO GMAIL|older_than:1y"
+   ],
+   "Código 2|mais de 1 ano"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Código três: has:attachment larger:10M. São os e-mails com anexo acima de dez megas, os que mais pesam.",
+   [
+    "term:$ has:attachment larger:10M;✓ só anexo acima de 10 MB"
+   ],
+   "Código 3|anexo pesado"
+  ],
+  [
+   "Em cada um: seleciona, confere se não tem nada importante, e apaga.",
+   [
+    "check:1-3|Seleciona;Confere;Apaga"
+   ],
+   "Confere|e apaga"
+  ],
+  [
+   "Agora o passo que quase todo mundo esquece: abre a lixeira e clica em esvaziar.",
+   [
+    "stamp:ESVAZIA A LIXEIRA|red"
+   ],
+   "Esvazia a|lixeira"
+  ],
+  [
+   "Sem isso, o espaço só volta depois de trinta dias, quando o Gmail limpa a lixeira sozinho.",
+   [
+    "sticker:calendario.png|30 dias na lixeira"
+   ],
+   "Senão|30 dias"
+  ],
+  [
+   "E no Drive e no Google Fotos também dá pra ver o que mais pesa e liberar o resto.",
+   [
+    "prod2:real/drive-logo.svg|Drive|real/fotos-logo.svg|Fotos"
+   ],
+   "Drive e|Fotos"
+  ],
+  [
+   "Alerta honesto: apagou da lixeira, não volta mais. Então olha antes de esvaziar.",
+   [
+    "sticker:lupa.png|alerta honesto"
+   ],
+   "Não|volta"
+  ],
+  [
+   "Salva pra não perder, e me conta: quantos gigas você liberou?",
+   [
+    "choice:pagar mais espaço|limpar com 3 códigos"
+   ],
+   "Salva|pra não perder"
+  ]
+ ],
+ "mascotes": [
+  "real/gmail-logo.svg",
+  "real/drive-logo.svg",
+  "real/fotos-logo.svg"
+ ],
+ "chars": [
+  "real/gmail-logo.svg",
+  "real/drive-logo.svg"
+ ],
+ "voz": {
+  "older_than:1y": "ólder ândersscór dén, dois pontos, um uai",
+  "has:attachment larger:10M": "rés, dois pontos, atétchment, espaço, lárger, dois pontos, dez ême",
+  "Google One": "Gúgol Uân",
+  "unsubscribe": "ânsabscráib",
+  "Gmail": "Djêimeil",
+  "Drive": "Dráive",
+  "newsletters": "niúslétters",
+  "Claude Code": "Clóde Côude",
+  "Claude": "Clóde",
+  "GitHub": "Guít Râb",
+  "Google": "Gúgol",
+  "ChatGPT": "Chat GPT",
+  "Gemini": "Gêmini",
+  "IA": "I A"
+ }
+}

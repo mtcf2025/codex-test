@@ -38,3 +38,10 @@ capcut-og.jpg: capcut.com (og:image oficial) · capcut-logo.png: biblioteca (Wik
 13/12/2026 macbook-air.jpg: Wikimedia Commons File:MacBook Air (A2681) front.jpg
 13/12/2026 perplexity-logo.png: Wikimedia Commons File:Perplexity AI logo.svg
 13/12/2026 apple-logo-cinza.png: apple-logo.png recolorido em cinza (visível no fundo escuro)
+14/12/2026 ultron-banner.png: https://github.com/codeWithNitish01/OpenUltron (assets/ultron-banner.png, Apache 2.0)
+14/12/2026 ultron-og.png: https://opengraph.githubassets.com/1/codeWithNitish01/OpenUltron
+14/12/2026 openjarvis-og.png: https://opengraph.githubassets.com/1/open-jarvis/OpenJarvis (Stanford)
+14/12/2026 strata-og.png: https://opengraph.githubassets.com/1/Niko1221/Strata (MIT, 63 mil estrelas em 14/12)
+14/12/2026 strata-lockup.svg: github.com/Niko1221/Strata app/host/public/brand/strata-lockup-light.svg
+14/12/2026 ollama.png: https://github.com/ollama.png
+14/12/2026 nvidia-logo.svg, stanford-logo.svg, gmail-logo.svg, drive-logo.svg, fotos-logo.svg, windows-logo.svg, chatgpt-logo.svg: Wikimedia Commons (Special:FilePath)
