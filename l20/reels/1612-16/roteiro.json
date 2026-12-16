@@ -1,0 +1,138 @@
+{
+ "falas": [
+  [
+   "O Claude Code no Windows ficou quase duas vezes mais rápido com uma ferramenta grátis chamada fastsh.",
+   [
+    "prod:real/fastsh-og.png|fastsh|grátis e código aberto"
+   ],
+   "fastsh|grátis"
+  ],
+  [
+   "No teste do criador, a mesma tarefa caiu de quarenta e três pra vinte e dois centavos de dólar: quase metade da conta.",
+   [
+    "num:48|% mais barato|43 → 22 centavos por tarefa|real/github-cat.png"
+   ],
+   "Metade|da conta"
+  ],
+  [
+   "Só que o problema não era o Claude: era o Windows abrindo um terminal novo a cada comando.",
+   [
+    "vs:um terminal por comando|um terminal sempre aberto"
+   ],
+   "O vilão é|o Windows"
+  ],
+  [
+   "Cada terminal novo gasta uns cento e cinquenta milissegundos, e o antivírus ainda confere um por um.",
+   [
+    "list:A CADA COMANDO|abre o PowerShell;antivírus confere;espera fechar"
+   ],
+   "Gargalo|escondido"
+  ],
+  [
+   "O fastsh deixa um terminal sempre aberto, e o Claude manda de dez a quinze comandos de uma vez.",
+   [
+    "nodes:Claude Code;fastsh;15 comandos juntos"
+   ],
+   "15 de|uma vez"
+  ],
+  [
+   "Passo um: baixa o ponto exe na página de releases do GitHub. É um arquivo só.",
+   [
+    "step:1|GitHub › Releases › fastsh.exe"
+   ],
+   "1. Baixa|o .exe"
+  ],
+  [
+   "Passo dois: roda o instalador, ou pede pro próprio Claude Code instalar.",
+   [
+    "chat:Instala o fastsh do GitHub no meu PC|Pronto ✓ fastsh ligado no Claude Code"
+   ],
+   "2. Instala|em 1 minuto"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Passo três: reinicia o Claude Code, e pronto, ele já manda os comandos pelo fastsh.",
+   [
+    "check:1-3|Baixa;Instala;Reinicia"
+   ],
+   "3. Reinicia|e pronto"
+  ],
+  [
+   "Ainda tem um painel que mostra quanto tempo e dinheiro você economizou, tudo no seu PC.",
+   [
+    "pic:real/fastsh-dashboard.png|painel do fastsh"
+   ],
+   "Painel de|economia"
+  ],
+  [
+   "E funciona também no Codex, da OpenAI, e no Antigravity, do Google.",
+   [
+    "prod2:real/openai-logo.png|Codex|real/antigravity-logo.png|Antigravity"
+   ],
+   "Codex e|Antigravity"
+  ],
+  [
+   "Alerta honesto: é só pra Windows dez e onze. No Mac e no Linux você nem precisa dele.",
+   [
+    "sticker:lupa.png|alerta honesto"
+   ],
+   "Só|Windows"
+  ],
+  [
+   "E os números são do próprio criador. Um teste de fora achou tarefa que ficou até mais lenta.",
+   [
+    "stamp:MEDE NO SEU PC|red"
+   ],
+   "Confere|antes"
+  ],
+  [
+   "Então instala, usa uma semana e olha o painel antes de confiar.",
+   [
+    "choice:acreditar no número|medir no seu PC"
+   ],
+   "Mede|uma semana"
+  ],
+  [
+   "Salva pra não perder, e me conta: quanto você gasta de Claude por mês?",
+   [
+    "icon:real/fastsh-og.png|Salva|pra não perder"
+   ],
+   "Salva|pra não perder"
+  ]
+ ],
+ "mascotes": [
+  "claude-code.png",
+  "real/windows-logo.svg",
+  "real/github-cat.png"
+ ],
+ "chars": [
+  "real/windows-logo.svg",
+  "claude-code.png"
+ ],
+ "voz": {
+  "Antigravity": "Antigráviti",
+  "PowerShell": "Páuer Chél",
+  "releases": "rilíses",
+  "Windows": "Uíndous",
+  "fastsh": "fést éss agá",
+  "OpenAI": "Ôupen Ei Ai",
+  "Codex": "Códex",
+  "Linux": "Línux",
+  "Mac": "Méc",
+  "PC": "pê cê",
+  "Google": "Gúgol",
+  "YouTube": "Iutúbi",
+  "Claude Code": "Clóde Côude",
+  "Claude": "Clóde",
+  "GitHub": "Guít Râb",
+  "IA": "I A",
+  "ChatGPT": "Chat GPT"
+ }
+}

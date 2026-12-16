@@ -45,3 +45,7 @@ capcut-og.jpg: capcut.com (og:image oficial) · capcut-logo.png: biblioteca (Wik
 14/12/2026 strata-lockup.svg: github.com/Niko1221/Strata app/host/public/brand/strata-lockup-light.svg
 14/12/2026 ollama.png: https://github.com/ollama.png
 14/12/2026 nvidia-logo.svg, stanford-logo.svg, gmail-logo.svg, drive-logo.svg, fotos-logo.svg, windows-logo.svg, chatgpt-logo.svg: Wikimedia Commons (Special:FilePath)
+16/12/2026 fastsh-og.png: https://opengraph.githubassets.com/1/QwinkleTee/fastsh (MIT, ~2,4 mil estrelas em 16/12)
+16/12/2026 fastsh-dashboard.png: https://github.com/QwinkleTee/fastsh docs/dashboard.png (painel oficial do projeto)
+16/12/2026 google-cloud-logo.svg, youtube-logo.svg: Wikimedia Commons (Special:FilePath)
+16/12/2026 gct-aula1.jpg, gct-cloudrun.jpg: thumbnails oficiais do canal Google Cloud Tech (Zqno_vux6d8, bjZ2M7ThOBc), playlist Modern AI Agents

@@ -1,0 +1,130 @@
+{
+ "falas": [
+  [
+   "O seu personagem de IA muda de rosto a cada cena? No Higgsfield tem um truque que trava ele igualzinho.",
+   [
+    "prod:real/higgsfield-og.jpg|Higgsfield|personagem consistente"
+   ],
+   "Personagem|travado"
+  ],
+  [
+   "É uma folha só, com três quadros, mais simples que uma figurinha de álbum, e vale pro vídeo inteiro.",
+   [
+    "num:3|quadros|uma folha, o vídeo inteiro|real/higgsfield-og.jpg"
+   ],
+   "3|quadros"
+  ],
+  [
+   "Mas o erro não é a IA: é gerar cada cena do zero. Aí o rosto muda toda vez.",
+   [
+    "vs:cada cena do zero|uma folha de referência"
+   ],
+   "O erro|é outro"
+  ],
+  [
+   "É a folha de personagem, igual estúdio de animação faz antes de desenhar.",
+   [
+    "list:FOLHA DE PERSONAGEM|rosto de perto;corpo de frente;corpo de costas"
+   ],
+   "Folha de|personagem"
+  ],
+  [
+   "Passo um: abre o Higgsfield e pede uma imagem com três quadros.",
+   [
+    "step:1|Higgsfield › gerar imagem"
+   ],
+   "1. Gera|a folha"
+  ],
+  [
+   "Quadro um, o rosto de perto. Quadro dois, o corpo de frente, cortado no pescoço. Quadro três, de costas.",
+   [
+    "slots:OS 3 QUADROS|1. rosto de perto;2. corpo de frente;3. de costas"
+   ],
+   "Os 3|quadros"
+  ],
+  [
+   "Fundo branco e luz chapada, pra IA prestar atenção só no personagem.",
+   [
+    "prompt:PROMPT DA FOLHA|Folha de personagem em 3 quadros: rosto de perto, corpo de frente, de costas. Fundo branco, luz chapada"
+   ],
+   "Fundo|branco"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Passo dois: usa essa folha como referência em toda cena que você gerar.",
+   [
+    "nodes:Folha;Cena 1;Cena 2;Cena 3"
+   ],
+   "2. Folha em|toda cena"
+  ],
+  [
+   "Resultado: o mesmo rosto e a mesma roupa, do começo ao fim.",
+   [
+    "check:1-3|Mesmo rosto;Mesma roupa;Mesmo cabelo"
+   ],
+   "Mesmo|rosto"
+  ],
+  [
+   "Passo três: dá vida às cenas com o Seedance, o modelo de vídeo da ByteDance, dentro do próprio Higgsfield.",
+   [
+    "prod:real/bytedance-logo.png|Seedance|vídeo da ByteDance"
+   ],
+   "3. Anima|as cenas"
+  ],
+  [
+   "Aí você muda o ângulo da câmera em cada cena e monta o vídeo inteiro.",
+   [
+    "menu:Close no rosto;Plano aberto ✓;De lado"
+   ],
+   "Muda o|ângulo"
+  ],
+  [
+   "Alerta honesto: o Higgsfield cobra por crédito, e vídeo gasta bem mais que imagem.",
+   [
+    "sticker:lupa.png|alerta honesto"
+   ],
+   "Cobra|crédito"
+  ],
+  [
+   "Então testa a folha primeiro em imagem, e só depois gasta crédito com vídeo.",
+   [
+    "stamp:IMAGEM PRIMEIRO|lime"
+   ],
+   "Imagem|primeiro"
+  ],
+  [
+   "Salva pra não perder, e me conta: qual personagem você criaria primeiro?",
+   [
+    "icon:real/higgsfield-og.jpg|Salva|pra não perder"
+   ],
+   "Salva|pra não perder"
+  ]
+ ],
+ "mascotes": [
+  "real/higgsfield-og.jpg",
+  "real/bytedance-logo.png"
+ ],
+ "chars": [
+  "real/bytedance-logo.png",
+  "real/higgsfield-og.jpg"
+ ],
+ "voz": {
+  "Higgsfield": "Rígsfild",
+  "ByteDance": "Báit Déns",
+  "Seedance": "Sídens",
+  "Google": "Gúgol",
+  "YouTube": "Iutúbi",
+  "Claude Code": "Clóde Côude",
+  "Claude": "Clóde",
+  "GitHub": "Guít Râb",
+  "IA": "I A",
+  "ChatGPT": "Chat GPT"
+ }
+}

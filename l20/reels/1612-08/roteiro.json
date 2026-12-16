@@ -1,0 +1,134 @@
+{
+ "falas": [
+  [
+   "O Google liberou de graça um curso pra você virar engenheiro de agente de IA, direto no YouTube.",
+   [
+    "prod:real/google-cloud-logo.svg|Google Cloud Tech|curso grátis de agentes"
+   ],
+   "Curso grátis|do Google"
+  ],
+  [
+   "São dezessete aulas curtas, umas duas horas e meia no total, o tempo de um filme.",
+   [
+    "num:17|aulas grátis|o tempo de um filme|real/youtube-logo.svg"
+   ],
+   "17 aulas|grátis"
+  ],
+  [
+   "Só que o detalhe é outro: você não fica na teoria, termina com um agente seu publicado na nuvem.",
+   [
+    "vs:só assistir aula|agente seu no ar"
+   ],
+   "Não é só|teoria"
+  ],
+  [
+   "As aulas são do canal oficial Google Cloud Tech, em duas trilhas: Modern AI Agents e AI Agent Crash Course.",
+   [
+    "pic:real/gct-aula1.jpg|Google Cloud Tech, canal oficial"
+   ],
+   "Canal|oficial"
+  ],
+  [
+   "Passo um: começa pela aula que monta o seu primeiro agente em oito minutos.",
+   [
+    "step:1|Seu primeiro agente em 8 minutos"
+   ],
+   "1. Primeiro|agente"
+  ],
+  [
+   "Passo dois: aprende o MCP, que liga o agente nas suas ferramentas e em dados de verdade.",
+   [
+    "nodes:Seu agente;MCP;Agenda;Planilha"
+   ],
+   "2. Liga nas|ferramentas"
+  ],
+  [
+   "Passo três: monta vários agentes trabalhando em time, cada um especialista numa tarefa.",
+   [
+    "slots:TIME DE AGENTES|um pesquisa;um escreve;um revisa"
+   ],
+   "3. Time de|agentes"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Passo quatro: publica o agente no Cloud Run, o servidor do Google, e ele fica no ar sozinho.",
+   [
+    "pic:real/gct-cloudrun.jpg|Publicando no Cloud Run"
+   ],
+   "4. Coloca|no ar"
+  ],
+  [
+   "E ainda tem aula de memória, pra ele lembrar das conversas, e de como testar se ele acerta.",
+   [
+    "list:TAMBÉM TEM|memória curta;memória longa;teste de acerto;padrões de agente"
+   ],
+   "Memória e|teste"
+  ],
+  [
+   "Os exemplos usam o ADK, o kit grátis e de código aberto do Google pra montar agentes.",
+   [
+    "term:$ pip install google-adk;✓ kit de agentes do Google instalado"
+   ],
+   "Kit|ADK"
+  ],
+  [
+   "Alerta honesto: as aulas são em inglês, mas a legenda automática do YouTube traduz pro português.",
+   [
+    "sticker:lupa.png|alerta honesto"
+   ],
+   "Aula em|inglês"
+  ],
+  [
+   "E o Cloud Run tem cota grátis, mas passou dela, cobra. Então põe um limite de gasto antes.",
+   [
+    "stamp:LIMITE DE GASTO|red"
+   ],
+   "Põe|limite"
+  ],
+  [
+   "Começa pela aula de oito minutos hoje, e amanhã você já tem um agente rodando.",
+   [
+    "choice:ficar só no chat|ter um agente seu"
+   ],
+   "Começa|hoje"
+  ],
+  [
+   "Salva pra não perder, e me conta: qual tarefa você daria pro seu primeiro agente?",
+   [
+    "icon:real/google-cloud-logo.svg|Salva|pra não perder"
+   ],
+   "Salva|pra não perder"
+  ]
+ ],
+ "mascotes": [
+  "real/google-cloud-logo.svg",
+  "real/youtube-logo.svg",
+  "real/gemini_logo.png"
+ ],
+ "chars": [
+  "real/google-cloud-logo.svg",
+  "real/youtube-logo.svg"
+ ],
+ "voz": {
+  "AI Agent Crash Course": "Ei Ai Êidjent Créch Córs",
+  "Google Cloud Tech": "Gúgol Cláud Téc",
+  "Modern AI Agents": "Módern Ei Ai Êidjents",
+  "Cloud Run": "Cláud Rân",
+  "MCP": "ême cê pê",
+  "ADK": "á dê cá",
+  "Google": "Gúgol",
+  "YouTube": "Iutúbi",
+  "Claude Code": "Clóde Côude",
+  "Claude": "Clóde",
+  "GitHub": "Guít Râb",
+  "IA": "I A",
+  "ChatGPT": "Chat GPT"
+ }
+}

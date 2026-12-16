@@ -1,0 +1,135 @@
+{
+ "falas": [
+  [
+   "O ChatGPT edita a sua foto com códigos de uma palavra, e quase ninguém usa.",
+   [
+    "prod:real/chatgpt-logo.svg|ChatGPT|códigos de foto"
+   ],
+   "Códigos|de foto"
+  ],
+  [
+   "São seis códigos, e cada um troca uma edição que levaria uma hora inteira no Photoshop.",
+   [
+    "num:6|códigos|cada um poupa 1 hora de edição|real/openai-logo.png"
+   ],
+   "6|códigos"
+  ],
+  [
+   "Mas o detalhe é: não é comando secreto, é atalho. O que faz funcionar é a frase que vem junto.",
+   [
+    "vs:comando secreto|código + 1 frase"
+   ],
+   "Não é|secreto"
+  ],
+  [
+   "Funciona assim: manda a foto, escreve o código e explica em uma frase o que você quer.",
+   [
+    "step:1|Foto + código + 1 frase"
+   ],
+   "Como|funciona"
+  ],
+  [
+   "Código um: barra HD real, que deixa foto antiga nítida, com os mesmos rostos.",
+   [
+    "prompt:CÓDIGO 1|/hdreal = restaura essa foto antiga em alta definição, mesmos rostos"
+   ],
+   "1. /hdreal|foto antiga"
+  ],
+  [
+   "Código dois: barra together, que junta duas pessoas na mesma foto.",
+   [
+    "chat:/together junta eu e meu irmão na mesma foto|Pronto ✓ os dois lado a lado"
+   ],
+   "2. /together|junta 2"
+  ],
+  [
+   "Código três: barra drone view, que transforma a foto numa vista aérea de drone.",
+   [
+    "menu:Vista do chão;Vista de drone ✓;Vista de satélite"
+   ],
+   "3. /droneview|vista aérea"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Código quatro: barra new bg, que troca o fundo sem mexer em você.",
+   [
+    "check:1-2|Tira o fundo;Põe o novo"
+   ],
+   "4. /newbg|fundo novo"
+  ],
+  [
+   "Código cinco: barra pro shot, que faz parecer foto de câmera profissional.",
+   [
+    "stamp:CÂMERA PRO|lime"
+   ],
+   "5. /proshot|câmera pro"
+  ],
+  [
+   "Código seis: barra fog, que cria neblina e clima de filme.",
+   [
+    "slots:/fog|neblina;orvalho;clima de filme"
+   ],
+   "6. /fog|neblina"
+  ],
+  [
+   "Alerta honesto: esses códigos não são oficiais da OpenAI. Funcionam porque o ChatGPT entende o pedido.",
+   [
+    "sticker:lupa.png|alerta honesto"
+   ],
+   "Não é|oficial"
+  ],
+  [
+   "Então a frase depois do código vale mais que o código. Sem ela, ele pode mudar o seu rosto.",
+   [
+    "nodes:Foto;Código;Frase clara;Resultado"
+   ],
+   "A frase|manda"
+  ],
+  [
+   "E no plano grátis tem limite de imagem por dia, então testa um código de cada vez.",
+   [
+    "list:NO PLANO GRÁTIS|limite de imagem por dia;um código por vez;guarda a original"
+   ],
+   "Um de|cada vez"
+  ],
+  [
+   "Salva a lista, e me conta: qual foto antiga você vai restaurar primeiro?",
+   [
+    "icon:real/chatgpt-logo.svg|Salva|a lista"
+   ],
+   "Salva|a lista"
+  ]
+ ],
+ "mascotes": [
+  "real/openai-logo.png",
+  "real/chatgpt-logo.svg"
+ ],
+ "chars": [
+  "real/openai-logo.png",
+  "real/chatgpt-logo.svg"
+ ],
+ "voz": {
+  "barra drone view": "barra drôun viú",
+  "barra together": "barra tuguéder",
+  "barra pro shot": "barra prô chót",
+  "barra HD real": "barra agá dê ríal",
+  "barra new bg": "barra niú bê gê",
+  "barra fog": "barra fóg",
+  "Photoshop": "Fôtochóp",
+  "OpenAI": "Ôupen Ei Ai",
+  "Google": "Gúgol",
+  "YouTube": "Iutúbi",
+  "Claude Code": "Clóde Côude",
+  "Claude": "Clóde",
+  "GitHub": "Guít Râb",
+  "IA": "I A",
+  "ChatGPT": "Chat GPT"
+ }
+}
