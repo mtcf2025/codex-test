@@ -1,7 +1,7 @@
 {
  "falas": [
   [
-   "Um ex-consultor da McKinsey liberou de graça no GitHub uma ferramenta que faz projeto de consultoria inteiro dentro do Claude.",
+   "Um ex-consultor da McKinsey liberou de graça no GitHub uma ferramenta que faz consultoria inteira dentro do Claude.",
    [
     "prod:real/hymck-og.png|hire-your-mck|consultoria dentro do Claude"
    ],
@@ -72,7 +72,7 @@
    "Fonte de|cada número"
   ],
   [
-   "No exemplo do criador, saiu um deck inteiro só com dados públicos.",
+   "No exemplo do criador, saiu um deck inteiro só com dados públicos, com o caminho briefing, história, dados e deck.",
    [
     "pic:real/hymck-deck.png|deck pronto, só com dados públicos"
    ],
@@ -84,13 +84,6 @@
     "list:SERVE PRA|analisar concorrente;testar mercado novo;reunião com a diretoria"
    ],
    "Serve|pra quê"
-  ],
-  [
-   "O caminho é sempre o mesmo: briefing, história, dados e deck.",
-   [
-    "nodes:Briefing;História;Dados;Deck"
-   ],
-   "O caminho|inteiro"
   ],
   [
    "Agora o alerta honesto: a ferramenta não é da McKinsey, e todo número merece uma conferida sua antes da reunião.",

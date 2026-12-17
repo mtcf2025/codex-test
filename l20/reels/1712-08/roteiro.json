@@ -8,7 +8,7 @@
    "Fotos viram|mundo 3D"
   ],
   [
-   "São cinco ferramentas grátis no GitHub, e uma delas tem quase quarenta mil estrelas, mais que muito app famoso.",
+   "São cinco ferramentas grátis, e uma tem quase quarenta mil estrelas no GitHub, mais que muito app famoso.",
    [
     "num:5|ferramentas grátis|uma com quase 40 mil estrelas|real/github-cat.png"
    ],
@@ -51,28 +51,21 @@
    "Comenta|DORME"
   ],
   [
-   "Ferramenta quatro: o UniRig coloca esqueleto em cada personagem, e aí o Claude faz ele andar, pular e posar.",
+   "Ferramenta quatro: o UniRig põe esqueleto no personagem, e o Claude faz ele andar e pular.",
    [
     "pic:real/unirig-teaser.jpg|UniRig: esqueleto em cada personagem"
    ],
    "4. UniRig|dá movimento"
   ],
   [
-   "Ferramenta cinco: o Poly Haven, uma biblioteca grátis de texturas e luz que artista profissional usa.",
+   "Ferramenta cinco: o Poly Haven, texturas e luz grátis de artista profissional.",
    [
     "prod:real/polyhaven-render.jpg|Poly Haven|texturas e luz grátis"
    ],
    "5. Poly Haven|acabamento"
   ],
   [
-   "Repara que são cinco peças: mundo, controle, personagem, movimento e acabamento.",
-   [
-    "check:1-5|Mundo;Controle;Personagem;Movimento;Acabamento"
-   ],
-   "5 peças|1 mundo"
-  ],
-  [
-   "No Claude Code, é só pedir: instala as cinco e monta uma vila medieval com as minhas fotos.",
+   "No Claude Code, é só pedir: instala as cinco e monta uma vila com as minhas fotos.",
    [
     "chat:Instala as 5 e monta uma vila medieval com as minhas fotos|Pronto ✓ cena montada no Blender"
    ],
@@ -86,7 +79,7 @@
    "Sem estúdio|sem equipe"
   ],
   [
-   "Agora o alerta honesto: o Hunyuan pede uma placa com uns dezesseis giga de memória de vídeo pra rodar inteiro.",
+   "O alerta honesto: o Hunyuan pede uma placa com uns dezesseis giga de memória de vídeo.",
    [
     "sticker:lupa.png|alerta honesto",
     "stamp:16 GB DE VÍDEO|red"
