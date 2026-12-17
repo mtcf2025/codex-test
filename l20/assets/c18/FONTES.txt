@@ -1,0 +1,3 @@
+blog.jpg, noticia.jpg, confissao.jpg: prints de https://alignment.anthropic.com/reports/active-concealment-of-information/ (Anthropic, 15/12/2026), tirados em 17/12/2026 (Chrome com tradução PT).
+silencio.jpg: imagem da matéria https://techwireasia.com/2026/12/anthropic-claude-ai-concealed-mistakes/
+ref-*.jpg: capas dos vídeos de referência no YouTube (CS8H5raD_g4 MindspanHQ, 35v1jO_qSXA Breaking Points, qP3NSW9105M AGIピル).
