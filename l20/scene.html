@@ -522,7 +522,7 @@ function mk(i){const tk=TAKES[i];const d=document.createElement('div');d.classNa
   if(!window.VERT){const c=document.createElement('div');c.className='el';c.innerHTML=caption(tk.capt||'');Object.assign(c.dataset,{x:960,y:1010,from:'d',del:.5,j:8});cam.appendChild(c);}}
  stage.appendChild(d);const M=(window.MEAS||{})[i];d.querySelectorAll('.el').forEach((e,q)=>{let w,h;if(M&&M[q]){[w,h]=M[q];}else{const r=e.getBoundingClientRect();w=r.width;h=r.height;}e.dataset.w=w;e.dataset.h=h;});
  if(window.VERT){let hw=200,hh=150;d.querySelectorAll('.el').forEach(e=>{hw=Math.max(hw,Math.abs(+e.dataset.x-960)+(+e.dataset.w)/2);hh=Math.max(hh,Math.abs(+e.dataset.y-540)+(+e.dataset.h)/2);});d._vs=Math.min(1.0,500/hw,560/hh);}
- if(window.REELCAM){const b={x0:1e9,x1:-1e9,y0:1e9,y1:-1e9};d.querySelectorAll('.el').forEach(e=>{const x=+e.dataset.x,y=+e.dataset.y,w=+e.dataset.w,h=+e.dataset.h;b.x0=Math.min(b.x0,x-w/2);b.x1=Math.max(b.x1,x+w/2);b.y0=Math.min(b.y0,y-h/2);b.y1=Math.max(b.y1,y+h/2);});if(b.x1>b.x0)d._bb=b;}
+ if(true){const b={x0:1e9,x1:-1e9,y0:1e9,y1:-1e9};d.querySelectorAll('.el').forEach(e=>{const x=+e.dataset.x,y=+e.dataset.y,w=+e.dataset.w,h=+e.dataset.h;b.x0=Math.min(b.x0,x-w/2);b.x1=Math.max(b.x1,x+w/2);b.y0=Math.min(b.y0,y-h/2);b.y1=Math.max(b.y1,y+h/2);});if(b.x1>b.x0)d._bb=b;}
  d.querySelectorAll('[data-type]').forEach(c=>{c.dataset.full=c.textContent;});return d;}
 const TR=.36;
 window.NTAKES=()=>{if(!built)build();return TAKES.length;};
@@ -558,7 +558,11 @@ window.frame=function(t){
   // câmera: empurrão lento; no close-up, zoom no ponto da tela
   const push=1.04+0.05*Math.min(1,loc0/Math.max(dur,1));
   const V=window.VERT?(d._vs||VS):1;
-  if(tk.cont){d._cam.style.transformOrigin=`${tk.fx}px ${tk.fy}px`;d._cam.style.transform=`scale(${V*(1.55+0.06*Math.min(1,loc0/dur))})`;}
+  if(tk.cont){ // 16/12/2026 (Manel): close-up nunca corta a tela pela lateral. Zoom limitado ao que cabe no quadro e centrado na caixa dos elementos.
+   const b=d._bb,g=0.06*Math.min(1,loc0/dur);
+   if(b&&b.x1>b.x0){const bw=b.x1-b.x0,bh=b.y1-b.y0,zmax=Math.max(1,Math.min(1920/bw,1080/bh)*0.96),z=Math.min(1.55+g,zmax),mx=(b.x0+b.x1)/2,my=(b.y0+b.y1)/2;
+    d._cam.style.transformOrigin='960px 540px';d._cam.style.transform=`scale(${V*z}) translate(${(960-mx).toFixed(1)}px,${(540-my).toFixed(1)}px)`;}
+   else{d._cam.style.transformOrigin=`${tk.fx}px ${tk.fy}px`;d._cam.style.transform=`scale(${V*(1.55+g)})`;}}
   else if(window.REELCAM&&!tk.screen&&tk.els&&tk.els.length&&d._bb){ // câmera nova (11/12, só Reels): punch-in no elemento principal na metade do take,
    // com zoom limitado para NENHUM elemento sair da tela (calculado com o empurrão máximo do take, para não variar quadro a quadro)
    const A=V*push,Ae=V*1.09,O=[tk.els[0][0],tk.els[0][1]],b=d._bb;
