@@ -134,7 +134,7 @@ R = [
 ("Terceiro. Está liberando aos poucos. Se ainda não apareceu pra você, aparece nos próximos dias.", ["muse:gratis|muse/muse-pensando.png"]),
 ("Quarto. A Meta ainda não divulgou preço nem limite de uso no aplicativo.", ["grid:moedas.png;cartao-de-credito.png;cadeado-e-chave.png;muse/muse-surpreso.png"]),
 ("Então aquele um dólar e trinta é o custo que um criador mostrou. Não é tabela oficial.", ["docassets:O QUE É OFICIAL|720p;até 30 s;liberando aos poucos;preço não divulgado|"+ML+";muse/meta-3d.png;muse/muse-pensando.png"]),
-("E nos óculos Ray-Ban da Meta, o Muse está chegando primeiro só pra quem mora nos Estados Unidos.", ["icon:m17/meta-logo.png|Ray-Ban Meta|só nos EUA por enquanto"]),
+("E nos óculos Ray-Ban da Meta, o Muse está chegando primeiro só pra quem mora nos Estados Unidos.", ["icon:muse/meta-3d.png|Ray-Ban Meta|só nos EUA por enquanto"]),
 ("E quinto, o mais importante. A ideia continua sendo sua.", ["cut:muse/muse-pensando.png|a ideia é sua"]),
 ("A IA copia ritmo, não copia ideia boa. Gancho fraco com motion bonito continua gancho fraco.", ["choice:motion bonito|gancho forte"]),
 # ===== CAP 10: contraponto Adobe =====
@@ -151,7 +151,7 @@ R = [
 ("Novidade um. Um dia antes do Muse, o Google lançou o Google Flow.", ["pic:real/nb3-flow.png|Google Flow · Google"]),
 ("Ou seja, a briga do vídeo com IA está esquentando, e quem ganha é você, com ferramenta melhor.", ["choice:Google Flow|Muse Video 2|0"]),
 ("Novidade dois. O Google lançou o Gemini Live, uma voz que vê, ouve e fala ao mesmo tempo.", ["icon:real/gemini_logo.png|Gemini Live|vê, ouve e fala junto"]),
-("Ela não espera você terminar de falar. Ela interrompe, como gente.", ["num:70|idiomas|no Gemini Live 1|real/gemini_logo.png"]),
+("Ela não espera você terminar de falar. Ela interrompe, como gente.", ["num:70|idiomas|no Gemini Live 1|real/gemini_icon.png"]),
 ("Pra criador, isso vira parceiro de brainstorm que olha a sua tela enquanto você roteiriza.", ["nodes:Sua tela;Gemini Live;Ideia de roteiro"]),
 ("Novidade três. A OpenAI lançou o Skydive, o ChatGPT controlando o seu Mac por voz.", ["icon:real/openai-logo.png|Skydive|o ChatGPT no seu Mac"]),
 ("A empresa diz que ficou mais de dez vezes mais rápido que o modelo anterior.", ["num:10|x|mais rápido, segundo a OpenAI|"]),
