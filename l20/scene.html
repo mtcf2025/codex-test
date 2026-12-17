@@ -393,7 +393,7 @@ const R={
      :{els:[[640,520,pic(img,820,461),'l',0],[1400,470,big(tx,fit(v+u,560,190)),'r',.12],[1400,640,`<div style="font-weight:800;font-size:44px">${l}</div>`,'r',.3]]};
    return {els:[[960,440,big(tx,fit(v+u,1500,260)),'z',0],[960,660,th=='light'?`<div style="font-weight:800;font-size:46px"><span class="mark">${l}</span></div>`:pill(l,46),'u',.25]]};},
  pic:([img,c],th)=>th=='light'?{els:[[960,500,window.VERT?polar(img,880,495,c||'',-2):polar(img,1080,608,c||'',-2),'u',0]]}:window.VERT?{els:[[960,470,pic(img,940,529),'u',0],[960,800,pill(c||'',42),'d',.25]]}:{els:[[960,480,pic(img,1240,698),'u',0],[960,900,pill(c||'',42),'d',.25]]}, // 17/12: no vertical a foto cabe inteira (antes cortava nas laterais)
- stamp:([t,c],th)=>({els:[[960,520,stamp(t,th=='light'&&c=='lime'?'#1d1b17':(COLS[c]||RED),th=='light'&&c=='lime'?'#ffd43b':(c=='red'?'#fff':'#111'),fit(t,1500,120),-4),'z',0]]}),
+ stamp:([t,c],th)=>({els:[[960,520,stamp(t,th=='light'&&c=='lime'?'#1d1b17':(COLS[c]||RED),th=='light'&&c=='lime'?'#ffd43b':(c=='red'?'#fff':'#111'),fit(t,window.VERT?760:1500,120),-4),'z',0]]}), // 17/12: no vertical o carimbo cabe inteiro
  icon:([img,l,s],th)=>{
    if(img=='github.png') return {screen:1,dark:1,fx:1150,fy:330,els:[[960,540,github('mtcf2025/guias','skills/clonar-estilo-de-video'),'u',0]]};
    if(img=='claude-code.png') return {screen:1,dark:1,fx:700,fy:420,els:[[960,540,claudeCode('use a skill clonar-estilo-de-video neste vídeo',['Lendo SKILL.md','Separando 300 quadros','Biblioteca de estilo pronta ✓']),'u',0]]};
