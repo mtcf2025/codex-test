@@ -1,0 +1,5 @@
+zuck.jpg: Wikimedia Commons (foto oficial Casa Branca, 2026) via en.wikipedia Mark_Zuckerberg
+wang.jpg: Wikimedia Commons "Alexandr Wang, Chief A.I. Officer, Meta"
+whatsapp.png, adobe.png, ig.png, meta-logo.png: Wikimedia Commons (logos oficiais)
+muse-logo.png: favicon oficial (rotinas/longo-vps/pautas/17.12 refs)
+ref-*.jpg: capas dos 3 videos de referencia (YouTube, 16/12)
