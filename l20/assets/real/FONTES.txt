@@ -49,3 +49,13 @@ capcut-og.jpg: capcut.com (og:image oficial) · capcut-logo.png: biblioteca (Wik
 16/12/2026 fastsh-dashboard.png: https://github.com/QwinkleTee/fastsh docs/dashboard.png (painel oficial do projeto)
 16/12/2026 google-cloud-logo.svg, youtube-logo.svg: Wikimedia Commons (Special:FilePath)
 16/12/2026 gct-aula1.jpg, gct-cloudrun.jpg: thumbnails oficiais do canal Google Cloud Tech (Zqno_vux6d8, bjZ2M7ThOBc), playlist Modern AI Agents
+# 17/12/2026 (Reels VPS 17/12)
+whatsapp-logo.svg: Wikimedia Commons, File:WhatsApp.svg
+powerpoint-logo.svg / excel-logo.svg: Wikimedia Commons, Microsoft Office PowerPoint/Excel (2019–2025).svg
+hymck-og.png: opengraph do GitHub brianlee0113/hire-your-mck (MIT, ~1,5 mil estrelas)
+hymck-deck.png / hymck-fonte.png / hymck-escolhe.png: quadros do demo.gif oficial do README (github.com/brianlee0113/hire-your-mck/docs/readme/demo.gif)
+meta-logo.svg / tencent-logo.svg: Wikimedia Commons (Meta_Platforms_Inc._logo.svg, Tencent_Logo.svg)
+mapanything-3d.png (recorte do teaser.png) / mapanything-gradio.png: README oficial github.com/facebookresearch/map-anything (Apache-2.0)
+hunyuan3d-system.jpg + hunyuan3d-paint.jpg (recorte): README oficial github.com/Tencent-Hunyuan/Hunyuan3D-2
+unirig-teaser.jpg: README oficial github.com/VAST-AI-Research/UniRig (MIT)
+polyhaven-render.jpg: og:image oficial de polyhaven.com

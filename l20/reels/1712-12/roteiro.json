@@ -1,0 +1,127 @@
+{
+ "falas": [
+  [
+   "O Muse, a IA da Meta, chegou no seu WhatsApp, e quase ninguém sabe onde fica o controle dele.",
+   [
+    "prod2:real/whatsapp-logo.svg|WhatsApp|muse/muse-acenando.png|Muse, a IA da Meta"
+   ],
+   "Muse no|WhatsApp"
+  ],
+  [
+   "São três ajustes, menos de um minuto, o tempo de ouvir um áudio.",
+   [
+    "num:3|ajustes|menos de 1 minuto|real/meta-logo.svg"
+   ],
+   "3 ajustes|1 minuto"
+  ],
+  [
+   "Mas não é pra ter medo do Muse: é pra ele trabalhar pra você, só com o que você deixar.",
+   [
+    "vs:apagar tudo com medo|usar com controle"
+   ],
+   "Você no|controle"
+  ],
+  [
+   "Tudo fica no app do Muse, não no WhatsApp. Abre o app e vai em Configurações.",
+   [
+    "step:1|App do Muse › Configurações"
+   ],
+   "No app|do Muse"
+  ],
+  [
+   "Ajuste um: em Canais de mensagens, toca no WhatsApp, nos três pontinhos e em Desconectar, se não quiser ele ali.",
+   [
+    "muse:canais"
+   ],
+   "1. Canais de|mensagens"
+  ],
+  [
+   "Faz isso no celular principal, porque o WhatsApp Web não conecta nem desconecta o Muse.",
+   [
+    "stamp:NO CELULAR PRINCIPAL|lime"
+   ],
+   "Só no|celular"
+  ],
+  [
+   "Ajuste dois: em Permissões, deixa tudo em Sempre perguntar, assim ele não age em seu nome sem o seu ok.",
+   [
+    "muse:perm"
+   ],
+   "2. Sempre|perguntar"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Ajuste três, o mais importante: em Controle de dados, desliga a opção Ajudar a melhorar os modelos de IA.",
+   [
+    "muse:dados"
+   ],
+   "3. Controle|de dados"
+  ],
+  [
+   "Com ela ligada, as suas conversas podem entrar no treino da IA.",
+   [
+    "choice:conversa vira treino|conversa fica com você"
+   ],
+   "Desliga|o treino"
+  ],
+  [
+   "Quer zerar tudo? Em Controle de dados também tem Redefinir Muse, que apaga histórico, arquivos e tarefas.",
+   [
+    "list:REDEFINIR MUSE|apaga o histórico;apaga os arquivos;apaga as tarefas"
+   ],
+   "Zerar|tudo"
+  ],
+  [
+   "Agora o alerta honesto: desconectar só para as mensagens novas, a conversa antiga continua lá até você apagar.",
+   [
+    "sticker:lupa.png|alerta honesto"
+   ],
+   "Alerta|honesto"
+  ],
+  [
+   "Os nomes dos menus mudam um pouco de versão pra versão, então procura pelas mesmas palavras.",
+   [
+    "menu:Canais de mensagens;Permissões;Controle de dados"
+   ],
+   "Procura|as palavras"
+  ],
+  [
+   "Confere aí: canal, permissões e dados, os três no lugar.",
+   [
+    "check:1-3|Canal;Permissões;Dados"
+   ],
+   "Os 3|no lugar"
+  ],
+  [
+   "Manda esse vídeo pra alguém da família que vive no WhatsApp.",
+   [
+    "icon:real/whatsapp-logo.svg|Manda|pra família"
+   ],
+   "Manda|pra família"
+  ]
+ ],
+ "mascotes": [
+  "muse/muse-acenando.png",
+  "real/whatsapp-logo.svg",
+  "real/meta-logo.svg"
+ ],
+ "chars": [
+  "muse/muse-detetive.png",
+  "muse/muse-joinha.png",
+  "real/whatsapp-logo.svg"
+ ],
+ "voz": {
+  "WhatsApp Web": "Uótsap Uéb",
+  "WhatsApp": "Uótsap",
+  "Muse": "Miúz",
+  "Meta": "Méta",
+  "IA": "I A"
+ }
+}

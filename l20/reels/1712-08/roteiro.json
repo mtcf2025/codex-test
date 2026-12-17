@@ -1,0 +1,134 @@
+{
+ "falas": [
+  [
+   "A Meta liberou de graça uma IA que transforma suas fotos num cenário 3D inteiro, e o Claude monta o resto.",
+   [
+    "prod:real/mapanything-3d.png|MapAnything, da Meta|fotos viram cenário 3D"
+   ],
+   "Fotos viram|mundo 3D"
+  ],
+  [
+   "São cinco ferramentas grátis no GitHub, e uma delas tem quase quarenta mil estrelas, mais que muito app famoso.",
+   [
+    "num:5|ferramentas grátis|uma com quase 40 mil estrelas|real/github-cat.png"
+   ],
+   "5 ferramentas|grátis"
+  ],
+  [
+   "Só que o detalhe é outro: você não precisa saber nada de 3D, quem mexe no programa é o Claude.",
+   [
+    "vs:meses aprendendo 3D|o Claude mexe por você"
+   ],
+   "Sem saber|3D"
+  ],
+  [
+   "Ferramenta um: o MapAnything, da Meta. Você manda umas fotos ou um vídeo, e ele monta a cena 3D completa.",
+   [
+    "pic:real/mapanything-gradio.png|MapAnything: fotos viram cena 3D"
+   ],
+   "1. MapAnything|da Meta"
+  ],
+  [
+   "Ferramenta dois: o Blender MCP liga o Claude no Blender, e ele monta cenário, personagem e animação por você.",
+   [
+    "nodes:Claude;Blender MCP;Blender;Cena pronta"
+   ],
+   "2. Claude|no Blender"
+  ],
+  [
+   "Ferramenta três: o Hunyuan 3D, da Tencent, transforma uma única foto num modelo 3D cheio de detalhe.",
+   [
+    "prod2:real/tencent-logo.svg|Tencent|real/hunyuan3d-paint.jpg|Hunyuan 3D: foto vira modelo"
+   ],
+   "3. Hunyuan 3D|da Tencent"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Ferramenta quatro: o UniRig coloca esqueleto em cada personagem, e aí o Claude faz ele andar, pular e posar.",
+   [
+    "pic:real/unirig-teaser.jpg|UniRig: esqueleto em cada personagem"
+   ],
+   "4. UniRig|dá movimento"
+  ],
+  [
+   "Ferramenta cinco: o Poly Haven, uma biblioteca grátis de texturas e luz que artista profissional usa.",
+   [
+    "prod:real/polyhaven-render.jpg|Poly Haven|texturas e luz grátis"
+   ],
+   "5. Poly Haven|acabamento"
+  ],
+  [
+   "Repara que são cinco peças: mundo, controle, personagem, movimento e acabamento.",
+   [
+    "check:1-5|Mundo;Controle;Personagem;Movimento;Acabamento"
+   ],
+   "5 peças|1 mundo"
+  ],
+  [
+   "No Claude Code, é só pedir: instala as cinco e monta uma vila medieval com as minhas fotos.",
+   [
+    "chat:Instala as 5 e monta uma vila medieval com as minhas fotos|Pronto ✓ cena montada no Blender"
+   ],
+   "É só|pedir"
+  ],
+  [
+   "Serve pra cenário do canal, mascote e abertura em 3D, sem estúdio.",
+   [
+    "list:SEM ESTÚDIO|cenário do canal;mascote em 3D;abertura animada"
+   ],
+   "Sem estúdio|sem equipe"
+  ],
+  [
+   "Agora o alerta honesto: o Hunyuan pede uma placa com uns dezesseis giga de memória de vídeo pra rodar inteiro.",
+   [
+    "sticker:lupa.png|alerta honesto",
+    "stamp:16 GB DE VÍDEO|red"
+   ],
+   "Alerta|honesto"
+  ],
+  [
+   "Sem essa placa, dá pra alugar uma na nuvem e pagar por hora.",
+   [
+    "choice:placa de 16 GB no PC|alugar na nuvem por hora"
+   ],
+   "Ou aluga|na nuvem"
+  ],
+  [
+   "Salva esse vídeo pra montar o seu primeiro mundo 3D no fim de semana.",
+   [
+    "icon:real/meta-logo.svg|Salva|pra não perder"
+   ],
+   "Salva|pra testar"
+  ]
+ ],
+ "mascotes": [
+  "real/meta-logo.svg",
+  "real/blender-logo.png",
+  "real/tencent-logo.svg"
+ ],
+ "chars": [
+  "real/meta-logo.svg",
+  "real/blender-logo.png"
+ ],
+ "voz": {
+  "MapAnything": "Mép Éniting",
+  "Blender MCP": "Blénder ême cê pê",
+  "Blender": "Blénder",
+  "Hunyuan": "Ruên-iuân",
+  "Tencent": "Tén-cent",
+  "UniRig": "Iuni Ríg",
+  "Poly Haven": "Póli Rêiven",
+  "GitHub": "Guít Râb",
+  "Claude Code": "Clóde Côude",
+  "Claude": "Clóde",
+  "3D": "três dê",
+  "PC": "pê cê"
+ }
+}

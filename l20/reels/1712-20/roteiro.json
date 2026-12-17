@@ -1,0 +1,117 @@
+{
+ "falas": [
+  [
+   "Eu dormi, e enquanto isso o Claude fez os quatro Reels do meu dia, inclusive este aqui.",
+   [
+    "prod:claude-code.png|Claude Code|trabalhando de madrugada"
+   ],
+   "Dormi e o|Claude fez"
+  ],
+  [
+   "São quatro vídeos e quase vinte publicações em quatro redes, tudo antes das oito da manhã.",
+   [
+    "num:4|Reels por dia|quase 20 posts antes das 8h|real/youtube-logo.svg"
+   ],
+   "4 Reels|antes das 8h"
+  ],
+  [
+   "Só que ele não faz sozinho: ele trabalha numa equipe de IAs, cada uma com a sua função.",
+   [
+    "vs:uma IA faz tudo|uma equipe de IAs"
+   ],
+   "Uma equipe|de IAs"
+  ],
+  [
+   "Quatro da manhã: o Claude pergunta pra outra IA quais Reels de IA bombaram nas últimas vinte e quatro horas.",
+   [
+    "chat:Quais Reels de IA bombaram nas últimas 24 h?|Separei 4, com link e números ✓"
+   ],
+   "4h da|manhã"
+  ],
+  [
+   "Ele assiste os vídeos, confere cada ferramenta no site oficial e só então escreve o roteiro.",
+   [
+    "list:ANTES DE ESCREVER|assiste os 4 virais;confere no site oficial;escreve o roteiro"
+   ],
+   "Confere|antes"
+  ],
+  [
+   "A voz é a minha, clonada, e roda numa placa de vídeo alugada na nuvem por centavos de dólar.",
+   [
+    "nodes:Roteiro;Minha voz clonada;Placa na nuvem;Vídeo"
+   ],
+   "Voz|clonada"
+  ],
+  [
+   "Depois ele monta cada cena com logo e foto real de cada ferramenta citada.",
+   [
+    "check:1-3|Logo real;Foto real;Legenda por palavra"
+   ],
+   "Cena|por cena"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Antes de postar tem um fiscal: se a imagem cortar texto ou a capa sair preta, ele refaz.",
+   [
+    "stamp:FISCAL ANTES DE POSTAR|lime"
+   ],
+   "Tem|fiscal"
+  ],
+  [
+   "Aí ele agenda nos horários do canal: oito, meio-dia, quatro da tarde e oito da noite.",
+   [
+    "slots:A GRADE DO DIA|08:00;12:00;16:00;20:00"
+   ],
+   "Agenda|sozinho"
+  ],
+  [
+   "Quando eu acordo, só confiro a tabela que ele deixa pronta.",
+   [
+    "term:✓ 08:00 agendado;✓ 12:00 agendado;✓ 16:00 agendado;✓ 20:00 agendado"
+   ],
+   "Eu só|confiro"
+  ],
+  [
+   "Agora o alerta honesto: deu trabalho montar, e quando um passo falha eu ainda preciso olhar.",
+   [
+    "sticker:lupa.png|alerta honesto"
+   ],
+   "Alerta|honesto"
+  ],
+  [
+   "Mas o meu trabalho agora é decidir o tema e gravar, não passar a noite editando.",
+   [
+    "menu:Editar a noite toda;Decidir o tema ✓;Gravar ✓"
+   ],
+   "Decidir|e gravar"
+  ],
+  [
+   "Me conta nos comentários: qual parte do seu conteúdo você queria que rodasse enquanto você dorme?",
+   [
+    "icon:claude.png|Me conta|nos comentários"
+   ],
+   "Me conta|aqui"
+  ]
+ ],
+ "mascotes": [
+  "claude.png",
+  "claude-code.png",
+  "clawd-notebook.png"
+ ],
+ "chars": [
+  "clawd-notebook.png",
+  "claude.png"
+ ],
+ "voz": {
+  "Claude": "Clóde",
+  "IAs": "I As",
+  "IA": "I A"
+ }
+}
