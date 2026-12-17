@@ -3,21 +3,24 @@
   [
    "Eu dormi, e enquanto isso o Claude fez os quatro Reels do meu dia, inclusive este aqui.",
    [
-    "prod:claude-code.png|Claude Code|trabalhando de madrugada"
+    "prod:claude-code.png|Claude Code|trabalhando de madrugada",
+    "term:04:10 rodada da madrugada;✓ 4 Reels em produção"
    ],
    "Dormi e o|Claude fez"
   ],
   [
    "São quatro vídeos e quase vinte publicações em quatro redes, tudo antes das oito da manhã.",
    [
-    "num:4|Reels por dia|quase 20 posts antes das 8h|real/youtube-logo.svg"
+    "num:4|Reels por dia|quase 20 posts antes das 8h|real/youtube-logo.svg",
+    "slots:4 REDES|YouTube;Instagram;Facebook;TikTok"
    ],
    "4 Reels|antes das 8h"
   ],
   [
    "Só que ele não faz sozinho: ele trabalha numa equipe de IAs, cada uma com a sua função.",
    [
-    "vs:uma IA faz tudo|uma equipe de IAs"
+    "vs:uma IA faz tudo|uma equipe de IAs",
+    "nodes:Claude;Adjutora;Placa na nuvem;Agendador"
    ],
    "Uma equipe|de IAs"
   ],
@@ -31,14 +34,16 @@
   [
    "Ele assiste os vídeos, confere cada ferramenta no site oficial e só então escreve o roteiro.",
    [
-    "list:ANTES DE ESCREVER|assiste os 4 virais;confere no site oficial;escreve o roteiro"
+    "list:ANTES DE ESCREVER|assiste os 4 virais;confere no site oficial;escreve o roteiro",
+    "check:1-3|Assiste;Confere;Escreve"
    ],
    "Confere|antes"
   ],
   [
    "A voz é a minha, clonada, e roda numa placa de vídeo alugada na nuvem por centavos de dólar.",
    [
-    "nodes:Roteiro;Minha voz clonada;Placa na nuvem;Vídeo"
+    "nodes:Roteiro;Minha voz clonada;Placa na nuvem;Vídeo",
+    "prod:real/nvidia-logo.svg|placa de vídeo|alugada por hora"
    ],
    "Voz|clonada"
   ],
@@ -60,14 +65,16 @@
   [
    "Antes de postar tem um fiscal: se a imagem cortar texto ou a capa sair preta, ele refaz.",
    [
-    "stamp:FISCAL ANTES DE POSTAR|lime"
+    "stamp:FISCAL ANTES DE POSTAR|lime",
+    "vs:capa preta|capa com o produto real"
    ],
    "Tem|fiscal"
   ],
   [
    "Aí ele agenda nos horários do canal: oito, meio-dia, quatro da tarde e oito da noite.",
    [
-    "slots:A GRADE DO DIA|08:00;12:00;16:00;20:00"
+    "slots:A GRADE DO DIA|08:00;12:00;16:00;20:00",
+    "week:7"
    ],
    "Agenda|sozinho"
   ],

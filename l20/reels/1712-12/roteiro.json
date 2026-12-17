@@ -3,28 +3,32 @@
   [
    "O Muse, a IA da Meta, chegou no seu WhatsApp, e quase ninguém sabe onde fica o controle dele.",
    [
-    "prod2:real/whatsapp-logo.svg|WhatsApp|muse/muse-acenando.png|Muse, a IA da Meta"
+    "prod2:real/whatsapp-logo.svg|WhatsApp|muse/muse-acenando.png|Muse, a IA da Meta",
+    "list:O MUSE NO ZAP|lê o que você manda;pode agir em seu nome;pode usar a conversa no treino"
    ],
    "Muse no|WhatsApp"
   ],
   [
    "São três ajustes, menos de um minuto, o tempo de ouvir um áudio.",
    [
-    "num:3|ajustes|menos de 1 minuto|real/meta-logo.svg"
+    "num:3|ajustes|menos de 1 minuto|real/meta-logo.svg",
+    "slots:3 AJUSTES|Canais;Permissões;Dados"
    ],
    "3 ajustes|1 minuto"
   ],
   [
    "Mas não é pra ter medo do Muse: é pra ele trabalhar pra você, só com o que você deixar.",
    [
-    "vs:apagar tudo com medo|usar com controle"
+    "vs:apagar tudo com medo|usar com controle",
+    "perms:Agir em seu nome;Ler mensagens;Treinar com conversas|você decide cada uma"
    ],
    "Você no|controle"
   ],
   [
    "Tudo fica no app do Muse, não no WhatsApp. Abre o app e vai em Configurações.",
    [
-    "step:1|App do Muse › Configurações"
+    "step:1|App do Muse › Configurações",
+    "menu:WhatsApp;App do Muse ✓"
    ],
    "No app|do Muse"
   ],
@@ -38,7 +42,8 @@
   [
    "Faz isso no celular principal, porque o WhatsApp Web não conecta nem desconecta o Muse.",
    [
-    "stamp:NO CELULAR PRINCIPAL|lime"
+    "stamp:NO CELULAR PRINCIPAL|lime",
+    "prod:real/whatsapp-logo.svg|WhatsApp Web|não desconecta o Muse"
    ],
    "Só no|celular"
   ],
@@ -81,7 +86,8 @@
   [
    "Agora o alerta honesto: desconectar só para as mensagens novas, a conversa antiga continua lá até você apagar.",
    [
-    "sticker:lupa.png|alerta honesto"
+    "sticker:lupa.png|alerta honesto",
+    "vs:desconectar|apagar a conversa"
    ],
    "Alerta|honesto"
   ],

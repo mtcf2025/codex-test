@@ -500,7 +500,7 @@ function plan(S){TAKES=[];let chap='';let lastCharT=-1e9,lastWallT=-1e9;const re
    else{const tnow=st+len*i/N; // 16/12/2026 (Manel): tela mascote+palavra ('char') quase nunca: no máximo 1 a cada 120 s e nunca seguida de outra igual (nem do beat cut:)
     const charOk=(tnow-lastCharT)>=120&&prevType!='char'&&prevType!='cut';
     const wallOk=(tnow-lastWallT)>=45&&prevType!='wall';
-    let all=filler(FALAS[f]).filter(([n])=>(n!='char'||charOk)&&(n!='wall'||wallOk));if(!all.length)all=filler(FALAS[f]);
+    let all=filler(FALAS[f]).filter(([n])=>(n!='char'||charOk)&&(n!='wall'||wallOk));if(!all.length){if(out.length||TAKES.length)continue;all=filler(FALAS[f]);} // 17/12/2026: sem enchimento liberado, segura a tomada anterior (antes caía no 'char' toda hora)
     const opts=all.filter(([n])=>n!=prevType&&!recent.slice(-6).includes('fill:'+n));const [n,g]=opts[(fillN++)%opts.length]||all.find(([n])=>n!=prevType)||all[0];
      tk={key:'fill:'+n,type:n,gen:()=>g()};}
    if(!tk.cont){const probe=tk.gen('dark');const bg=pickBg(probe.screen,probe.dark||SCREEN_TYPES.has(tk.type),probe.bg);const th=bg=='ice'?'light':'dark';const T=th=='dark'?probe:tk.gen('light');

@@ -3,21 +3,24 @@
   [
    "Um ex-consultor da McKinsey liberou de graça no GitHub uma ferramenta que faz consultoria inteira dentro do Claude.",
    [
-    "prod:real/hymck-og.png|hire-your-mck|consultoria dentro do Claude"
+    "prod:real/hymck-og.png|hire-your-mck|consultoria dentro do Claude",
+    "pic:real/hymck-deck.png|um deck inteiro, de graça"
    ],
    "Consultoria|no Claude"
   ],
   [
    "Já são mil e quinhentas estrelas em seis semanas, quase quarenta pessoas salvando por dia.",
    [
-    "num:1500|estrelas|quase 40 por dia|real/github-cat.png"
+    "num:1500|estrelas|quase 40 por dia|real/github-cat.png",
+    "prod:real/github-cat.png|GitHub|grátis e código aberto (MIT)"
    ],
    "1.500|estrelas"
   ],
   [
    "Mas o detalhe é outro: quando não acha dado confiável, ela te avisa o que falta, em vez de inventar número.",
    [
-    "vs:IA que inventa número|IA que diz o que falta"
+    "vs:IA que inventa número|IA que diz o que falta",
+    "choice:inventar número|mostrar o que falta"
    ],
    "Não inventa|número"
   ],
@@ -38,14 +41,16 @@
   [
    "Passo três: ela te faz perguntas de múltipla escolha, público, material e visual. Nada de página em branco.",
    [
-    "pic:real/hymck-escolhe.png|ela pergunta, você escolhe"
+    "pic:real/hymck-escolhe.png|ela pergunta, você escolhe",
+    "slots:VOCÊ ESCOLHE|público;material;visual"
    ],
    "3. Você só|escolhe"
   ],
   [
    "Passo quatro: ela escreve a história da apresentação, com a conclusão no título de cada slide, e você aprova.",
    [
-    "step:4|A história vem antes do slide"
+    "step:4|A história vem antes do slide",
+    "list:A HISTÓRIA|uma conclusão por slide;título que já diz tudo;você aprova antes"
    ],
    "4. Você|aprova"
   ],
@@ -67,21 +72,24 @@
   [
    "Junto vem uma planilha do Excel com a fonte de cada número, slide por slide.",
    [
-    "pic:real/hymck-fonte.png|cada número com a sua fonte"
+    "pic:real/hymck-fonte.png|cada número com a sua fonte",
+    "check:1-3|Valor;Fonte;Link"
    ],
    "Fonte de|cada número"
   ],
   [
    "No exemplo do criador, saiu um deck inteiro só com dados públicos.",
    [
-    "pic:real/hymck-deck.png|deck pronto, só com dados públicos"
+    "circle:real/hymck-deck.png|só dados públicos",
+    "nodes:Briefing;História;Dados;Deck"
    ],
    "Deck|pronto"
   ],
   [
    "Serve pra analisar concorrente, testar mercado novo ou preparar reunião com a diretoria.",
    [
-    "list:SERVE PRA|analisar concorrente;testar mercado novo;reunião com a diretoria"
+    "list:SERVE PRA|analisar concorrente;testar mercado novo;reunião com a diretoria",
+    "menu:Concorrente;Mercado novo;Diretoria ✓"
    ],
    "Serve|pra quê"
   ],

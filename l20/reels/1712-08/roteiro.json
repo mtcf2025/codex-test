@@ -3,42 +3,48 @@
   [
    "A Meta liberou de graça uma IA que transforma suas fotos num cenário 3D inteiro, e o Claude monta o resto.",
    [
-    "prod:real/mapanything-3d.png|MapAnything, da Meta|fotos viram cenário 3D"
+    "prod:real/mapanything-3d.png|MapAnything, da Meta|fotos viram cenário 3D",
+    "circle:real/mapanything-3d.png|poucas fotos, cena inteira"
    ],
    "Fotos viram|mundo 3D"
   ],
   [
    "São cinco ferramentas grátis, e uma tem quase quarenta mil estrelas no GitHub, mais que muito app famoso.",
    [
-    "num:5|ferramentas grátis|uma com quase 40 mil estrelas|real/github-cat.png"
+    "num:5|ferramentas grátis|uma com quase 40 mil estrelas|real/github-cat.png",
+    "slots:5 FERRAMENTAS|MapAnything;Blender MCP;Hunyuan 3D;UniRig;Poly Haven"
    ],
    "5 ferramentas|grátis"
   ],
   [
    "Só que o detalhe é outro: você não precisa saber nada de 3D, quem mexe no programa é o Claude.",
    [
-    "vs:meses aprendendo 3D|o Claude mexe por você"
+    "vs:meses aprendendo 3D|o Claude mexe por você",
+    "nodes:Você pede;Claude mexe;Blender;Cena 3D"
    ],
    "Sem saber|3D"
   ],
   [
    "Ferramenta um: o MapAnything, da Meta. Você manda umas fotos ou um vídeo, e ele monta a cena 3D completa.",
    [
-    "pic:real/mapanything-gradio.png|MapAnything: fotos viram cena 3D"
+    "pic:real/mapanything-gradio.png|MapAnything: fotos viram cena 3D",
+    "term:$ git clone facebookresearch/map-anything;✓ fotos viram cena 3D"
    ],
    "1. MapAnything|da Meta"
   ],
   [
    "Ferramenta dois: o Blender MCP liga o Claude no Blender, e ele monta cenário, personagem e animação por você.",
    [
-    "nodes:Claude;Blender MCP;Blender;Cena pronta"
+    "nodes:Claude;Blender MCP;Blender;Cena pronta",
+    "prod:real/blender-logo.png|Blender MCP|quase 40 mil estrelas"
    ],
    "2. Claude|no Blender"
   ],
   [
    "Ferramenta três: o Hunyuan 3D, da Tencent, transforma uma única foto num modelo 3D cheio de detalhe.",
    [
-    "prod2:real/tencent-logo.svg|Tencent|real/hunyuan3d-paint.jpg|Hunyuan 3D: foto vira modelo"
+    "prod2:real/tencent-logo.svg|Tencent|real/hunyuan3d-paint.jpg|Hunyuan 3D: foto vira modelo",
+    "pic:real/hunyuan3d-system.jpg|Hunyuan 3D: forma e textura"
    ],
    "3. Hunyuan 3D|da Tencent"
   ],
@@ -53,28 +59,32 @@
   [
    "Ferramenta quatro: o UniRig põe esqueleto no personagem, e o Claude faz ele andar e pular.",
    [
-    "pic:real/unirig-teaser.jpg|UniRig: esqueleto em cada personagem"
+    "pic:real/unirig-teaser.jpg|UniRig: esqueleto em cada personagem",
+    "check:1-3|Esqueleto;Pose;Animação"
    ],
    "4. UniRig|dá movimento"
   ],
   [
    "Ferramenta cinco: o Poly Haven, texturas e luz grátis de artista profissional.",
    [
-    "prod:real/polyhaven-render.jpg|Poly Haven|texturas e luz grátis"
+    "prod:real/polyhaven-render.jpg|Poly Haven|texturas e luz grátis",
+    "list:POLY HAVEN|texturas;materiais;iluminação"
    ],
    "5. Poly Haven|acabamento"
   ],
   [
    "No Claude Code, é só pedir: instala as cinco e monta uma vila com as minhas fotos.",
    [
-    "chat:Instala as 5 e monta uma vila medieval com as minhas fotos|Pronto ✓ cena montada no Blender"
+    "chat:Instala as 5 e monta uma vila medieval com as minhas fotos|Pronto ✓ cena montada no Blender",
+    "prompt:SEU PEDIDO|Instala as 5 ferramentas e monta uma vila com as fotos da pasta /fotos"
    ],
    "É só|pedir"
   ],
   [
    "Serve pra cenário do canal, mascote e abertura em 3D, sem estúdio.",
    [
-    "list:SEM ESTÚDIO|cenário do canal;mascote em 3D;abertura animada"
+    "list:SEM ESTÚDIO|cenário do canal;mascote em 3D;abertura animada",
+    "menu:Cenário do canal;Mascote 3D ✓;Abertura animada"
    ],
    "Sem estúdio|sem equipe"
   ],
