@@ -572,7 +572,7 @@ window.frame=function(t){
   const V=window.VERT?(d._vs||VS):1;
   if(tk.cont){ // 16/12/2026 (Manel): close-up nunca corta a tela pela lateral. Zoom limitado ao que cabe no quadro e centrado na caixa dos elementos.
    const b=d._bb,g=0.06*Math.min(1,loc0/dur);
-   if(b&&b.x1>b.x0){const bw=b.x1-b.x0,bh=b.y1-b.y0,zmax=Math.max(1,Math.min(1920/bw,1080/bh)*0.96),z=Math.min(1.55+g,zmax),mx=(b.x0+b.x1)/2,my=(b.y0+b.y1)/2;
+   if(b&&b.x1>b.x0){const bw=b.x1-b.x0,bh=b.y1-b.y0,zmax=window.VERT?Math.max(1,Math.min(1036/(V*bw),1100/(V*bh))):Math.max(1,Math.min(1920/bw,1080/bh)*0.96)/*17/12: no vertical cabem só 1080 px de largura*/,z=Math.min(1.55+g,zmax),mx=(b.x0+b.x1)/2,my=(b.y0+b.y1)/2;
     d._cam.style.transformOrigin='960px 540px';d._cam.style.transform=`scale(${V*z}) translate(${(960-mx).toFixed(1)}px,${(540-my).toFixed(1)}px)`;}
    else{d._cam.style.transformOrigin=`${tk.fx}px ${tk.fy}px`;d._cam.style.transform=`scale(${V*(1.55+g)})`;}}
   else if(window.REELCAM&&!tk.screen&&tk.els&&tk.els.length&&d._bb){ // câmera nova (11/12, só Reels): punch-in no elemento principal na metade do take,
