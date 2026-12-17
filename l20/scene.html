@@ -479,7 +479,7 @@ function filler(txt){const t=txt.toLowerCase();const k=keyword(txt);const o=[];
 let BGS_SCREEN=['gridslate','teal','grid','gridink','dots','charcoal','wall'],BGS_ALL=['ice','gridslate','dots','ice','gridink','teal','grid','charcoal','wall'];
 const GLOWS=[LIME,ORANGE,BLUE,PURPLE,TEAL,RED];
 let TAKES=[];
-function plan(S){TAKES=[];let chap='';let lastCharT=-1e9;const recent=[];let prevType='',prevBg='',bi=0,gi=0;
+function plan(S){TAKES=[];let chap='';let lastCharT=-1e9,lastWallT=-1e9;const recent=[];let prevType='',prevBg='',bi=0,gi=0;
  const pickBg=(screen,dark,forced)=>{if(forced)return forced;const L=screen||dark?BGS_SCREEN:BGS_ALL;for(let j=0;j<L.length;j++){const b=L[(bi+j)%L.length];if(b!=prevBg){bi=(bi+j+1);return b;}}return L[0];};
  BEATS.forEach((bs,f)=>{const st=S[f][0],en=(f+1<S.length?S[f+1][0]:S[f][1]+1),len=en-st;const N=Math.max(1,Math.ceil(len/2.9));
   const queue=bs.filter(b=>!recent.slice(-14).includes(b));const out=[];
@@ -489,15 +489,17 @@ function plan(S){TAKES=[];let chap='';let lastCharT=-1e9;const recent=[];let pre
    if(last&&last.screen&&!last.cont){tk={...last,cont:1,t0:(last.t0||0)+len/N};}   // close-up da mesma tela, animação continua
    else if(queue.length){const b=queue.shift();const ty=b.split(':')[0];const args=b.slice(ty.length+1).split('|');
      tk={key:b,type:ty,gen:(th)=>(R[ty]||R.big)(args,th)};}
+   else if(i>0&&out.length&&!window.VERT&&(st+len*(i+1)/N-out[out.length-1].start)<=5.8){continue;} // 16/12/2026: sem beat novo, a tomada anterior segue na tela (até ~5,8 s) em vez de enchimento repetido
    else{const tnow=st+len*i/N; // 16/12/2026 (Manel): tela mascote+palavra ('char') quase nunca: no máximo 1 a cada 120 s e nunca seguida de outra igual (nem do beat cut:)
     const charOk=(tnow-lastCharT)>=120&&prevType!='char'&&prevType!='cut';
-    const all=filler(FALAS[f]).filter(([n])=>n!='char'||charOk);
+    const wallOk=(tnow-lastWallT)>=45&&prevType!='wall';
+    let all=filler(FALAS[f]).filter(([n])=>(n!='char'||charOk)&&(n!='wall'||wallOk));if(!all.length)all=filler(FALAS[f]);
     const opts=all.filter(([n])=>n!=prevType&&!recent.slice(-6).includes('fill:'+n));const [n,g]=opts[(fillN++)%opts.length]||all.find(([n])=>n!=prevType)||all[0];
      tk={key:'fill:'+n,type:n,gen:()=>g()};}
    if(!tk.cont){const probe=tk.gen('dark');const bg=pickBg(probe.screen,probe.dark||SCREEN_TYPES.has(tk.type),probe.bg);const th=bg=='ice'?'light':'dark';const T=th=='dark'?probe:tk.gen('light');
      Object.assign(tk,T,{bg,th,glow:GLOWS[(gi++)%GLOWS.length],t0:0});prevBg=bg;}
    if(/^step:/.test(tk.key||''))chap=tk.key.slice(5).replace('|',' · ');tk.chap=chap;tk.capt=keyword(FALAS[f]);tk.title=(window.TITLES||[])[f]||'';
-   tk.start=f==0&&i==0?0:st+len*i/N+(i==0?(window.JCUT||0):0);if(tk.type=='char'||tk.type=='cut')lastCharT=tk.start;/* J-cut (11/12, só Reels): a voz da fala nova entra antes da imagem */out.push(tk);recent.push(tk.key);prevType=tk.type;}
+   tk.start=f==0&&i==0?0:st+len*i/N+(i==0?(window.JCUT||0):0);if(tk.type=='char'||tk.type=='cut')lastCharT=tk.start;if(tk.type=='wall')lastWallT=tk.start;/* J-cut (11/12, só Reels): a voz da fala nova entra antes da imagem */out.push(tk);recent.push(tk.key);prevType=tk.type;}
   TAKES.push(...out);});}
 const ease=x=>1-Math.pow(1-Math.max(0,Math.min(1,x)),4);
 const easeIO=x=>{x=Math.max(0,Math.min(1,x));return x<.5?8*x*x*x*x:1-Math.pow(-2*x+2,4)/2};
