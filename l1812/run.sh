@@ -2,7 +2,7 @@
 # Longo 18/12/2026 (Claude apagou as provas) no pod: voz do Manel 12/12 (1.1x, blocos 2 frases, fade 40 ms, pausa 0,25 s) + render + mux.
 # Uso: bash l1812/run.sh [voz|render|teste]
 set -e
-T0=$(date +%s); R=$(cd "$(dirname "$0")/.." && pwd); V=$R/l20; D=$R/l1812; W=/workspace/l1812
+T0=$(date +%s); R=$(cd "$(dirname "$0")/.." && pwd); V=$R/l20; D=$R/l1812; W=/tmp/l1812
 mkdir -p $W; cd $W; exec > >(tee -a $W/log.txt) 2>&1
 echo "inicio $1 $(date -u +%T)"; PY=/workspace/venv/bin/python; export HF_HUB_OFFLINE=1
 ( $PY -m playwright install-deps chromium > /tmp/deps.log 2>&1; echo deps-ok >> /tmp/deps.log ) &
