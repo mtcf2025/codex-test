@@ -59,3 +59,17 @@ mapanything-3d.png (recorte do teaser.png) / mapanything-gradio.png: README ofic
 hunyuan3d-system.jpg + hunyuan3d-paint.jpg (recorte): README oficial github.com/Tencent-Hunyuan/Hunyuan3D-2
 unirig-teaser.jpg: README oficial github.com/VAST-AI-Research/UniRig (MIT)
 polyhaven-render.jpg: og:image oficial de polyhaven.com
+
+# 18/12 PaperOrchestra (Google Cloud AI Research)
+po-overview.png, po-step3.png, po-step5.png (recortes), po-human_eval_bar.png, po-paper-top.jpg: https://yiwen-song.github.io/paper_orchestra/ (figuras oficiais) | repo https://github.com/google-research/paper-orchestra (Apache-2.0) | arXiv 2604.05018
+# 18/12 5 skills do Claude (todas do README oficial de cada repo no GitHub)
+sk-anti.png: github.com/mankidev/antialgorithm images/showcase.png (MIT)
+sk-scroll.jpg: github.com/scrolltide/ai-studio-skill docs/free-shelf.jpg
+sk-vis.png: github.com/Aaryan1524/Visualize gallery/previews/turbofan-studio.webp (MIT)
+sh-a/b/c.png: quadros das demos de github.com/fahniazz/claude-shorts-skills docs/demo (MIT)
+sk-sprite.png: github.com/danielwh2/ply2d (ex sprite-stacking) media/hero-dark.png (MIT)
+# 18/12 Google Vids 25 vídeos grátis
+vids-hero.png e vids-avatar.png: blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/ (16/12/2026)
+vids-6x.jpg: quadro do Reel oficial @googleworkspace DhBQCi1KTCF
+# 18/12 MiroFish
+mf-logo.jpg, mf-s1/2/4/5.jpg (telas oficiais), shanda-logo.png: github.com/666ghj/MiroFish README static/image (AGPL-3.0, 88.356 estrelas em 18/12)
