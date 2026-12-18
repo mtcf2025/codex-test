@@ -11,7 +11,7 @@
   [
    "Somadas, já passam de oito mil e novecentas estrelas em pouco mais de um mês.",
    [
-    "num:8.900|estrelas no GitHub|em pouco mais de 1 mês|real/github-cat.png"
+    "num:8900|estrelas no GitHub|em pouco mais de 1 mês|real/github-cat.png"
    ],
    "8.900|estrelas"
   ],
@@ -33,7 +33,8 @@
   [
    "Sem ela, seis cartazes quase iguais. Com ela, seis que ninguém confunde.",
    [
-    "choice:seis cartazes quase iguais|seis cartazes que ninguém confunde"
+    "choice:seis cartazes quase iguais|seis cartazes que ninguém confunde",
+    "slots:COM ANTIALGORITHM|cada cartaz com um estilo;nada de pôr do sol repetido;ideia que chama atenção"
    ],
    "Sem e|com ela"
   ],
@@ -79,7 +80,8 @@
   [
    "Número cinco: Sprite Stacking, que agora se chama ply2d. Você desenha um carrinho em pixel art e ele vira um 3D que gira.",
    [
-    "pic:real/sk-sprite.png|pixel art que gira"
+    "prod:real/sk-sprite-3d.png|ply2d|pixel art que gira",
+    "step:5|Pixel art que vira 3D"
    ],
    "5. Pixel art|que gira"
   ],
