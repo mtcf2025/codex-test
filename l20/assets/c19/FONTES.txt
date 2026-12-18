@@ -1,0 +1,5 @@
+blog.jpg: print de https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ (18/12/2026)
+antigravity.jpg: print de https://antigravity.google/blog (18/12/2026)
+modelos.jpg e aistudio.jpg: prints de https://aistudio.google.com (seletor de modelo, 18/12/2026), e-mail da conta cortado
+gemini.png: logo Gemini 2025 de gstatic.com (logo_gemini_2025_color)
+ref-*.jpg: capas dos vídeos de referência (YouTube)
