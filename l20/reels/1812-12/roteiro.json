@@ -1,49 +1,135 @@
 {
  "falas": [
-  ["Cinco skills novas do Claude estão explodindo no GitHub agora, e as cinco são de graça.",
-   ["prod:claude.png|5 skills do Claude|de graça no GitHub", "pic:real/sk-anti.png|a primeira da lista"],
-   "5 skills|do Claude"],
-  ["Somadas, já passam de oito mil e novecentas estrelas em pouco mais de um mês, mais que muito app famoso.",
-   ["num:8.900|estrelas no GitHub|em pouco mais de 1 mês|real/github-cat.png"],
-   "8.900|estrelas"],
-  ["Mas não é o que você pensa: elas não deixam o Claude mais inteligente, deixam ele mais criativo.",
-   ["vs:Claude mais inteligente|Claude mais criativo"],
-   "Mais|criativo"],
-  ["Número um: Antialgorithm. Ela faz o Claude pular a primeira ideia, a mais óbvia, e te entregar algo que chama atenção.",
-   ["step:1|Antialgorithm", "circle:real/sk-anti.png|sem ela em cima, com ela embaixo"],
-   "1. Fora do|óbvio"],
-  ["Repara: sem ela, seis cartazes quase iguais. Com ela, seis cartazes que ninguém confunde.",
-   ["choice:seis cartazes quase iguais|seis cartazes que ninguém confunde"],
-   "Sem e|com ela"],
-  ["Número dois: a skill grátis da Scrolltide. Você descreve o site e o Claude monta uma página que se mexe quando você rola.",
-   ["pic:real/sk-scroll.jpg|sites que se mexem quando você rola", "prompt:SEU PEDIDO|Monta a página da minha marca com cenas que deslizam quando eu rolo a tela"],
-   "2. Site que|se mexe"],
-  ["Número três: Visualize. Você escreve uma linha, tipo explica como funciona um motor de avião, e ganha um modelo 3D que gira, com narração.",
-   ["chat:Explica como funciona um motor de avião|Pronto ✓ modelo 3D que gira, com narração", "prod:real/sk-vis.png|Visualize|motor de avião em 3D"],
-   "3. Explica|em 3D"],
-  ["Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
-   ["big:Comenta|DORME", "muse:dorme"],
-   "Comenta|DORME"],
-  ["Número quatro: Claude Shorts. Você manda a ideia de uma história e ele anima um desenho 3D inteiro no seu computador, com legenda.",
-   ["phones:real/sh-a.png;real/sh-b.png;real/sh-c.png|Ideia 1;Ideia 2;Ideia 3", "nodes:Ideia;Roteiro;Cena 3D;Short pronto"],
-   "4. Desenho|em 3D"],
-  ["E sem gerar vídeo com IA: é código montando a cena, quadro a quadro.",
-   ["slots:COMO ELE MONTA|cena em 3D no navegador;legenda palavra por palavra;vídeo vertical pronto"],
-   "Sem vídeo|de IA"],
-  ["Número cinco: Sprite Stacking, que agora se chama ply2d. Você desenha um carrinho em pixel art e ele vira um 3D que gira.",
-   ["pic:real/sk-sprite.png|pixel art que gira"],
-   "5. Pixel art|que gira"],
-  ["Agora o alerta honesto: são projetos da comunidade, não da Anthropic. Lê o que cada uma faz antes de instalar.",
-   ["sticker:lupa.png|alerta honesto", "stamp:NÃO É DA ANTHROPIC|red"],
-   "Alerta|honesto"],
-  ["Pra instalar, é uma linha só no terminal.",
-   ["term:$ npx skills add scrolltide/ai-studio-skill;✓ skill instalada no Claude"],
-   "Instala em|1 linha"],
-  ["Qual das cinco você testa primeiro? Salva o vídeo e me conta aqui nos comentários.",
-   ["check:1-5|Antialgorithm;Scrolltide;Visualize;Claude Shorts;ply2d", "icon:claude.png|Salva|e me conta"],
-   "Qual você|testa?"]
+  [
+   "Cinco skills novas do Claude estão explodindo no GitHub agora, e as cinco são de graça.",
+   [
+    "prod:claude.png|5 skills do Claude|de graça no GitHub",
+    "pic:real/sk-anti.png|a primeira da lista"
+   ],
+   "5 skills|do Claude"
+  ],
+  [
+   "Somadas, já passam de oito mil e novecentas estrelas em pouco mais de um mês.",
+   [
+    "num:8.900|estrelas no GitHub|em pouco mais de 1 mês|real/github-cat.png"
+   ],
+   "8.900|estrelas"
+  ],
+  [
+   "Mas não é o que você pensa: elas não deixam o Claude mais inteligente, deixam ele mais criativo.",
+   [
+    "vs:Claude mais inteligente|Claude mais criativo"
+   ],
+   "Mais|criativo"
+  ],
+  [
+   "Número um: Antialgorithm. O Claude pula a ideia mais óbvia e entrega algo que chama atenção.",
+   [
+    "step:1|Antialgorithm",
+    "circle:real/sk-anti.png|sem ela em cima, com ela embaixo"
+   ],
+   "1. Fora do|óbvio"
+  ],
+  [
+   "Sem ela, seis cartazes quase iguais. Com ela, seis que ninguém confunde.",
+   [
+    "choice:seis cartazes quase iguais|seis cartazes que ninguém confunde"
+   ],
+   "Sem e|com ela"
+  ],
+  [
+   "Número dois: a skill grátis da Scrolltide. Você descreve o site e o Claude monta uma página que se mexe quando você rola.",
+   [
+    "pic:real/sk-scroll.jpg|sites que se mexem quando você rola",
+    "prompt:SEU PEDIDO|Monta a página da minha marca com cenas que deslizam quando eu rolo a tela"
+   ],
+   "2. Site que|se mexe"
+  ],
+  [
+   "Número três: Visualize. Você pede, explica um motor de avião, e ganha um modelo 3D que gira, com narração.",
+   [
+    "chat:Explica como funciona um motor de avião|Pronto ✓ modelo 3D que gira, com narração",
+    "prod:real/sk-vis.png|Visualize|motor de avião em 3D"
+   ],
+   "3. Explica|em 3D"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Número quatro: Claude Shorts. Você manda a ideia de uma história e ele anima um desenho 3D no seu computador.",
+   [
+    "phones:real/sh-a.png;real/sh-b.png;real/sh-c.png|Ideia 1;Ideia 2;Ideia 3",
+    "nodes:Ideia;Roteiro;Cena 3D;Short pronto"
+   ],
+   "4. Desenho|em 3D"
+  ],
+  [
+   "E sem gerar vídeo com IA: é código montando a cena, quadro a quadro.",
+   [
+    "slots:COMO ELE MONTA|cena em 3D no navegador;legenda palavra por palavra;vídeo vertical pronto"
+   ],
+   "Sem vídeo|de IA"
+  ],
+  [
+   "Número cinco: Sprite Stacking, que agora se chama ply2d. Você desenha um carrinho em pixel art e ele vira um 3D que gira.",
+   [
+    "pic:real/sk-sprite.png|pixel art que gira"
+   ],
+   "5. Pixel art|que gira"
+  ],
+  [
+   "Agora o alerta honesto: são projetos da comunidade, não da Anthropic. Lê o que cada uma faz antes de instalar.",
+   [
+    "sticker:lupa.png|alerta honesto",
+    "stamp:NÃO É DA ANTHROPIC|red"
+   ],
+   "Alerta|honesto"
+  ],
+  [
+   "Pra instalar, é uma linha só no terminal.",
+   [
+    "term:$ npx skills add scrolltide/ai-studio-skill;✓ skill instalada no Claude"
+   ],
+   "Instala em|1 linha"
+  ],
+  [
+   "Qual das cinco você testa primeiro? Salva e me conta nos comentários.",
+   [
+    "check:1-5|Antialgorithm;Scrolltide;Visualize;Claude Shorts;ply2d",
+    "icon:claude.png|Salva|e me conta"
+   ],
+   "Qual você|testa?"
+  ]
  ],
- "mascotes": ["claude.png", "real/github-cat.png", "claude-code.png"],
- "chars": ["claude.png", "real/github-cat.png"],
- "voz": {"Antialgorithm": "Ânti Algorítmo", "Scrolltide": "Scrôl Táid", "Visualize": "Víjuàlaiz", "Claude Shorts": "Clóde Shórts", "Sprite Stacking": "Spráit Stéquin", "ply2d": "plai dois dê", "Claude": "Clóde", "GitHub": "Guít Râb", "Anthropic": "Ântropic", "pixel art": "pícsel árt", "skills": "squíls", "skill": "squíl", "IA": "I A", "3D": "três dê"}
+ "mascotes": [
+  "claude.png",
+  "real/github-cat.png",
+  "claude-code.png"
+ ],
+ "chars": [
+  "claude.png",
+  "real/github-cat.png"
+ ],
+ "voz": {
+  "Antialgorithm": "Ânti Algorítmo",
+  "Scrolltide": "Scrôl Táid",
+  "Visualize": "Víjuàlaiz",
+  "Claude Shorts": "Clóde Shórts",
+  "Sprite Stacking": "Spráit Stéquin",
+  "ply2d": "plai dois dê",
+  "Claude": "Clóde",
+  "GitHub": "Guít Râb",
+  "Anthropic": "Ântropic",
+  "pixel art": "pícsel árt",
+  "skills": "squíls",
+  "skill": "squíl",
+  "IA": "I A",
+  "3D": "três dê"
+ }
 }

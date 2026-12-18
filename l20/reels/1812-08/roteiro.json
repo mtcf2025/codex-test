@@ -1,52 +1,132 @@
 {
  "falas": [
-  ["O Google liberou de graça uma IA que escreve o seu artigo científico inteiro, só com a sua ideia e as suas anotações.",
-   ["prod:google/google-logo.png|PaperOrchestra|do Google, de graça", "pic:real/po-paper-top.jpg|artigo pronto pra enviar"],
-   "Google escreve|seu artigo"],
-  ["São cinco agentes de IA trabalhando juntos, uma equipe inteira de pesquisa que não para nem pra almoçar.",
-   ["num:5|agentes de IA|uma equipe de pesquisa inteira|google/google-g.png"],
-   "5 agentes|numa equipe"],
-  ["Mas o detalhe é outro: cada citação é conferida numa base com milhões de estudos, então nenhuma fonte é inventada.",
-   ["vs:IA que inventa fonte|cada citação conferida", "pic:real/po-step3.png|confere no Semantic Scholar"],
-   "Zero fonte|inventada"],
-  ["Passo um: você junta o material bruto. A ideia em poucas linhas, o registro dos experimentos e o modelo do congresso.",
-   ["slots:O MATERIAL BRUTO|a ideia em poucas linhas;o registro dos experimentos;o modelo do congresso"],
-   "1. Junta o|material"],
-  ["Passo dois: o primeiro agente monta o esqueleto do artigo e o plano de cada gráfico.",
-   ["step:2|O esqueleto do artigo", "list:O ESQUELETO|as seções;os gráficos;o plano de escrita"],
-   "2. Monta o|esqueleto"],
-  ["Passo três: um agente desenha os gráficos e outro pesquisa os estudos certos, os dois ao mesmo tempo.",
-   ["nodes:Esqueleto;Gráficos;Pesquisa;Texto"],
-   "3. Gráficos e|pesquisa"],
-  ["Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
-   ["big:Comenta|DORME", "muse:dorme"],
-   "Comenta|DORME"],
-  ["Passo quatro: o agente escritor junta tudo e entrega o rascunho completo, já no formato do congresso.",
-   ["term:$ python paper_writing_cli.py --use_plotting true;✓ rascunho completo em LaTeX"],
-   "4. Rascunho|completo"],
-  ["Passo cinco: um revisor durão lê, dá nota e manda reescrever até o texto parar de melhorar.",
-   ["pic:real/po-step5.png|o revisor que manda refazer", "check:1-3|Melhorou;Ficou igual;Piorou"],
-   "5. Revisor|durão"],
-  ["O Google testou em duzentos artigos dos maiores congressos de IA, com pesquisadores avaliando às cegas.",
-   ["circle:real/po-human_eval_bar.png|teste cego com pesquisadores"],
-   "200 artigos|testados"],
-  ["Na revisão de literatura, ele ganhou de outra IA em setenta e três por cento das comparações.",
-   ["stamp:GANHOU EM 73%|lime"],
-   "Ganhou em|73%"],
-  ["Serve pra trabalho de faculdade, relatório técnico ou estudo de mercado com fonte de verdade.",
-   ["menu:Faculdade;Relatório técnico;Estudo de mercado ✓"],
-   "Serve|pra quê"],
-  ["Agora o alerta honesto: o código é grátis, mas roda com a sua chave do Gemini ou da OpenAI, e o artigo escrito por gente ainda ganhou na maioria.",
-   ["sticker:lupa.png|alerta honesto", "prod2:real/gemini_logo.png|Gemini|real/openai-logo.png|OpenAI"],
-   "Alerta|honesto"],
-  ["Ou seja: ele não substitui você, ele tira a parte chata do caminho.",
-   ["chat:Escreve a revisão de literatura com fontes reais|Pronto ✓ cada citação conferida"],
-   "Tira a parte|chata"],
-  ["Salva esse vídeo e testa no seu próximo trabalho.",
-   ["icon:google/google-g.png|Salva|pra não perder"],
-   "Salva|pra testar"]
+  [
+   "O Google liberou de graça uma IA que escreve o seu artigo científico inteiro, só com a sua ideia e as anotações.",
+   [
+    "prod:google/google-logo.png|PaperOrchestra|do Google, de graça",
+    "pic:real/po-paper-top.jpg|artigo pronto pra enviar"
+   ],
+   "Google escreve|seu artigo"
+  ],
+  [
+   "São cinco agentes de IA trabalhando juntos, uma equipe de pesquisa que não para nem pra almoçar.",
+   [
+    "num:5|agentes de IA|uma equipe de pesquisa inteira|google/google-g.png"
+   ],
+   "5 agentes|numa equipe"
+  ],
+  [
+   "Mas o detalhe é outro: cada citação é conferida numa base com milhões de estudos. Nenhuma fonte inventada.",
+   [
+    "vs:IA que inventa fonte|cada citação conferida",
+    "pic:real/po-step3.png|confere no Semantic Scholar"
+   ],
+   "Zero fonte|inventada"
+  ],
+  [
+   "Passo um: você junta a ideia em poucas linhas, o registro dos experimentos e o modelo do congresso.",
+   [
+    "slots:O MATERIAL BRUTO|a ideia em poucas linhas;o registro dos experimentos;o modelo do congresso"
+   ],
+   "1. Junta o|material"
+  ],
+  [
+   "Passo dois: o primeiro agente monta o esqueleto do artigo e o plano de cada gráfico.",
+   [
+    "step:2|O esqueleto do artigo",
+    "list:O ESQUELETO|as seções;os gráficos;o plano de escrita"
+   ],
+   "2. Monta o|esqueleto"
+  ],
+  [
+   "Passo três: um agente desenha os gráficos e outro pesquisa os estudos, ao mesmo tempo.",
+   [
+    "nodes:Esqueleto;Gráficos;Pesquisa;Texto"
+   ],
+   "3. Gráficos e|pesquisa"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Passo quatro: o escritor junta tudo e entrega o rascunho completo, no formato do congresso.",
+   [
+    "term:$ python paper_writing_cli.py --use_plotting true;✓ rascunho completo em LaTeX"
+   ],
+   "4. Rascunho|completo"
+  ],
+  [
+   "Passo cinco: um revisor durão dá nota e manda reescrever até parar de melhorar.",
+   [
+    "pic:real/po-step5.png|o revisor que manda refazer",
+    "check:1-3|Melhorou;Ficou igual;Piorou"
+   ],
+   "5. Revisor|durão"
+  ],
+  [
+   "O Google testou em duzentos artigos dos maiores congressos de IA, com avaliação às cegas.",
+   [
+    "circle:real/po-human_eval_bar.png|teste cego com pesquisadores"
+   ],
+   "200 artigos|testados"
+  ],
+  [
+   "Na revisão de literatura, ele ganhou de outra IA em setenta e três por cento das comparações.",
+   [
+    "stamp:GANHOU EM 73%|lime"
+   ],
+   "Ganhou em|73%"
+  ],
+  [
+   "Serve pra trabalho de faculdade, relatório técnico ou estudo de mercado.",
+   [
+    "menu:Faculdade;Relatório técnico;Estudo de mercado ✓"
+   ],
+   "Serve|pra quê"
+  ],
+  [
+   "Agora o alerta honesto: o código é grátis, mas roda com a sua chave do Gemini ou da OpenAI.",
+   [
+    "sticker:lupa.png|alerta honesto",
+    "prod2:real/gemini_logo.png|Gemini|real/openai-logo.png|OpenAI"
+   ],
+   "Alerta|honesto"
+  ],
+  [
+   "E no teste, o artigo escrito por gente ainda ganhou na maioria: ele ajuda, não substitui você.",
+   [
+    "chat:Escreve a revisão de literatura com fontes reais|Pronto ✓ cada citação conferida"
+   ],
+   "Ajuda, não|substitui"
+  ],
+  [
+   "Salva esse vídeo e testa no seu próximo trabalho.",
+   [
+    "icon:google/google-g.png|Salva|pra não perder"
+   ],
+   "Salva|pra testar"
+  ]
  ],
- "mascotes": ["google/google-logo.png", "google/google-g.png", "real/google-cloud-logo.svg"],
- "chars": ["google/google-g.png", "real/google-cloud-logo.svg"],
- "voz": {"PaperOrchestra": "Pêiper Orquéstra", "Google": "Gúgol", "Gemini": "Djémini", "OpenAI": "Ôupen Ei Ai", "IA": "I A", "LaTeX": "Lêitec"}
+ "mascotes": [
+  "google/google-logo.png",
+  "google/google-g.png",
+  "real/google-cloud-logo.svg"
+ ],
+ "chars": [
+  "google/google-g.png",
+  "real/google-cloud-logo.svg"
+ ],
+ "voz": {
+  "PaperOrchestra": "Pêiper Orquéstra",
+  "Google": "Gúgol",
+  "Gemini": "Djémini",
+  "OpenAI": "Ôupen Ei Ai",
+  "IA": "I A",
+  "LaTeX": "Lêitec"
+ }
 }
