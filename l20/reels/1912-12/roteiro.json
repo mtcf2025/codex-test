@@ -1,0 +1,121 @@
+{
+ "falas": [
+  [
+   "Cuidado com o ChatGPT, porque ele nem sempre está certo. Mas tem como corrigir.",
+   [
+    "prod:real/chatgpt-logo.svg|ChatGPT|erra, mas tem conserto",
+    "chat:Me passa a fonte desse número|Hmm, não tenho a fonte 😬"
+   ],
+   "ChatGPT|erra"
+  ],
+  [
+   "É um ajuste de dois minutos, menos que passar um café, e ele começa a mostrar de onde tirou cada resposta.",
+   [
+    "num:2|minutos de ajuste|menos que passar um café|real/openai-logo.png"
+   ],
+   "Ajuste de|2 minutos"
+  ],
+  [
+   "Só que esse ajuste não fica no chat. Fica escondido no menu.",
+   [
+    "vs:pedir no chat|ajuste escondido no menu"
+   ],
+   "Escondido|no menu"
+  ],
+  [
+   "Abre o ChatGPT no celular e toca nos dois risquinhos lá em cima, do lado esquerdo.",
+   [
+    "step:1|Os dois risquinhos",
+    "icon:real/chatgpt-logo.svg|Menu|lá em cima"
+   ],
+   "1. Abre o|menu"
+  ],
+  [
+   "Toca no seu nome e entra em Personalização.",
+   [
+    "menu:Seu nome;Personalização ✓;Configurações"
+   ],
+   "2. Persona-|lização"
+  ],
+  [
+   "Em estilo e tom, escolhe Profissional. Ele para de enrolar e vai direto ao ponto.",
+   [
+    "choice:estilo padrão|estilo Profissional",
+    "pic:real/openai-logo.png|estilo e tom"
+   ],
+   "3. Estilo|Profissional"
+  ],
+  [
+   "Nas características, deixa o entusiasmo em menos e os emojis em menos.",
+   [
+    "slots:CARACTERÍSTICAS|Entusiasmo: menos;Emoji: menos;Cabeçalhos: padrão"
+   ],
+   "4. Menos|enfeite"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Agora o principal: no campo de instruções personalizadas, cola esse pedido.",
+   [
+    "step:5|Instruções personalizadas"
+   ],
+   "5. O pedido|principal"
+  ],
+  [
+   "Quero respostas só de fontes confiáveis, e inclua sempre o link de onde tirou cada informação.",
+   [
+    "prompt:COLA ISSO|Quero respostas só de fontes confiáveis. Inclua sempre o link de onde tirou cada informação."
+   ],
+   "Fonte e|link sempre"
+  ],
+  [
+   "Salva. A partir daí, cada pergunta volta com a fonte e o link pra você conferir.",
+   [
+    "chat:Quanto custa abrir um MEI?|Resposta com fonte 🔗 link pra conferir",
+    "nodes:Pergunta;Busca;Fonte;Link"
+   ],
+   "Toda resposta|com link"
+  ],
+  [
+   "Alerta honesto: isso diminui o erro, mas não zera. A IA ainda pode inventar.",
+   [
+    "sticker:lupa.png|alerta honesto",
+    "stamp:NÃO ZERA O ERRO|red"
+   ],
+   "Diminui,|não zera"
+  ],
+  [
+   "Então abre o link antes de usar o número num trabalho ou num post.",
+   [
+    "check:1-3|Abre o link;Confere o número;Só depois usa"
+   ],
+   "Confere|o link"
+  ],
+  [
+   "Salva esse vídeo e me conta: qual foi o pior erro que o ChatGPT já te deu?",
+   [
+    "icon:real/openai-logo.png|Salva|e me conta",
+    "list:SEU AJUSTE|Profissional;menos emoji;fonte e link"
+   ],
+   "Qual foi o|pior erro?"
+  ]
+ ],
+ "mascotes": [
+  "real/chatgpt-logo.svg",
+  "real/openai-logo.png"
+ ],
+ "chars": [
+  "real/chatgpt-logo.svg",
+  "real/openai_icon.png"
+ ],
+ "voz": {
+  "IA": "I A",
+  "MEI": "mêi"
+ }
+}

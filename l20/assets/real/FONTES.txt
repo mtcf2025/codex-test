@@ -73,3 +73,11 @@ vids-hero.png e vids-avatar.png: blog.google/products-and-platforms/products/wor
 vids-6x.jpg: quadro do Reel oficial @googleworkspace DhBQCi1KTCF
 # 18/12 MiroFish
 mf-logo.jpg, mf-s1/2/4/5.jpg (telas oficiais), shanda-logo.png: github.com/666ghj/MiroFish README static/image (AGPL-3.0, 88.356 estrelas em 18/12)
+# 19/12/2026
+ibm-logo.svg, salesforce-logo.svg, deloitte-logo.svg, jpmorgan-logo.svg: Wikimedia Commons (IBM_logo.svg, Salesforce.com_logo.svg, Logo_of_Deloitte.svg, JPMorgan_logo.svg)
+anthropic-academy.png: og:image da Anthropic Academy (cdn.sanity.io, site da Anthropic)
+cc-in-action.svg: promo do curso Claude Code in Action (anthropic.skilljar.com)
+pp-github.png: github.com/NVIDIA/personaplex (opengraph, 12k estrelas)
+pp-hf.png: huggingface.co/nvidia/personaplex-7b-v1 (thumbnail social)
+pp-arch.png: README oficial NVIDIA/personaplex (assets/architecture_diagram.png)
+pp-demo.jpg, pp-demo2.jpg: quadros do vídeo oficial research.nvidia.com/labs/adlr/files/personaplex/personaplex-intro.mp4

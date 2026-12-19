@@ -1,0 +1,128 @@
+{
+ "falas": [
+  [
+   "A NVIDIA liberou de graça uma IA de voz que ouve e fala ao mesmo tempo, igual conversa de verdade.",
+   [
+    "prod:real/nvidia-logo.svg|PersonaPlex|IA de voz da NVIDIA, de graça",
+    "pic:real/pp-demo.jpg|a demo oficial da NVIDIA"
+   ],
+   "NVIDIA libera|IA de voz"
+  ],
+  [
+   "Já são doze mil estrelas no GitHub, mais que muito aplicativo famoso.",
+   [
+    "num:12|mil estrelas no GitHub|mais que muito app famoso|real/github-cat.png",
+    "pic:real/pp-github.png|o repositório oficial"
+   ],
+   "12 mil|estrelas"
+  ],
+  [
+   "Mas o detalhe é outro: você corta ela no meio da frase, e ela reage na hora.",
+   [
+    "vs:robô que espera a vez|conversa que flui",
+    "chat:Sete da noite, posso reservar...|Espera, muda pra oito! ✓ oito horas"
+   ],
+   "Corta no meio|da frase"
+  ],
+  [
+   "Chama PersonaPlex, um modelo de sete bilhões de parâmetros, aberto pra baixar.",
+   [
+    "pic:real/pp-hf.png|aberto no Hugging Face",
+    "circle:real/pp-arch.png|ouve e fala junto"
+   ],
+   "PersonaPlex|7 bilhões"
+  ],
+  [
+   "Passo um: no Hugging Face, você entra com a sua conta e aceita a licença do modelo.",
+   [
+    "step:1|Aceita a licença",
+    "menu:Aceitar licença ✓;Baixar o modelo;Rodar"
+   ],
+   "1. Aceita a|licença"
+  ],
+  [
+   "Passo dois: roda o servidor e abre a tela de conversa no navegador.",
+   [
+    "term:$ python -m moshi.server;✓ conversa aberta em localhost:8998"
+   ],
+   "2. Roda o|servidor"
+  ],
+  [
+   "Passo três: escreve o papel dela, tipo um recrutador exigente de multinacional.",
+   [
+    "prompt:O PAPEL DELA|Você é um recrutador exigente de uma multinacional e vai me entrevistar agora"
+   ],
+   "3. Escreve|o papel"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Passo quatro: escolhe uma das dezoito vozes prontas, de homem ou de mulher.",
+   [
+    "slots:18 VOZES PRONTAS|4 naturais femininas;4 naturais masculinas;10 variadas"
+   ],
+   "4. Escolhe|a voz"
+  ],
+  [
+   "Aí é só falar. Ela te entrevista, você responde, e treina antes da entrevista de verdade.",
+   [
+    "chat:Me fala de você em um minuto|Boa! Agora seja mais direto 😉",
+    "nodes:Papel;Voz;Conversa;Treino"
+   ],
+   "Treina a|entrevista"
+  ],
+  [
+   "E como ela foi treinada em inglês, vira um parceiro grátis pra treinar entrevista em inglês.",
+   [
+    "choice:aula particular cara|parceiro grátis a qualquer hora"
+   ],
+   "Treino em|inglês grátis"
+  ],
+  [
+   "Alerta honesto: precisa de uma placa de vídeo boa, e ela só conversa em inglês.",
+   [
+    "sticker:lupa.png|alerta honesto",
+    "list:ANTES DE BAIXAR|placa de vídeo forte;só fala inglês;aceita a licença"
+   ],
+   "Precisa de|placa boa"
+  ],
+  [
+   "Se a placa for fraca, dá pra jogar parte do modelo pra memória do computador, só que fica mais lento.",
+   [
+    "check:1-2|Placa fraca? cpu-offload;Roda, mas mais devagar",
+    "stamp:MAIS LENTO|red"
+   ],
+   "Placa fraca?|Fica lento"
+  ],
+  [
+   "Salva esse vídeo e me conta: que papel você dava pra ela primeiro?",
+   [
+    "icon:real/nvidia-logo.svg|Salva|e me conta",
+    "pic:real/pp-demo2.jpg|NVIDIA PersonaPlex"
+   ],
+   "Que papel|você dava?"
+  ]
+ ],
+ "mascotes": [
+  "real/nvidia-logo.svg",
+  "real/github-cat.png",
+  "real/huggingface.png"
+ ],
+ "chars": [
+  "real/nvidia-logo.svg",
+  "real/huggingface.png"
+ ],
+ "voz": {
+  "NVIDIA": "Envídia",
+  "PersonaPlex": "Pérsona Plécs",
+  "GitHub": "Guít Râb",
+  "Hugging Face": "Râguin Fêis",
+  "IA": "I A"
+ }
+}

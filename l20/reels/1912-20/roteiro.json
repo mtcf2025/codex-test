@@ -1,0 +1,130 @@
+{
+ "falas": [
+  [
+   "Rico compra tempo. Pobre compra coisa. E no Claude Code, tempo virou uma equipe de funcionários de IA.",
+   [
+    "prod:claude-code.png|Funcionários de IA|no Claude Code",
+    "vs:comprar coisa|comprar tempo"
+   ],
+   "Rico compra|tempo"
+  ],
+  [
+   "Três departamentos, conteúdo, suporte e vendas, cada um com gerente próprio, sem contratar ninguém.",
+   [
+    "num:3|departamentos de IA|conteúdo, suporte e vendas|claude.png"
+   ],
+   "3 departa-|mentos"
+  ],
+  [
+   "Mas o detalhe é outro: não é um robô só. É um organograma, com chefe, gerente e meta.",
+   [
+    "nodes:Você;Chefe de gabinete;Gerentes;Especialistas"
+   ],
+   "Um organo-|grama"
+  ],
+  [
+   "No topo fica o chefe de gabinete: o Claude principal, que recebe o seu pedido e distribui.",
+   [
+    "step:1|O chefe de gabinete",
+    "icon:claude.png|Chefe|distribui o trabalho"
+   ],
+   "1. O chefe|de gabinete"
+  ],
+  [
+   "Embaixo, cada gerente é um subagente: um arquivo de texto na pasta ponto claude barra agents.",
+   [
+    "term:$ ls .claude/agents;conteudo.md  suporte.md  vendas.md"
+   ],
+   "2. Cada gerente|um arquivo"
+  ],
+  [
+   "Cada arquivo diz quatro coisas: a função, a meta, as ferramentas e o limite do que ele decide sozinho.",
+   [
+    "slots:CADA GERENTE TEM|função e meta;ferramentas;limite de decisão"
+   ],
+   "3. Função|e limite"
+  ],
+  [
+   "Exemplo: o gerente de conteúdo tem meta de quatro posts por dia e não publica nada sem você aprovar.",
+   [
+    "pic:claude-code.png|gerente de conteúdo",
+    "check:1-2|Meta: 4 posts por dia;Publica só com aprovação"
+   ],
+   "Gerente de|conteúdo"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "E o melhor: você não precisa escrever nada disso na mão.",
+   [
+    "choice:escrever tudo na mão|o Claude escreve pra você"
+   ],
+   "Nada na|mão"
+  ],
+  [
+   "Usa um prompt mestre: o Claude te entrevista sobre o seu negócio e cria o arquivo de cada departamento.",
+   [
+    "prompt:PROMPT MESTRE|Me entreviste sobre o meu negócio e crie um subagente para cada departamento, com função, meta, ferramentas e limite de decisão"
+   ],
+   "4. Prompt|mestre"
+  ],
+  [
+   "Ele pergunta o que você vende, quem você atende e o que mais toma o seu tempo.",
+   [
+    "chat:O que mais toma o seu tempo?|Responder cliente no direct 😩"
+   ],
+   "Ele te|entrevista"
+  ],
+  [
+   "No fim, você pede: chefe, monta o post de amanhã. E ele chama o gerente certo.",
+   [
+    "menu:Conteúdo ✓;Suporte;Vendas",
+    "list:O CHEFE DECIDE|lê o pedido;escolhe o gerente;te entrega pronto"
+   ],
+   "Chama o|gerente certo"
+  ],
+  [
+   "Alerta honesto: funcionário de IA também erra. Começa com um departamento só e revisa tudo na primeira semana.",
+   [
+    "sticker:lupa.png|alerta honesto",
+    "stamp:REVISA TUDO|red"
+   ],
+   "Começa com|um só"
+  ],
+  [
+   "Rico compra tempo. Agora você sabe onde comprar o seu.",
+   [
+    "circle:claude-code.png|sua equipe de IA"
+   ],
+   "Agora você|sabe onde"
+  ],
+  [
+   "Salva e me conta: qual departamento você contrataria primeiro?",
+   [
+    "icon:claude.png|Salva|e me conta"
+   ],
+   "Qual você|contrata?"
+  ]
+ ],
+ "mascotes": [
+  "claude-code.png",
+  "claude.png"
+ ],
+ "chars": [
+  "claude.png",
+  "clawd-notebook.png"
+ ],
+ "voz": {
+  "Claude Code": "Clóde Côud",
+  "Claude": "Clóde",
+  "IA": "I A",
+  "agents": "êidjents",
+  "conteudo.md": "conteúdo"
+ }
+}

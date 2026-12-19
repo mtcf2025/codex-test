@@ -1,0 +1,143 @@
+{
+ "falas": [
+  [
+   "Anthropic, Google e J.P. Morgan dão certificado de graça, e ele cabe no seu currículo ainda este mês.",
+   [
+    "prod:real/anthropic-academy.png|6 certificados grátis|Anthropic, Google, J.P. Morgan",
+    "prod2:anthropic.png|Anthropic|real/jpmorgan-logo.svg|J.P. Morgan"
+   ],
+   "Certificado|de graça"
+  ],
+  [
+   "São seis certificados, e o mais curto leva uns vinte minutos, menos que um episódio de série.",
+   [
+    "num:6|certificados grátis|o mais curto leva 20 minutos|google/google-g.png"
+   ],
+   "6 certificados|grátis"
+  ],
+  [
+   "Mas o detalhe é outro: o último nem é de empresa de tecnologia. É de um banco.",
+   [
+    "vs:empresa de tecnologia|um banco de verdade",
+    "circle:real/jpmorgan-logo.svg|o sexto é de um banco"
+   ],
+   "O último é|de um banco"
+  ],
+  [
+   "Primeiro: Claude Code in Action, da Anthropic. Você aprende a programar com o Claude e ganha o certificado no fim.",
+   [
+    "step:1|Claude Code in Action",
+    "pic:real/cc-in-action.svg|o curso grátis da Anthropic"
+   ],
+   "1. Anthropic|Claude Code"
+  ],
+  [
+   "Segundo: Introdução à IA Generativa, do Google. É curtinho e vem com um selo digital pro seu LinkedIn.",
+   [
+    "prod:google/google-logo.png|Introdução à IA Generativa|Google, com selo digital",
+    "check:1-2|Curso;Selo no LinkedIn"
+   ],
+   "2. Google|IA Generativa"
+  ],
+  [
+   "Terceiro: Primeiros passos com dados, da IBM. Explica tipos de dados, análise e gráfico, do zero.",
+   [
+    "prod:real/ibm-logo.svg|Primeiros passos com dados|IBM, do zero",
+    "slots:O QUE VOCÊ APRENDE|tipos de dados;análise;gráfico do zero"
+   ],
+   "3. IBM|dados do zero"
+  ],
+  [
+   "Quarto: Fundamentos de IA Generativa, da Salesforce. São uns vinte minutos dentro do Trailhead, a escola grátis deles.",
+   [
+    "prod:real/salesforce-logo.svg|Fundamentos de IA Generativa|Salesforce, uns 20 minutos",
+    "list:NO TRAILHEAD|cria a conta grátis;faz o módulo;ganha o selo"
+   ],
+   "4. Salesforce|20 minutos"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Quinto: a simulação de cibersegurança da Deloitte. Você resolve um caso como se trabalhasse lá dentro.",
+   [
+    "prod:real/deloitte-logo.svg|Simulação de cibersegurança|Deloitte",
+    "chat:Seu caso de hoje chegou|Resolvido ✓ relatório entregue"
+   ],
+   "5. Deloitte|cibersegurança"
+  ],
+  [
+   "E o sexto, o do banco: a simulação de banco de investimento do J.P. Morgan.",
+   [
+    "step:6|Banco de investimento",
+    "pic:real/jpmorgan-logo.svg|certificado de conclusão do banco"
+   ],
+   "6. J.P. Morgan|banco"
+  ],
+  [
+   "Você analisa empresas pra um cliente que quer comprar outra, igualzinho a um analista de verdade.",
+   [
+    "nodes:Cliente;Empresa alvo;Análise;Recomendação"
+   ],
+   "Igual a um|analista"
+  ],
+  [
+   "As duas simulações ficam na Forage, uma plataforma gratuita de experiência de trabalho.",
+   [
+    "menu:Deloitte ✓;J.P. Morgan ✓;Grátis na Forage"
+   ],
+   "Grátis na|Forage"
+  ],
+  [
+   "Alerta honesto: certificado não é diploma e não garante vaga. E alguns cursos são em inglês.",
+   [
+    "sticker:lupa.png|alerta honesto",
+    "stamp:NÃO É DIPLOMA|red"
+   ],
+   "Não é|diploma"
+  ],
+  [
+   "Só que no currículo e no LinkedIn ele mostra o que recrutador adora: iniciativa.",
+   [
+    "choice:currículo parado|currículo com 6 gigantes"
+   ],
+   "Mostra|iniciativa"
+  ],
+  [
+   "Salva esse vídeo e me conta qual dos seis você começa hoje.",
+   [
+    "check:1-6|Anthropic;Google;IBM;Salesforce;Deloitte;J.P. Morgan",
+    "icon:anthropic.png|Salva|e me conta"
+   ],
+   "Qual você|começa hoje?"
+  ]
+ ],
+ "mascotes": [
+  "anthropic.png",
+  "google/google-logo.png",
+  "real/jpmorgan-logo.svg"
+ ],
+ "chars": [
+  "anthropic.png",
+  "google/google-g.png"
+ ],
+ "voz": {
+  "Claude Code in Action": "Clóde Côud in Ékxon",
+  "Anthropic": "Ântropic",
+  "Google": "Gúgol",
+  "J.P. Morgan": "Jota Pê Mórgan",
+  "IBM": "I bê ême",
+  "Salesforce": "Sêils fórce",
+  "Trailhead": "Trêil réd",
+  "Deloitte": "Delóite",
+  "Forage": "Fóraj",
+  "LinkedIn": "Línquedin",
+  "Claude": "Clóde",
+  "IA": "I A"
+ }
+}
