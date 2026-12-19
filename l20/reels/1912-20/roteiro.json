@@ -11,7 +11,7 @@
   [
    "Três departamentos, conteúdo, suporte e vendas, cada um com gerente próprio, sem contratar ninguém.",
    [
-    "num:3|departamentos de IA|conteúdo, suporte e vendas|claude.png"
+    "slots:3 DEPARTAMENTOS DE IA|conteúdo;suporte;vendas"
    ],
    "3 departa-|mentos"
   ],
