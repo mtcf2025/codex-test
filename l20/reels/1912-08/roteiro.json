@@ -19,7 +19,7 @@
    "Mas o detalhe é outro: o último nem é de empresa de tecnologia. É de um banco.",
    [
     "vs:empresa de tecnologia|um banco de verdade",
-    "circle:real/jpmorgan-logo.svg|o sexto é de um banco"
+    "prod:real/jpmorgan-logo.svg|J.P. Morgan|o sexto é de um banco"
    ],
    "O último é|de um banco"
   ],
@@ -75,7 +75,7 @@
    "E o sexto, o do banco: a simulação de banco de investimento do J.P. Morgan.",
    [
     "step:6|Banco de investimento",
-    "pic:real/jpmorgan-logo.svg|certificado de conclusão do banco"
+    "slots:O CERTIFICADO DO BANCO|J.P. Morgan;simulação real;certificado de conclusão"
    ],
    "6. J.P. Morgan|banco"
   ],
@@ -132,10 +132,10 @@
   "Google": "Gúgol",
   "J.P. Morgan": "Jota Pê Mórgan",
   "IBM": "I bê ême",
-  "Salesforce": "Sêlsfórss",
+  "Salesforce": "Sêils fórce",
   "Trailhead": "Trêil réd",
   "Deloitte": "Delóite",
-  "Forage": "Fórridj",
+  "Forage": "Fóraj",
   "LinkedIn": "Línquedin",
   "Claude": "Clóde",
   "IA": "I A"
