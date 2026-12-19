@@ -4,7 +4,7 @@
    "Cuidado com o ChatGPT, porque ele nem sempre está certo. Mas tem como corrigir.",
    [
     "prod:real/chatgpt-logo.svg|ChatGPT|erra, mas tem conserto",
-    "chat:Me passa a fonte desse número|Hmm, não tenho a fonte 😬"
+    "list:O PROBLEMA|resposta errada;sem fonte;com toda certeza"
    ],
    "ChatGPT|erra"
   ],
@@ -41,7 +41,7 @@
    "Em estilo e tom, escolhe Profissional. Ele para de enrolar e vai direto ao ponto.",
    [
     "choice:estilo padrão|estilo Profissional",
-    "pic:real/openai-logo.png|estilo e tom"
+    "menu:Padrão;Profissional ✓;Eficiente"
    ],
    "3. Estilo|Profissional"
   ],
@@ -77,7 +77,7 @@
   [
    "Salva. A partir daí, cada pergunta volta com a fonte e o link pra você conferir.",
    [
-    "chat:Quanto custa abrir um MEI?|Resposta com fonte 🔗 link pra conferir",
+    "slots:CADA RESPOSTA VEM COM|a fonte;o link;pra você conferir",
     "nodes:Pergunta;Busca;Fonte;Link"
    ],
    "Toda resposta|com link"

@@ -20,7 +20,7 @@
    "Mas o detalhe é outro: você corta ela no meio da frase, e ela reage na hora.",
    [
     "vs:robô que espera a vez|conversa que flui",
-    "chat:Sete da noite, posso reservar...|Espera, muda pra oito! ✓ oito horas"
+    "list:CONVERSA DE VERDADE|ouve enquanto fala;aceita interrupção;reage na hora"
    ],
    "Corta no meio|da frase"
   ],
@@ -72,7 +72,7 @@
   [
    "Aí é só falar. Ela te entrevista, você responde, e treina antes da entrevista de verdade.",
    [
-    "chat:Me fala de você em um minuto|Boa! Agora seja mais direto 😉",
+    "pic:real/pp-demo2.jpg|a conversa em tempo real",
     "nodes:Papel;Voz;Conversa;Treino"
    ],
    "Treina a|entrevista"
@@ -103,8 +103,7 @@
   [
    "Salva esse vídeo e me conta: que papel você dava pra ela primeiro?",
    [
-    "icon:real/nvidia-logo.svg|Salva|e me conta",
-    "pic:real/pp-demo2.jpg|NVIDIA PersonaPlex"
+    "icon:real/nvidia-logo.svg|Salva|e me conta"
    ],
    "Que papel|você dava?"
   ]

@@ -67,7 +67,7 @@
    "Quinto: a simulação de cibersegurança da Deloitte. Você resolve um caso como se trabalhasse lá dentro.",
    [
     "prod:real/deloitte-logo.svg|Simulação de cibersegurança|Deloitte",
-    "chat:Seu caso de hoje chegou|Resolvido ✓ relatório entregue"
+    "list:A SIMULAÇÃO|um caso da empresa;você resolve;ganha o certificado"
    ],
    "5. Deloitte|cibersegurança"
   ],
