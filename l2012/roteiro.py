@@ -4,7 +4,7 @@
 # Uso: python3 roteiro.py <pasta_saida>
 import json, re, sys
 from collections import Counter
-HG = "c20/heygen-logo-oficial.png"
+HG = "c20/heygen-card.png"
 GPT = "real/chatgpt-logo.svg"
 IG = "instagram.png"
 YT = "youtube.png"
@@ -17,10 +17,10 @@ R = [
 ("É um personagem feito com inteligência artificial. Sem câmera, sem estúdio, sem ninguém aparecendo.", ["igp:@monge.exemplo|2,5 mi|personagem de IA · uma frase calma por dia"]),
 ("E o criador por trás dele faturou duzentos e treze mil dólares brutos em noventa dias.", ["num:213|mil dólares|brutos em 90 dias, segundo Sabrina Ramonov|"+HG]),
 ("Em real, isso passa de um milhão de reais num trimestre.", ["sticker:maco-de-dinheiro.png|mais de R$ 1 milhão no trimestre"]),
-("Quem destrinchou o método foi a Sabrina Ramonov, que tem mais de um milhão de seguidores.", ["strip:"+R1]),
+("Quem destrinchou o método foi a Sabrina Ramonov, que tem mais de um milhão de seguidores.", ["pic:"+R1+"|Sabrina Ramonov · YouTube, 13/12"]),
 ("Ela postou o passo a passo ontem. E olha o que aconteceu nos comentários.", ["igc:8"]),
 ("Quase todo mundo escreveu uma palavra só: HeyGen. Pedindo o tutorial.", ["num:97|%|dos comentários lidos pediam o tutorial|"+IG]),
-("Mais comentário do que curtida. Isso é gente querendo fazer, não só assistindo.", ["vs:143 curtidas|155 comentários"]),
+("Mais comentário do que curtida. Isso é gente querendo fazer, não só assistindo.", ["bench:o Reel da Sabrina · 19/12|curtidas|143|comentários|155|170|"]),
 ("E eu entendo. Porque a maior dor de quem quer crescer na internet é ter que aparecer.", ["maze:"+HG]),
 ("Vergonha, falta de tempo, medo do chefe ver. O personagem resolve as três.", ["slots:A DOR|vergonha;falta de tempo;medo do chefe ver"]),
 ("Hoje eu te mostro os cinco passos do método, com tela, do zero.", ["check:1-5|Mensagem;Rosto e voz originais;Roteiro simples;Movimento;Agendar"]),

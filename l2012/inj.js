@@ -1,8 +1,8 @@
-window.MASCOTS=['c20/heygen-logo-oficial.png','real/chatgpt-logo.svg','instagram.png'];window.CHARS=['c20/heygen-logo-oficial.png','instagram.png','real/capcut-logo.png'];window.NOWALL=false;
-window.DOCICON=['c20/heygen-logo-oficial.png','HeyGen'];
+window.MASCOTS=['c20/heygen-card.png','real/chatgpt-logo.svg','instagram.png'];window.CHARS=['c20/heygen-card.png','instagram.png','real/capcut-logo.png'];window.NOWALL=false;
+window.DOCICON=['c20/heygen-card.png','HeyGen'];
 /* ===== Telas do longo 20/12/2026 (monge de IA, método MONKS). Fatos: Sabrina Ramonov (YouTube 13/12 e Reel 19/12/2026) ===== */
 (function(){
-const HG=A+'c20/heygen-logo-oficial.png', GPT=A+'real/chatgpt-logo.svg', IG=A+'instagram.png';
+const HG=A+'c20/heygen-card.png', GPT=A+'real/chatgpt-logo.svg', IG=A+'instagram.png';
 const gw=(t,w,h,body,bg)=>`<div class="win" style="width:${w}px;height:${h}px;background:${bg||'#101114'};color:#eceef2">${winbar(t)}${body}</div>`;
 const pill=(t,on,i)=>`<div data-seq="${i}" data-sdel=".2" style="padding:14px 24px;border-radius:14px;font-size:25px;font-weight:800;${on?'background:#7559ff;color:#fff;box-shadow:0 0 40px #7559ff88':'background:#1f2127;color:#c9ccd3'}">${esc(t)}</div>`;
 const side=`<div style="width:250px;padding:30px 24px;border-right:1.5px solid #24262d"><img src="${HG}" style="width:150px;background:#fff;border-radius:12px;padding:8px 12px;margin-bottom:34px">${['Início','Avatares','Vozes','Vídeos','Modelos'].map((x,i)=>`<div style="font-size:23px;padding:12px 14px;border-radius:10px;margin-bottom:6px;${i==1?'background:#23252c;font-weight:800':'opacity:.65'}">${x}</div>`).join('')}</div>`;
