@@ -64,7 +64,7 @@
    "4. Peças da|Meta"
   ],
   [
-   "Feito pra gente e pra IA usarem igual: o Claude monta a tela com as peças dos engenheiros da Meta.",
+   "O Claude monta a tela com as mesmas peças dos engenheiros da Meta.",
    [
     "nodes:Você;Claude;Astryx;Sua página"
    ],
@@ -79,7 +79,7 @@
    "5. Gosto de|design"
   ],
   [
-   "Agora o passo a passo. Passo um: no Claude Code, instala as cinco skills.",
+   "Passo um: no Claude Code, instala as cinco skills.",
    [
     "term:$ claude;> instala as 5 skills de design;✓ 5 skills prontas"
    ],
@@ -93,7 +93,7 @@
    "Passos 2 e 3|pede a página"
   ],
   [
-   "Alerta honesto: o Astryx está em Beta e pede React dezenove. É pra quem monta página em código, não é arrastar e soltar.",
+   "Alerta honesto: o Astryx está em Beta e pede React dezenove. É pra quem mexe com código.",
    [
     "sticker:lupa.png|alerta honesto",
     "stamp:EM BETA|red"
