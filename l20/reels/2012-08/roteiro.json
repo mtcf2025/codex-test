@@ -1,0 +1,145 @@
+{
+ "falas": [
+  [
+   "A Meta liberou de graça o sistema de design dos aplicativos dela, e o seu Claude já monta site com ele.",
+   [
+    "prod:real/astryx-banner.png|Astryx, da Meta|o design system aberto",
+    "prod2:real/meta-logo.svg|Meta|claude.png|Claude"
+   ],
+   "Design da Meta|de graça"
+  ],
+  [
+   "Ele roda em mais de treze mil aplicativos da Meta, mais app do que muita loja de aplicativo tem.",
+   [
+    "num:13 mil|aplicativos|usam o Astryx dentro da Meta|real/meta-logo.svg"
+   ],
+   "13 mil|aplicativos"
+  ],
+  [
+   "Só que o segredo não é uma ferramenta só. São cinco skills grátis trabalhando juntas.",
+   [
+    "vs:1 ferramenta solta|5 skills juntas",
+    "slots:O KIT DE DESIGN|5 skills grátis;1 Claude;0 reais"
+   ],
+   "Não é uma|são cinco"
+  ],
+  [
+   "Primeira: Extract Design System. Você aponta um site que ama, tipo o da Apple, e ela puxa as cores, as fontes e os espaçamentos.",
+   [
+    "step:1|Extract Design System",
+    "pic:real/apple-logo.png|você aponta o site que ama"
+   ],
+   "1. Copia o|estilo"
+  ],
+  [
+   "Segunda: UI UX Pro Max, com mais de cento e sessenta mil estrelas no GitHub. Ela escolhe a paleta e as fontes.",
+   [
+    "prod:real/uiux-og.png|UI UX Pro Max|165 mil estrelas no GitHub",
+    "list:ELA ESCOLHE|a paleta de cores;o par de fontes;o estilo da página"
+   ],
+   "2. Paleta|e fonte"
+  ],
+  [
+   "Terceira: as diretrizes da Vercel. Ela confere o seu site contra mais de cem regras e aponta cada falha.",
+   [
+    "prod2:real/vercel-logo.png|Vercel|real/vercel-agent-og.png|Web Design Guidelines",
+    "check:1-3|Contraste baixo;Botão pequeno;Sem foco no teclado"
+   ],
+   "3. Mais de|100 regras"
+  ],
+  [
+   "Se quiser aprender a fazer vídeos como esse, cem por cento com inteligência artificial e postados no piloto automático, comenta DORME que eu te mando o link.",
+   [
+    "big:Comenta|DORME",
+    "muse:dorme"
+   ],
+   "Comenta|DORME"
+  ],
+  [
+   "Quarta, a estrela: o Astryx da Meta. Mais de cento e cinquenta componentes prontos, com modo escuro e modelos de página.",
+   [
+    "step:4|Astryx, da Meta",
+    "pic:real/astryx-og.png|o repositório oficial meta/astryx"
+   ],
+   "4. Peças da|Meta"
+  ],
+  [
+   "Feito pra gente e pra IA usarem igual: o Claude monta a tela com as peças dos engenheiros da Meta.",
+   [
+    "nodes:Você;Claude;Astryx;Sua página"
+   ],
+   "Mesmas peças|da Meta"
+  ],
+  [
+   "Quinta: Taste Skill, com mais de cento e trinta mil estrelas. Ela dá gosto de design pro Claude.",
+   [
+    "prod:real/taste-og.png|Taste Skill|131 mil estrelas",
+    "choice:página com cara de template|página com cara de marca"
+   ],
+   "5. Gosto de|design"
+  ],
+  [
+   "Agora o passo a passo. Passo um: no Claude Code, instala as cinco skills.",
+   [
+    "term:$ claude;> instala as 5 skills de design;✓ 5 skills prontas"
+   ],
+   "Passo 1|instala"
+  ],
+  [
+   "Passo dois: cola o link do site que você ama. Passo três: pede a sua página de vendas.",
+   [
+    "prompt:PEDE ASSIM|Use as skills de design e o Astryx para montar a minha página de vendas no estilo deste site: [cole o link]"
+   ],
+   "Passos 2 e 3|pede a página"
+  ],
+  [
+   "Alerta honesto: o Astryx está em Beta e pede React dezenove. É pra quem monta página em código, não é arrastar e soltar.",
+   [
+    "sticker:lupa.png|alerta honesto",
+    "stamp:EM BETA|red"
+   ],
+   "Ainda em|Beta"
+  ],
+  [
+   "Mas a licença é MIT: dá pra usar até em projeto comercial.",
+   [
+    "menu:Licença MIT ✓;Uso comercial ✓;Custo zero ✓"
+   ],
+   "Licença|MIT"
+  ],
+  [
+   "Salva esse vídeo e me conta: qual página você monta primeiro?",
+   [
+    "icon:real/meta-logo.svg|Salva|e me conta",
+    "circle:real/astryx-banner.png|seu site com design da Meta"
+   ],
+   "Qual você|monta?"
+  ]
+ ],
+ "mascotes": [
+  "real/meta-logo.svg",
+  "real/astryx-banner.png",
+  "claude.png"
+ ],
+ "chars": [
+  "real/meta-logo.svg",
+  "real/vercel-logo.png"
+ ],
+ "voz": {
+  "Astryx": "Ástrix",
+  "Meta": "Méta",
+  "Claude Code": "Clóde Côud",
+  "Claude": "Clóde",
+  "Extract Design System": "Extráct Dizáin Sístem",
+  "UI UX Pro Max": "Iú Ái, Iú Ékis Prô Máx",
+  "GitHub": "Guít Râb",
+  "Vercel": "Vêrcel",
+  "Taste Skill": "Têist Skíl",
+  "skills": "squíls",
+  "React": "Riáct",
+  "Beta": "Bêta",
+  "MIT": "ême í tê",
+  "Apple": "Épol",
+  "site": "sáite"
+ }
+}

@@ -81,3 +81,9 @@ pp-github.png: github.com/NVIDIA/personaplex (opengraph, 12k estrelas)
 pp-hf.png: huggingface.co/nvidia/personaplex-7b-v1 (thumbnail social)
 pp-arch.png: README oficial NVIDIA/personaplex (assets/architecture_diagram.png)
 pp-demo.jpg, pp-demo2.jpg: quadros do vídeo oficial research.nvidia.com/labs/adlr/files/personaplex/personaplex-intro.mp4
+astryx-banner.png: astryx.atmeta.com / README do github.com/meta/astryx (banner oficial, 20/12/2026)
+astryx-og.png, uiux-og.png, taste-og.png, vercel-agent-og.png, fcf-og.png: cartões oficiais do GitHub (opengraph.githubassets.com) dos repositórios meta/astryx, nextlevelbuilder/ui-ux-pro-max-skill, Leonxlnx/taste-skill, vercel-labs/agent-skills, carolinacherry/claude-first-customer-finder-skill (20/12/2026)
+vercel-logo.png: avatar oficial github.com/vercel
+fcf-report*.png: docs/report-screenshot.png do repositório carolinacherry/claude-first-customer-finder-skill (relatório de exemplo, dados fictícios do autor)
+nb3-header/stickers/translation/brandcontrol/consistency.png: blog.google "Introducing Nano Banana 3" (09/12/2026)
+photoshop-logo.svg: Wikimedia Commons, Adobe_Photoshop_CC_icon.svg
