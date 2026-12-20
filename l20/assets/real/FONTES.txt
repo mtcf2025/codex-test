@@ -87,3 +87,5 @@ vercel-logo.png: avatar oficial github.com/vercel
 fcf-report*.png: docs/report-screenshot.png do repositório carolinacherry/claude-first-customer-finder-skill (relatório de exemplo, dados fictícios do autor)
 nb3-header/stickers/translation/brandcontrol/consistency.png: blog.google "Introducing Nano Banana 3" (09/12/2026)
 photoshop-logo.svg: Wikimedia Commons, Adobe_Photoshop_CC_icon.svg
+lyria-header.png, lyria-plano.png: blog.google "Lyria 4" (Google DeepMind, 15/12/2026)
+flowmusic-og.png: flowmusic.google (imagem oficial de compartilhamento)
