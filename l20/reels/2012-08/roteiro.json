@@ -27,7 +27,7 @@
    "Primeira: Extract Design System. Você aponta um site que ama, tipo o da Apple, e ela puxa as cores, as fontes e os espaçamentos.",
    [
     "step:1|Extract Design System",
-    "pic:real/apple-logo.png|você aponta o site que ama"
+    "prod:real/apple-logo.png|o site que você ama|ela puxa cores, fontes e espaços"
    ],
    "1. Copia o|estilo"
   ],
@@ -111,7 +111,7 @@
    "Salva esse vídeo e me conta: qual página você monta primeiro?",
    [
     "icon:real/meta-logo.svg|Salva|e me conta",
-    "circle:real/astryx-banner.png|seu site com design da Meta"
+    "check:1-5|Extract Design System;UI UX Pro Max;Diretrizes da Vercel;Astryx da Meta;Taste Skill"
    ],
    "Qual você|monta?"
   ]
